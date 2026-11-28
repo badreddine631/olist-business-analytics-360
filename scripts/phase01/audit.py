@@ -87,7 +87,7 @@ def safe_members(archive):
         raw_parts = name.rstrip("/").split("/")
         windows = PureWindowsPath(name)
         kind = stat.S_IFMT(member.external_attr >> 16)
-        if ("\\" in name or "\x00" in member.orig_filename or windows.drive
+        if ("\\" in member.orig_filename or "\\" in name or "\x00" in member.orig_filename or windows.drive
                 or any(part in {"", ".", ".."} or ":" in part for part in raw_parts)
                 or any(PureWindowsPath(part).is_reserved() or part.endswith((" ", "."))
                        for part in raw_parts)
@@ -519,7 +519,7 @@ def main():
                    relationships=len(audit.output["relationship_checks"]),
                    required_tables_missing=sorted(TABLES.keys() - audit.raw.keys()),
                    detected_checks=sum(result["result"] == "DETECTED" for result in audit.output["quality_checks"]))
-    (args.out / "audit_summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    (args.out / "audit_summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     if audit.output["temporal_coverage"]:
         draw_coverage(audit.output["temporal_coverage"], args.out / "order_purchase_coverage.png")
     print(json.dumps(summary, ensure_ascii=False))

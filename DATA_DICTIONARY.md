@@ -150,3 +150,7 @@ Lead cualificado muestreado.
 | `first_contact_date` | Día del primer contacto registrado | fecha | 0 |
 | `landing_page_id` | Identificador de la página de captura | texto identificador | 0 |
 | `origin` | Origen registrado del lead | categoría | 60 |
+
+## Extensión contractual · v0.2
+
+El perfil histórico permanece arriba. Las [70 reglas originales](docs/phase02/contracts/source_columns.csv) añaden destino y tipo SQL, nulabilidad, unidad, formato, trim/nulos, preservación, flag y tratamiento por columna. La [especificación](docs/phase02/TRANSFORMATION_SPEC.md) describe severidad, orden y conservación. El [diccionario derivado](docs/phase02/contracts/derived_fields.csv) declara tipo, grano, fórmula y linaje. [objects.json](docs/phase02/contracts/objects.json) contiene claves, cardinalidades, restricciones, cobertura, índices propuestos y consumidores. Los nombres corregidos de longitud de producto solo se aplican en core.

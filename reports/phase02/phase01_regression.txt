@@ -1,0 +1,19 @@
+test_case_collision_is_rejected (test_audit.AuditTests.test_case_collision_is_rejected) ... ok
+test_city_normalization_is_for_diagnostics_and_preserves_source (test_audit.AuditTests.test_city_normalization_is_for_diagnostics_and_preserves_source) ... ok
+test_csv_retains_empty_spaces_leading_zeros_and_multiline (test_audit.AuditTests.test_csv_retains_empty_spaces_leading_zeros_and_multiline) ... ok
+test_extraction_preserves_bytes (test_audit.AuditTests.test_extraction_preserves_bytes) ... ok
+test_key_counts_exclude_incomplete_keys (test_audit.AuditTests.test_key_counts_exclude_incomplete_keys) ... ok
+test_money_conversion_uses_exact_cents_and_keeps_invalids_missing (test_audit.AuditTests.test_money_conversion_uses_exact_cents_and_keeps_invalids_missing) ... ok
+test_money_rollup_preserves_observed_population_and_missing_values (test_audit.AuditTests.test_money_rollup_preserves_observed_population_and_missing_values) ... ok
+test_unsafe_paths_are_rejected (test_audit.AuditTests.test_unsafe_paths_are_rejected) ... ok
+test_width_errors_report_physical_line (test_audit.AuditTests.test_width_errors_report_physical_line) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.021s
+
+OK
+Evidence invariants PASSED (11 tables, 70 columns, 479 checks)
+Independent CSV/Decimal: PASSED (reconciliation, fan-out totals and 99441 purchase and promise records)
+{"archive_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057", "crc": "VALIDATED", "tables": 11, "rows": 1559764, "columns": 70, "expected_rows": 1559764, "expected_columns": 70, "manifest_records": 16, "checks": 479, "relationships": 13, "required_tables_missing": [], "detected_checks": 118}
+Evidence invariants PASSED (11 tables, 70 columns, 479 checks)
+Byte-for-byte reproduction PASSED (20 evidence files)

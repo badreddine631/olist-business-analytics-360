@@ -20,3 +20,7 @@ La licencia concede facultades sobre los derechos cubiertos con finalidad no com
 | App pública | Evaluación pendiente en una fase autorizada | Una demo accesible, un endpoint y una exportación pueden compartir datos. Revisar finalidad, permiso aplicable, filtrado, privacidad y términos antes de desplegar. |
 
 La evaluación del portafolio depende de su uso concreto. Solicitar permiso al titular si la finalidad comercial o los derechos dejan dudas relevantes. Conciliar necesidades de empleo, contratación, monetización y difusión antes de subir artefactos. Conservar solo evidencia agregada para esta entrega. Suprimir comentarios, IDs individuales, coordenadas puntuales de ejemplo y cruces que permitan reidentificar. Los cuantiles geográficos corresponden a columnas completas y no forman pares de una persona o una dirección.
+
+## Aplicación prevista · v0.2
+
+Mantener ingestión, staging, texto, IDs y puntos exactos en el ámbito local restringido. Para agregados, umbral candidato de 10 contribuyentes distintos por celda, supresión complementaria y revisión de cortes, filtros, mapas y capturas. El umbral no acredita anonimato. No compartir CSV, bases derivadas, extractos ni credenciales. Evaluar finalidad, material incorporado, atribución y privacidad por informe, captura, kit BI y aplicación. Licencia del código y publicación pendientes del propietario. [Diseño de consumo](docs/phase02/STREAMLIT_DESIGN.md).

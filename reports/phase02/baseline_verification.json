@@ -1,0 +1,18 @@
+{
+  "snapshot_sha256": "77e9702557657227f9c1cedfe5e534306f5affd24268758cd348e6ce2330bf7b",
+  "snapshot_crc": "PASS",
+  "snapshot_local_commit": "155a02b0091c8fe265e5a7d8f5b799dc93c494a3",
+  "snapshot_files": 52,
+  "manifest_verified": 51,
+  "master_sha256": "8b46a0ddeb75b0bd3542fcb80cbb251cd80a3666357d9c58d9f1ec8d8731eecf",
+  "master_unchanged": true,
+  "original_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+  "expected_original_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+  "raw_crc": "PASS",
+  "raw_member_checks": 15,
+  "raw_csv": 11,
+  "raw_pdf": 4,
+  "raw_differences": [],
+  "block_changed_csv": false,
+  "documentary_review_required": false
+}

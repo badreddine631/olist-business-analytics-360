@@ -14,3 +14,7 @@
 | Anonimización y privacidad | El editor declara anonimización. Los comentarios, ubicaciones, llaves y grupos pequeños se tratan como sensibles. | Evitar reidentificación. Revisar agregados y licencias antes de compartir. |
 | Procedencia criptográfica parcial | Los hashes permiten verificar la copia de esta entrega. No hay digest público autenticado que ate los bytes a una versión del editor. | Manifiesto o digest oficial independiente, si se vuelve necesario. |
 | Validez temporal | Los CSV describen una operación histórica, con reglas actuales posiblemente distintas. | Fuentes del periodo y confirmación contemporánea independiente si se requiere extrapolación. |
+
+## Límites del diseño · v0.2
+
+Cortes de cobertura y umbral espacial de 25 km son provisionales y versionados. Densidad diaria no acredita exhaustividad. Se desconoce el reloj de compra/acuerdo y la hora de primer contacto. Las líneas son proxy de unidades y el scorecard monovendedor recoge asociaciones. La política de grupos pequeños reduce exposición y exige comprobar reconstrucción por diferencia. Windows, PostgreSQL, restauración, roles, tiempos y caché se probarán al implementar. La aprobación de fase 01 comunicada por el propietario no aporta por sí sola evidencia de PowerShell o hash autenticado editorial.

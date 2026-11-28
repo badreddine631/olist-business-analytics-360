@@ -4,3 +4,8 @@
 __pycache__/
 *.py[cod]
 /build/
+/.env
+/.env.local
+/.secrets/
+/exports/
+/backups/

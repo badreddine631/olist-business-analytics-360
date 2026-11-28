@@ -1,0 +1,172 @@
+object,name,type,nullable,lineage,rule,grain
+core.review,title_present,boolean,False,(stg.reviews.review_comment_title IS NOT NULL),Q-reviews-review_comment_title,Registro de reseña vinculado a pedido
+core.review,message_present,boolean,False,(stg.reviews.review_comment_message IS NOT NULL),Q-reviews-review_comment_message,Registro de reseña vinculado a pedido
+core.product,category_code,text,True,stg.products.product_category_name,Q-products-product_category_name,Producto
+core.category,category_code,text,False,UNION DISTINCT de etiquetas presentes en stg.products y stg.category_translation,Q-category_translation-product_category_name,Entrada de traducción
+core.deal,seller_id_linked,text,True,LEFT lookup exacto en core.seller por seller_id observado,Retener valor tipado con semántica de origen,Acuerdo ganado observado
+core.deal,deal_timing_state,text,False,"TR-16. Válido, fecha ausente o acuerdo anterior al día de contacto",Retener valor tipado con semántica de origen,Acuerdo ganado observado
+core.deal,declared_revenue_state,text,False,"TR-16. missing, zero_observed, positive_observed o negative",Retener valor tipado con semántica de origen,Acuerdo ganado observado
+core.buyer,buyer_id,text,False,"DISTINCT core.customer.customer_unique_id conceptual, se construye desde stg.customers antes de core.customer",Retener valor tipado con semántica de origen,Comprador observado por identidad persistente
+core.calendar,calendar_date,date,False,Serie de días desde mínimo de los eventos/cortes analíticos aplicables,Retener valor tipado con semántica de origen,Día de calendario civil local al extracto
+core.calendar,month_start,date,False,Primer día del mes de calendar_date,Retener valor tipado con semántica de origen,Día de calendario civil local al extracto
+core.calendar,calendar_year,smallint,False,Año civil,Retener valor tipado con semántica de origen,Día de calendario civil local al extracto
+core.calendar,calendar_month,smallint,False,Mes 1..12,Retener valor tipado con semántica de origen,Día de calendario civil local al extracto
+core.geo_prefix,zip_prefix,varchar(5),False,stg.geolocation.geolocation_zip_code_prefix,Retener valor tipado con semántica de origen,Una referencia por prefijo CEP publicado válido
+core.geo_prefix,state,varchar(2),True,UF de mayoría estricta por tuplas distintivas,Retener valor tipado con semántica de origen,Una referencia por prefijo CEP publicado válido
+core.geo_prefix,city_normalized,text,True,Ciudad de mayoría estricta dentro de la UF dominante,Retener valor tipado con semántica de origen,Una referencia por prefijo CEP publicado válido
+core.geo_prefix,latitude,double precision,True,Latitud de representante observado. TR-08,Retener valor tipado con semántica de origen,Una referencia por prefijo CEP publicado válido
+core.geo_prefix,longitude,double precision,True,Longitud de representante observado. TR-08,Retener valor tipado con semántica de origen,Una referencia por prefijo CEP publicado válido
+core.geo_prefix,source_rows,integer,False,COUNT de registros typed del prefijo,Retener valor tipado con semántica de origen,Una referencia por prefijo CEP publicado válido
+core.geo_prefix,distinct_points,integer,False,COUNT DISTINCT de pares válidos del prefijo,Retener valor tipado con semántica de origen,Una referencia por prefijo CEP publicado válido
+core.geo_prefix,distinct_states,smallint,False,COUNT DISTINCT de UF válidas,Retener valor tipado con semántica de origen,Una referencia por prefijo CEP publicado válido
+core.geo_prefix,dominant_state_share,"numeric(7,6)",True,Votos UF dominante / tuplas distintivas de UF válida y coordenada mundialmente válida,Retener valor tipado con semántica de origen,Una referencia por prefijo CEP publicado válido
+core.geo_prefix,p90_distance_km,double precision,True,Percentil continuo 90 de distancias del universo después de selección de UF/ciudad,Retener valor tipado con semántica de origen,Una referencia por prefijo CEP publicado válido
+core.geo_prefix,geo_quality,text,False,"TR-08. usable, no_majority_uf, no_valid_point, dispersed o heuristic_outside",Retener valor tipado con semántica de origen,Una referencia por prefijo CEP publicado válido
+core.geo_prefix,city_ambiguous,boolean,False,No hay ciudad normalizada con mayoría estricta de tuplas de la UF,Retener valor tipado con semántica de origen,Una referencia por prefijo CEP publicado válido
+core.order_seller,order_id,text,False,core.order_item.order_id,Retener valor tipado con semántica de origen,Par observado pedido-vendedor
+core.order_seller,seller_id,text,False,core.order_item.seller_id,Retener valor tipado con semántica de origen,Par observado pedido-vendedor
+core.order_seller,item_rows,integer,False,COUNT de ítems del par,Retener valor tipado con semántica de origen,Par observado pedido-vendedor
+ops.load_run,run_id,bigint,False,Identidad local de intento,Retener valor tipado con semántica de origen,Intento de carga del release
+ops.load_run,release_key,text,False,SHA-256 de hashes CSV ordenados + versión de esquema + reglas + parámetros canónicos,Retener valor tipado con semántica de origen,Intento de carga del release
+ops.load_run,source_zip_sha256,text,False,SHA del contenedor original,Retener valor tipado con semántica de origen,Intento de carga del release
+ops.load_run,rule_version,text,False,Versión de reglas versionada,Retener valor tipado con semántica de origen,Intento de carga del release
+ops.load_run,status,text,False,"running, failed, passed o unchanged",Retener valor tipado con semántica de origen,Intento de carga del release
+ops.load_run,started_at,timestamp with time zone,False,"Reloj UTC de operación, no datos fuente",Retener valor tipado con semántica de origen,Intento de carga del release
+ops.load_run,finished_at,timestamp with time zone,True,Reloj UTC de cierre,Retener valor tipado con semántica de origen,Intento de carga del release
+ops.load_run,counts,jsonb,True,"Por tabla: filas, errores, flags, censura e importes agregados",Retener valor tipado con semántica de origen,Intento de carga del release
+ops.active_release,singleton,boolean,False,true fijo,Retener valor tipado con semántica de origen,Puntero al único release publicado localmente
+ops.active_release,run_id,bigint,False,ops.load_run.run_id de publicación exitosa,Retener valor tipado con semántica de origen,Puntero al único release publicado localmente
+ops.row_issue,run_id,bigint,False,ops.load_run,Retener valor tipado con semántica de origen,Una regla detectada por registro de un intento
+ops.row_issue,source_table,text,False,Alias contractual del CSV,Retener valor tipado con semántica de origen,Una regla detectada por registro de un intento
+ops.row_issue,source_record_no,bigint,False,"Ordinal de origen, nunca ID externo",Retener valor tipado con semántica de origen,Una regla detectada por registro de un intento
+ops.row_issue,rule_id,text,False,TR o Q de contrato,Retener valor tipado con semántica de origen,Una regla detectada por registro de un intento
+ops.row_issue,severity,text,False,critical/high/medium/low,Retener valor tipado con semántica de origen,Una regla detectada por registro de un intento
+ops.row_issue,disposition,text,False,"retain, quarantine o abort",Retener valor tipado con semántica de origen,Una regla detectada por registro de un intento
+mart.order_fact,order_id,text,False,core.orders.order_id,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,status,text,False,core.orders.status,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,purchased_at,timestamp(0) without time zone,False,core.orders.purchased_at,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,approved_at,timestamp(0) without time zone,True,core.orders.approved_at,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,carrier_at,timestamp(0) without time zone,True,core.orders.carrier_at,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,delivered_at,timestamp(0) without time zone,True,core.orders.delivered_at,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,promised_at,timestamp(0) without time zone,True,core.orders.promised_at,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,purchase_on,date,False,DATE(purchased_at),Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,buyer_id,text,True,core.customer.customer_unique_id vía customer_id,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,buyer_state,varchar(2),True,core.customer.state de ese pedido,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,item_rows,integer,True,COUNT ítems del pedido. NULL si falta grupo,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,seller_count,integer,True,COUNT de core.order_seller por pedido. NULL si falta grupo,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,item_price_brl,numeric,True,SUM precio si todas sus líneas son válidas para reconciliar,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,freight_brl,numeric,True,SUM flete si todas sus líneas son válidas para reconciliar,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,item_total_brl,numeric,True,SUM exacta (price+freight_value) si todas son válidas,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,payment_rows,integer,True,COUNT líneas de pago. NULL si falta grupo,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,payment_total_brl,numeric,True,SUM exacta payment_value si todas son válidas; incluye cero y signos en diagnóstico,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,payment_delta_brl,numeric,True,payment_total_brl - item_total_brl cuando ambos existen,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,reconciliation_state,text,False,"TR-12, casos mutuamente excluyentes",Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,review_rows,integer,True,COUNT reseñas enlazadas por pedido,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,order_review_score,integer,True,"Score de la última reseña con score y fechas válidos, TR-11",Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,review_alt_first,integer,True,Score de la primera reseña válida,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,review_alt_mean,numeric,True,AVG de puntuaciones válidas con fechas válidas,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,approval_seconds,bigint,True,approved_at - purchased_at en segundos si par válido,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,preparation_seconds,bigint,True,carrier_at - approved_at en segundos si par válido,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,transit_seconds,bigint,True,delivered_at - carrier_at en segundos válidos en delivered,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,delivery_seconds,bigint,True,delivered_at - purchased_at en segundos válidos en delivered,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,late_by_day,boolean,True,DATE(delivered_at)>DATE(promised_at) si par elegible,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,late_by_timestamp,boolean,True,delivered_at>promised_at en la misma población que late_by_day,Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.order_fact,order_quality_flags,text[],False,"TR-09: flags de eventos/pares en orden canónico, incluidos estados",Retener valor tipado con semántica de origen,Un pedido anclado en core.orders
+mart.item,order_id,text,False,core.order_item.order_id,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,order_item_id,integer,False,core.order_item.order_item_id,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,seller_id,text,False,core.order_item.seller_id,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,product_id,text,False,core.order_item.product_id,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,price,"numeric(16,2)",True,core.order_item.price,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,freight_value,"numeric(16,2)",True,core.order_item.freight_value,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,shipping_limit_at,timestamp(0) without time zone,True,core.order_item.shipping_limit_at,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,status,text,False,core.orders.status,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,purchase_on,date,False,DATE(core.orders.purchased_at),Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,category_code,text,True,core.product.category_code,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,seller_state,varchar(2),True,core.seller.state,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,buyer_state,varchar(2),True,core.customer.state vía pedido,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,product_weight_g,integer,True,core.product.product_weight_g,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,product_length_cm,integer,True,core.product.product_length_cm,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,product_width_cm,integer,True,core.product.product_width_cm,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,product_height_cm,integer,True,core.product.product_height_cm,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,cep_distance_km,double precision,True,Haversine centros válidos de vendedor y comprador TR-08,Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.item,distance_state,text,False,"Indicador de cobertura, ambigüedad o posible discrepancia UF",Retener valor tipado con semántica de origen,Un ítem enriquecido solo con dimensiones y contexto de pedido
+mart.payment,order_id,text,False,core.payment.order_id,Retener valor tipado con semántica de origen,Una línea de pago con fecha y estado del pedido
+mart.payment,payment_sequential,integer,False,core.payment.payment_sequential,Retener valor tipado con semántica de origen,Una línea de pago con fecha y estado del pedido
+mart.payment,payment_type,text,True,core.payment.payment_type,Retener valor tipado con semántica de origen,Una línea de pago con fecha y estado del pedido
+mart.payment,payment_installments,integer,True,core.payment.payment_installments,Retener valor tipado con semántica de origen,Una línea de pago con fecha y estado del pedido
+mart.payment,payment_value,"numeric(16,2)",True,core.payment.payment_value,Retener valor tipado con semántica de origen,Una línea de pago con fecha y estado del pedido
+mart.payment,status,text,False,core.orders.status,Retener valor tipado con semántica de origen,Una línea de pago con fecha y estado del pedido
+mart.payment,purchase_on,date,False,DATE(core.orders.purchased_at),Retener valor tipado con semántica de origen,Una línea de pago con fecha y estado del pedido
+mart.review,review_id,text,False,core.review.review_id,Retener valor tipado con semántica de origen,"Una reseña con fecha/estado de pedido, sin texto"
+mart.review,order_id,text,False,core.review.order_id,Retener valor tipado con semántica de origen,"Una reseña con fecha/estado de pedido, sin texto"
+mart.review,review_score,integer,True,core.review.review_score,Retener valor tipado con semántica de origen,"Una reseña con fecha/estado de pedido, sin texto"
+mart.review,created_at,timestamp(0) without time zone,True,core.review.created_at,Retener valor tipado con semántica de origen,"Una reseña con fecha/estado de pedido, sin texto"
+mart.review,answered_at,timestamp(0) without time zone,True,core.review.answered_at,Retener valor tipado con semántica de origen,"Una reseña con fecha/estado de pedido, sin texto"
+mart.review,title_present,boolean,False,core.review.title_present,Retener valor tipado con semántica de origen,"Una reseña con fecha/estado de pedido, sin texto"
+mart.review,message_present,boolean,False,core.review.message_present,Retener valor tipado con semántica de origen,"Una reseña con fecha/estado de pedido, sin texto"
+mart.review,status,text,False,core.orders.status,Retener valor tipado con semántica de origen,"Una reseña con fecha/estado de pedido, sin texto"
+mart.review,purchase_on,date,False,DATE(core.orders.purchased_at),Retener valor tipado con semántica de origen,"Una reseña con fecha/estado de pedido, sin texto"
+mart.review,score_valid,boolean,False,review_score IS NOT NULL AND review_score BETWEEN 1 AND 5,Retener valor tipado con semántica de origen,"Una reseña con fecha/estado de pedido, sin texto"
+mart.seller_day,seller_id,text,False,mart.item.seller_id,Retener valor tipado con semántica de origen,"Vendedor y fecha de compra, actividad observada"
+mart.seller_day,purchase_on,date,False,mart.item.purchase_on,Retener valor tipado con semántica de origen,"Vendedor y fecha de compra, actividad observada"
+mart.seller_day,item_rows,bigint,False,COUNT entregados de vendedor×día,Retener valor tipado con semántica de origen,"Vendedor y fecha de compra, actividad observada"
+mart.seller_day,gmv_brl,numeric,True,SUM de price válidos no negativos de los ítems entregados del vendedor×día,Retener valor tipado con semántica de origen,"Vendedor y fecha de compra, actividad observada"
+mart.seller_day,associated_orders,bigint,False,"COUNT de pares order_id y seller_id entregados, tras deduplicar",Retener valor tipado con semántica de origen,"Vendedor y fecha de compra, actividad observada"
+mart.seller_day,mono_review_count,bigint,False,Pedidos entregados monovendedor con score válido,Retener valor tipado con semántica de origen,"Vendedor y fecha de compra, actividad observada"
+mart.seller_day,mono_review_score_sum,bigint,True,SUM order_review_score del mismo set,Retener valor tipado con semántica de origen,"Vendedor y fecha de compra, actividad observada"
+mart.seller_day,mono_late_eligible,bigint,False,Pedidos entregados monovendedor con late_by_day no nulo,Retener valor tipado con semántica de origen,"Vendedor y fecha de compra, actividad observada"
+mart.seller_day,mono_late_count,bigint,False,SUM(late_by_day=true) de esa población,Retener valor tipado con semántica de origen,"Vendedor y fecha de compra, actividad observada"
+mart.product_day,product_id,text,False,mart.item.product_id,Retener valor tipado con semántica de origen,Producto y fecha de compra con ítems entregados
+mart.product_day,purchase_on,date,False,mart.item.purchase_on,Retener valor tipado con semántica de origen,Producto y fecha de compra con ítems entregados
+mart.product_day,item_rows,bigint,False,COUNT de ítems entregados,Retener valor tipado con semántica de origen,Producto y fecha de compra con ítems entregados
+mart.product_day,priced_rows,bigint,False,COUNT de ítems entregados con price elegible,Retener valor tipado con semántica de origen,Producto y fecha de compra con ítems entregados
+mart.product_day,gmv_brl,numeric,True,SUM(price válido) de mismo producto y día,Retener valor tipado con semántica de origen,Producto y fecha de compra con ítems entregados
+mart.product_day,freight_brl,numeric,True,SUM(freight_value válido) de mismo producto y día,Retener valor tipado con semántica de origen,Producto y fecha de compra con ítems entregados
+mart.product_day,associated_orders,bigint,False,"COUNT DISTINCT order_id para ese producto y día, no sumar entre productos",Retener valor tipado con semántica de origen,Producto y fecha de compra con ítems entregados
+mart.buyer_day,buyer_id,text,False,mart.order_fact.buyer_id conocido,Retener valor tipado con semántica de origen,Comprador observado con pedido entregado y día de compra
+mart.buyer_day,purchase_on,date,False,mart.order_fact.purchase_on,Retener valor tipado con semántica de origen,Comprador observado con pedido entregado y día de compra
+mart.buyer_day,orders,bigint,False,COUNT entregados distintos del comprador y día,Retener valor tipado con semántica de origen,Comprador observado con pedido entregado y día de compra
+mart.buyer_day,priced_orders,bigint,False,COUNT de órdenes con item_total_brl no NULL y líneas comercialmente elegibles,Retener valor tipado con semántica de origen,Comprador observado con pedido entregado y día de compra
+mart.buyer_day,historical_spend_brl,numeric,True,SUM de item_total_brl solo sobre esos pedidos del comprador y día,Retener valor tipado con semántica de origen,Comprador observado con pedido entregado y día de compra
+mart.sales_day,purchase_on,date,False,mart.order_fact.purchase_on,Retener valor tipado con semántica de origen,Fecha civil y estado observado con cabeceras
+mart.sales_day,status,text,False,mart.order_fact.status,Retener valor tipado con semántica de origen,Fecha civil y estado observado con cabeceras
+mart.sales_day,orders,bigint,False,COUNT pedido en fecha y estado,Retener valor tipado con semántica de origen,Fecha civil y estado observado con cabeceras
+mart.sales_day,matched_orders,bigint,False,COUNT de pedidos con los dos importes comparables,Retener valor tipado con semántica de origen,Fecha civil y estado observado con cabeceras
+mart.sales_day,item_total_paired_brl,numeric,True,SUM item_total_brl en común,Retener valor tipado con semántica de origen,Fecha civil y estado observado con cabeceras
+mart.sales_day,payment_total_paired_brl,numeric,True,SUM payment_total_brl en común,Retener valor tipado con semántica de origen,Fecha civil y estado observado con cabeceras
+mart.lead,mql_id,text,False,core.lead.mql_id,Retener valor tipado con semántica de origen,Un lead y acuerdo observado opcional
+mart.lead,first_contact_on,date,False,core.lead.first_contact_on,Retener valor tipado con semántica de origen,Un lead y acuerdo observado opcional
+mart.lead,origin,text,True,core.lead.origin,Retener valor tipado con semántica de origen,Un lead y acuerdo observado opcional
+mart.lead,landing_page_id,text,True,core.lead.landing_page_id,Retener valor tipado con semántica de origen,Un lead y acuerdo observado opcional
+mart.lead,won_at,timestamp(0) without time zone,True,core.deal.won_at por mql_id,Retener valor tipado con semántica de origen,Un lead y acuerdo observado opcional
+mart.lead,deal_timing_state,text,False,core.deal.deal_timing_state o no_observed_deal,Retener valor tipado con semántica de origen,Un lead y acuerdo observado opcional
+mart.lead,cycle_days,integer,True,DATE(won_at)-first_contact_on para acuerdos con fechas válidas,Retener valor tipado con semántica de origen,Un lead y acuerdo observado opcional
+mart.lead,outcome_state,text,False,"linked_valid, linked_invalid o no_observed_deal; estado descriptivo de publicación",Retener valor tipado con semántica de origen,Un lead y acuerdo observado opcional
+mart.deal_followup,mql_id,text,False,core.deal.mql_id,Retener valor tipado con semántica de origen,Un acuerdo y un horizonte de observación
+mart.deal_followup,won_at,timestamp(0) without time zone,True,core.deal.won_at,Retener valor tipado con semántica de origen,Un acuerdo y un horizonte de observación
+mart.deal_followup,seller_id_linked,text,True,core.deal.seller_id_linked,Retener valor tipado con semántica de origen,Un acuerdo y un horizonte de observación
+mart.deal_followup,horizon_days,smallint,False,"Producto con {30,60,90}",Retener valor tipado con semántica de origen,Un acuerdo y un horizonte de observación
+mart.deal_followup,window_end_at,timestamp(0) without time zone,True,won_at + horizon_days días,Retener valor tipado con semántica de origen,Un acuerdo y un horizonte de observación
+mart.deal_followup,link_state,text,False,"linked o seller_unmatched, a partir de seller_id_linked",Retener valor tipado con semántica de origen,Un acuerdo y un horizonte de observación
+mart.deal_followup,eligible_window,boolean,False,"won válido, fecha >= fecha operativa inicial y window_end_at <= fin operativo",Retener valor tipado con semántica de origen,Un acuerdo y un horizonte de observación
+mart.deal_followup,post_order_count,bigint,True,"COUNT DISTINCT pedido entregado del par seller_id/order_id dentro [won_at,window_end_at), solo linked + ventana elegible",Retener valor tipado con semántica de origen,Un acuerdo y un horizonte de observación
+mart.deal_followup,first_activity_offset_days,numeric,True,"Primer timestamp elegible menos won_at, en días decimales",Retener valor tipado con semántica de origen,Un acuerdo y un horizonte de observación
+mart.deal_followup,attributable_item_gmv_brl,numeric,True,SUM price elegible de ítems del vendedor dentro del horizonte; falta de líneas da NULL,Retener valor tipado con semántica de origen,Un acuerdo y un horizonte de observación
+mart.coverage_month,series,text,False,"purchase, lead_contact o deal_won",Retener valor tipado con semántica de origen,Serie temporal y mes calendario
+mart.coverage_month,month_start,date,False,core.calendar.month_start,Retener valor tipado con semántica de origen,Serie temporal y mes calendario
+mart.coverage_month,records,bigint,False,"COUNT eventos observados de serie, 0 de registros",Retener valor tipado con semántica de origen,Serie temporal y mes calendario
+mart.coverage_month,observed_days,smallint,False,COUNT DISTINCT día con observación,Retener valor tipado con semántica de origen,Serie temporal y mes calendario
+mart.coverage_month,calendar_days,smallint,False,Días del mes,Retener valor tipado con semántica de origen,Serie temporal y mes calendario
+mart.coverage_month,coverage_status,text,False,"no_observations, sparse_observation, edge o candidate",Retener valor tipado con semántica de origen,Serie temporal y mes calendario
+mart.coverage_month,comparison_ready,boolean,False,CO-01; aplica a serie purchase,Retener valor tipado con semántica de origen,Serie temporal y mes calendario
+mart.geo_coverage,source_side,text,False,customer_record o seller,Retener valor tipado con semántica de origen,Lado geográfico y UF observada del registro
+mart.geo_coverage,state_display,text,False,UF de origen o unknown como rótulo de salida,Retener valor tipado con semántica de origen,Lado geográfico y UF observada del registro
+mart.geo_coverage,population,bigint,False,COUNT de registros de ese lado/UF,Retener valor tipado con semántica de origen,Lado geográfico y UF observada del registro
+mart.geo_coverage,prefix_matched,bigint,False,COUNT con CEP que coincide,Retener valor tipado con semántica de origen,Lado geográfico y UF observada del registro
+mart.geo_coverage,usable_matched,bigint,False,COUNT con referencia usable y misma UF cuando conste,Retener valor tipado con semántica de origen,Lado geográfico y UF observada del registro
+mart.data_quality,run_id,bigint,False,ops.load_run.run_id,Retener valor tipado con semántica de origen,"Intento, tabla y regla, agregado técnico"
+mart.data_quality,source_table,text,False,ops.row_issue.source_table,Retener valor tipado con semántica de origen,"Intento, tabla y regla, agregado técnico"
+mart.data_quality,rule_id,text,False,ops.row_issue.rule_id,Retener valor tipado con semántica de origen,"Intento, tabla y regla, agregado técnico"
+mart.data_quality,affected_rows,bigint,False,COUNT registros con regla por tabla/intento,Retener valor tipado con semántica de origen,"Intento, tabla y regla, agregado técnico"
+mart.data_quality,source_rows,bigint,True,ops.load_run.counts para denominador,Retener valor tipado con semántica de origen,"Intento, tabla y regla, agregado técnico"
+mart.data_quality,severity,text,False,ops.row_issue.severity según versión,Retener valor tipado con semántica de origen,"Intento, tabla y regla, agregado técnico"

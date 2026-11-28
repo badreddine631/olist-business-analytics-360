@@ -1,0 +1,21 @@
+digraph DataFlow {
+  graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.30, ranksep=0.35, fontname="DejaVu Sans"];
+  node [shape=box, style="rounded,filled", fillcolor="#edf3f9", color="#477091", fontname="DejaVu Sans", fontsize=10];
+  edge [color="#547387", arrowsize=0.7, fontname="DejaVu Sans", fontsize=9];
+  start [label="Bloqueo de escritor y verificación de ZIP"];
+  input [label="¿CRC, hashes y esquema válidos?",shape=diamond,fillcolor="#fff1dc"];
+  same [label="¿Release activo idéntico?",shape=diamond,fillcolor="#fff1dc"];
+  unchanged [label="Registrar unchanged"];
+  stage [label="Preparar staging candidato\nIdentificar nulos, flags y cuarentena"];
+  validate [label="¿Invariantes y reconciliación exacta?",shape=diamond,fillcolor="#fff1dc"];
+  fail [label="Error registrado\nConservar release anterior",fillcolor="#fce8e1"];
+  commit [label="Publicación transaccional\nActualizar puntero y cerrar intento",fillcolor="#e4f2ea"];
+  start -> input;
+  input -> fail [label="No"];
+  input -> same [label="Sí"];
+  same -> unchanged [label="Sí"];
+  same -> stage [label="No"];
+  stage -> validate;
+  validate -> fail [label="No"];
+  validate -> commit [label="Sí"];
+}

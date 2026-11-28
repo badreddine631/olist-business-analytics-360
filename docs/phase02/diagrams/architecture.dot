@@ -1,0 +1,18 @@
+digraph Architecture {
+  graph [rankdir=LR, bgcolor="white", pad=0.25, nodesep=0.35, ranksep=0.50, fontname="DejaVu Sans"];
+  node [shape=box, style="rounded,filled", fillcolor="#edf3f9", color="#477091", fontname="DejaVu Sans", fontsize=10];
+  edge [color="#547387", arrowsize=0.7, fontname="DejaVu Sans", fontsize=9];
+  raw [label="Raw local\nZIP inmutable",fillcolor="#fff1dc"];
+  stg [label="stg\n11 tablas tipadas"];
+  core [label="core\nHechos y dimensiones"];
+  ops [label="ops\nIntentos, incidencias, release"];
+  mart [label="mart\nVistas por grano"];
+  functions [label="SQL/Python\nContratos analíticos"];
+  streamlit [label="Streamlit\nFase 09"];
+  reports [label="Informes\nFases 04–08"];
+  bi [label="Power BI opcional\nFase 10"];
+  raw -> stg -> core -> mart -> functions;
+  stg -> ops [label="QA"];
+  ops -> mart [label="Datos de control"];
+  functions -> {reports streamlit bi};
+}

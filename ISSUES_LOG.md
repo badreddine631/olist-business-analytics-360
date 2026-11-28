@@ -19,3 +19,21 @@ El nivel **crítico** identifica un efecto demostrado que puede invalidar un ind
 | I13 | Medio | Límite de verificación externa | Las fichas canónicas dinámicas no expusieron texto. La licencia se confirmó en las variantes indexadas y en las dos copias. Sin digests del editor. [Fuentes](docs/phase01/SOURCES.md) | Verificar términos y versión antes de cualquier uso público posterior. |
 | I14 | Bajo | Observación | 9 pagos cero, 2 líneas de crédito con cero cuotas y espacios de borde en títulos y mensajes. [Métodos](reports/phase01/payment_methods.csv) · [Perfil](reports/phase01/column_profile.csv) | Conservar originales y definir reglas de interpretación con seguimiento de población. |
 | I15 | Alto | Riesgo de publicación | Comentarios y ubicación pueden contener señales identificables. El propósito público del portafolio requiere revisar NC. [Atribución](THIRD_PARTY_NOTICES.md) | Mantener revisión previa, revisión de grupos pequeños y política de no reidentificación. |
+
+## Seguimiento de diseño · v0.2 · 28/11/2026
+
+La [matriz I01–I15](docs/phase02/ISSUE_TREATMENT.md) documenta evidencia, solución, alternativas, población, impacto, prueba y riesgo residual. I12 tiene inventario local confirmado. En I13 sigue parcial la procedencia criptográfica frente al editor. Las mitigaciones restantes se probarán al implementar.
+
+| ID | Nivel | Incidencia de diseño o entorno | Estado / tratamiento |
+|---|---|---|---|
+| I16 | Bajo | Python 3.13.5 avisa de la futura retirada de PurePath.is_reserved en 3.15. | Reproducido en llamada aislada. Mantener Python 3.12 y programar cambio con regresión. D24. |
+| I17 | Medio | Checkout Windows puede alterar hashes de texto con CRLF. | Atributos y preflight de integración. Comprobación de índice Linux con autocrlf true. Windows real pendiente. D23. |
+| I18 | Medio | PostgreSQL y Docker CLI no estaban disponibles en el entorno. | El diseño se verificó documentalmente. Instalación, migraciones y rendimiento planificados. D21. |
+
+
+## Independent Windows review
+
+| ID | Priority | Issue | Status |
+|---|---|---|---|
+| I19 | High | Windows ZIP path normalization bypassed original-name validation. | RESOLVED |
+| I20 | Medium | CRLF line endings prevented byte-for-byte JSON reproduction. | RESOLVED |

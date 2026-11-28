@@ -1,0 +1,3668 @@
+{
+  "stg.customers": {
+    "grain": "Registro de cliente asignado al pedido con ordinal de origen",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "customer_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.customers.customer_id",
+        "rule": "Q-customers-customer_id"
+      },
+      {
+        "name": "customer_unique_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.customers.customer_unique_id",
+        "rule": "Q-customers-customer_unique_id"
+      },
+      {
+        "name": "customer_zip_code_prefix",
+        "type": "varchar(5)",
+        "nullable": true,
+        "lineage": "raw.customers.customer_zip_code_prefix",
+        "rule": "Q-customers-customer_zip_code_prefix"
+      },
+      {
+        "name": "customer_city",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.customers.customer_city",
+        "rule": "Q-customers-customer_city"
+      },
+      {
+        "name": "customer_state",
+        "type": "varchar(2)",
+        "nullable": true,
+        "lineage": "raw.customers.customer_state",
+        "rule": "Q-customers-customer_state"
+      },
+      {
+        "name": "load_run_id",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "ops.load_run",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_file_sha256",
+        "type": "text",
+        "nullable": false,
+        "lineage": "SHA-256 del miembro exacto",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_record_no",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "Ordinal lógico 1..N tras cabecera, multilinea cuenta uno",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "parse_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "ok, marked o reject_candidate; ver reglas",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "load_run_id",
+      "source_record_no"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "load_run_id"
+        ],
+        "target": "ops.load_run",
+        "target_columns": [
+          "run_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "99441 filas v0.1",
+    "indexes": [
+      "PK; sin índices secundarios inicialmente, perfil de carga completa."
+    ],
+    "missing_policy": "Un registro parseado por fila, incluidos inválidos tipificados con flags en ops.row_issue. Error estructural detiene.",
+    "consumers": [
+      "core.customer"
+    ],
+    "constraints": "CHECK source_record_no >= 1; parse_state controlado; las columnas de datos son anulables."
+  },
+  "stg.geolocation": {
+    "grain": "Observación geográfica de prefijo con ordinal de origen",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "geolocation_zip_code_prefix",
+        "type": "varchar(5)",
+        "nullable": true,
+        "lineage": "raw.geolocation.geolocation_zip_code_prefix",
+        "rule": "Q-geolocation-geolocation_zip_code_prefix"
+      },
+      {
+        "name": "geolocation_lat",
+        "type": "double precision",
+        "nullable": true,
+        "lineage": "raw.geolocation.geolocation_lat",
+        "rule": "Q-geolocation-geolocation_lat"
+      },
+      {
+        "name": "geolocation_lng",
+        "type": "double precision",
+        "nullable": true,
+        "lineage": "raw.geolocation.geolocation_lng",
+        "rule": "Q-geolocation-geolocation_lng"
+      },
+      {
+        "name": "geolocation_city",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.geolocation.geolocation_city",
+        "rule": "Q-geolocation-geolocation_city"
+      },
+      {
+        "name": "geolocation_state",
+        "type": "varchar(2)",
+        "nullable": true,
+        "lineage": "raw.geolocation.geolocation_state",
+        "rule": "Q-geolocation-geolocation_state"
+      },
+      {
+        "name": "load_run_id",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "ops.load_run",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_file_sha256",
+        "type": "text",
+        "nullable": false,
+        "lineage": "SHA-256 del miembro exacto",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_record_no",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "Ordinal lógico 1..N tras cabecera, multilinea cuenta uno",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "parse_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "ok, marked o reject_candidate; ver reglas",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "load_run_id",
+      "source_record_no"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "load_run_id"
+        ],
+        "target": "ops.load_run",
+        "target_columns": [
+          "run_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "1000163 filas v0.1",
+    "indexes": [
+      "PK; sin índices secundarios inicialmente, perfil de carga completa."
+    ],
+    "missing_policy": "Un registro parseado por fila, incluidos inválidos tipificados con flags en ops.row_issue. Error estructural detiene.",
+    "consumers": [
+      "core.geo_prefix"
+    ],
+    "constraints": "CHECK source_record_no >= 1; parse_state controlado; las columnas de datos son anulables."
+  },
+  "stg.order_items": {
+    "grain": "Ítem de pedido con ordinal de origen",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.order_items.order_id",
+        "rule": "Q-order_items-order_id"
+      },
+      {
+        "name": "order_item_id",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "raw.order_items.order_item_id",
+        "rule": "Q-order_items-order_item_id"
+      },
+      {
+        "name": "product_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.order_items.product_id",
+        "rule": "Q-order_items-product_id"
+      },
+      {
+        "name": "seller_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.order_items.seller_id",
+        "rule": "Q-order_items-seller_id"
+      },
+      {
+        "name": "shipping_limit_date",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "raw.order_items.shipping_limit_date",
+        "rule": "Q-order_items-shipping_limit_date"
+      },
+      {
+        "name": "price",
+        "type": "numeric(16,2)",
+        "nullable": true,
+        "lineage": "raw.order_items.price",
+        "rule": "Q-order_items-price"
+      },
+      {
+        "name": "freight_value",
+        "type": "numeric(16,2)",
+        "nullable": true,
+        "lineage": "raw.order_items.freight_value",
+        "rule": "Q-order_items-freight_value"
+      },
+      {
+        "name": "load_run_id",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "ops.load_run",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_file_sha256",
+        "type": "text",
+        "nullable": false,
+        "lineage": "SHA-256 del miembro exacto",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_record_no",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "Ordinal lógico 1..N tras cabecera, multilinea cuenta uno",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "parse_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "ok, marked o reject_candidate; ver reglas",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "load_run_id",
+      "source_record_no"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "load_run_id"
+        ],
+        "target": "ops.load_run",
+        "target_columns": [
+          "run_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "112650 filas v0.1",
+    "indexes": [
+      "PK; sin índices secundarios inicialmente, perfil de carga completa."
+    ],
+    "missing_policy": "Un registro parseado por fila, incluidos inválidos tipificados con flags en ops.row_issue. Error estructural detiene.",
+    "consumers": [
+      "core.order_item"
+    ],
+    "constraints": "CHECK source_record_no >= 1; parse_state controlado; las columnas de datos son anulables."
+  },
+  "stg.payments": {
+    "grain": "Registro de pago de pedido con ordinal de origen",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.payments.order_id",
+        "rule": "Q-payments-order_id"
+      },
+      {
+        "name": "payment_sequential",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "raw.payments.payment_sequential",
+        "rule": "Q-payments-payment_sequential"
+      },
+      {
+        "name": "payment_type",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.payments.payment_type",
+        "rule": "Q-payments-payment_type"
+      },
+      {
+        "name": "payment_installments",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "raw.payments.payment_installments",
+        "rule": "Q-payments-payment_installments"
+      },
+      {
+        "name": "payment_value",
+        "type": "numeric(16,2)",
+        "nullable": true,
+        "lineage": "raw.payments.payment_value",
+        "rule": "Q-payments-payment_value"
+      },
+      {
+        "name": "load_run_id",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "ops.load_run",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_file_sha256",
+        "type": "text",
+        "nullable": false,
+        "lineage": "SHA-256 del miembro exacto",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_record_no",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "Ordinal lógico 1..N tras cabecera, multilinea cuenta uno",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "parse_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "ok, marked o reject_candidate; ver reglas",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "load_run_id",
+      "source_record_no"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "load_run_id"
+        ],
+        "target": "ops.load_run",
+        "target_columns": [
+          "run_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "103886 filas v0.1",
+    "indexes": [
+      "PK; sin índices secundarios inicialmente, perfil de carga completa."
+    ],
+    "missing_policy": "Un registro parseado por fila, incluidos inválidos tipificados con flags en ops.row_issue. Error estructural detiene.",
+    "consumers": [
+      "core.payment"
+    ],
+    "constraints": "CHECK source_record_no >= 1; parse_state controlado; las columnas de datos son anulables."
+  },
+  "stg.reviews": {
+    "grain": "Registro de reseña vinculado a pedido con ordinal de origen",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "review_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.reviews.review_id",
+        "rule": "Q-reviews-review_id"
+      },
+      {
+        "name": "order_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.reviews.order_id",
+        "rule": "Q-reviews-order_id"
+      },
+      {
+        "name": "review_score",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "raw.reviews.review_score",
+        "rule": "Q-reviews-review_score"
+      },
+      {
+        "name": "review_comment_title",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.reviews.review_comment_title",
+        "rule": "Q-reviews-review_comment_title"
+      },
+      {
+        "name": "review_comment_message",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.reviews.review_comment_message",
+        "rule": "Q-reviews-review_comment_message"
+      },
+      {
+        "name": "review_creation_date",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "raw.reviews.review_creation_date",
+        "rule": "Q-reviews-review_creation_date"
+      },
+      {
+        "name": "review_answer_timestamp",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "raw.reviews.review_answer_timestamp",
+        "rule": "Q-reviews-review_answer_timestamp"
+      },
+      {
+        "name": "load_run_id",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "ops.load_run",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_file_sha256",
+        "type": "text",
+        "nullable": false,
+        "lineage": "SHA-256 del miembro exacto",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_record_no",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "Ordinal lógico 1..N tras cabecera, multilinea cuenta uno",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "parse_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "ok, marked o reject_candidate; ver reglas",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "load_run_id",
+      "source_record_no"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "load_run_id"
+        ],
+        "target": "ops.load_run",
+        "target_columns": [
+          "run_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "99224 filas v0.1",
+    "indexes": [
+      "PK; sin índices secundarios inicialmente, perfil de carga completa."
+    ],
+    "missing_policy": "Un registro parseado por fila, incluidos inválidos tipificados con flags en ops.row_issue. Error estructural detiene.",
+    "consumers": [
+      "core.review"
+    ],
+    "constraints": "CHECK source_record_no >= 1; parse_state controlado; las columnas de datos son anulables."
+  },
+  "stg.orders": {
+    "grain": "Pedido con ordinal de origen",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.orders.order_id",
+        "rule": "Q-orders-order_id"
+      },
+      {
+        "name": "customer_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.orders.customer_id",
+        "rule": "Q-orders-customer_id"
+      },
+      {
+        "name": "order_status",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.orders.order_status",
+        "rule": "Q-orders-order_status"
+      },
+      {
+        "name": "order_purchase_timestamp",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "raw.orders.order_purchase_timestamp",
+        "rule": "Q-orders-order_purchase_timestamp"
+      },
+      {
+        "name": "order_approved_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "raw.orders.order_approved_at",
+        "rule": "Q-orders-order_approved_at"
+      },
+      {
+        "name": "order_delivered_carrier_date",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "raw.orders.order_delivered_carrier_date",
+        "rule": "Q-orders-order_delivered_carrier_date"
+      },
+      {
+        "name": "order_delivered_customer_date",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "raw.orders.order_delivered_customer_date",
+        "rule": "Q-orders-order_delivered_customer_date"
+      },
+      {
+        "name": "order_estimated_delivery_date",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "raw.orders.order_estimated_delivery_date",
+        "rule": "Q-orders-order_estimated_delivery_date"
+      },
+      {
+        "name": "load_run_id",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "ops.load_run",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_file_sha256",
+        "type": "text",
+        "nullable": false,
+        "lineage": "SHA-256 del miembro exacto",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_record_no",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "Ordinal lógico 1..N tras cabecera, multilinea cuenta uno",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "parse_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "ok, marked o reject_candidate; ver reglas",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "load_run_id",
+      "source_record_no"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "load_run_id"
+        ],
+        "target": "ops.load_run",
+        "target_columns": [
+          "run_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "99441 filas v0.1",
+    "indexes": [
+      "PK; sin índices secundarios inicialmente, perfil de carga completa."
+    ],
+    "missing_policy": "Un registro parseado por fila, incluidos inválidos tipificados con flags en ops.row_issue. Error estructural detiene.",
+    "consumers": [
+      "core.orders"
+    ],
+    "constraints": "CHECK source_record_no >= 1; parse_state controlado; las columnas de datos son anulables."
+  },
+  "stg.products": {
+    "grain": "Producto con ordinal de origen",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "product_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.products.product_id",
+        "rule": "Q-products-product_id"
+      },
+      {
+        "name": "product_category_name",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.products.product_category_name",
+        "rule": "Q-products-product_category_name"
+      },
+      {
+        "name": "product_name_lenght",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "raw.products.product_name_lenght",
+        "rule": "Q-products-product_name_lenght"
+      },
+      {
+        "name": "product_description_lenght",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "raw.products.product_description_lenght",
+        "rule": "Q-products-product_description_lenght"
+      },
+      {
+        "name": "product_photos_qty",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "raw.products.product_photos_qty",
+        "rule": "Q-products-product_photos_qty"
+      },
+      {
+        "name": "product_weight_g",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "raw.products.product_weight_g",
+        "rule": "Q-products-product_weight_g"
+      },
+      {
+        "name": "product_length_cm",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "raw.products.product_length_cm",
+        "rule": "Q-products-product_length_cm"
+      },
+      {
+        "name": "product_height_cm",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "raw.products.product_height_cm",
+        "rule": "Q-products-product_height_cm"
+      },
+      {
+        "name": "product_width_cm",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "raw.products.product_width_cm",
+        "rule": "Q-products-product_width_cm"
+      },
+      {
+        "name": "load_run_id",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "ops.load_run",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_file_sha256",
+        "type": "text",
+        "nullable": false,
+        "lineage": "SHA-256 del miembro exacto",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_record_no",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "Ordinal lógico 1..N tras cabecera, multilinea cuenta uno",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "parse_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "ok, marked o reject_candidate; ver reglas",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "load_run_id",
+      "source_record_no"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "load_run_id"
+        ],
+        "target": "ops.load_run",
+        "target_columns": [
+          "run_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "32951 filas v0.1",
+    "indexes": [
+      "PK; sin índices secundarios inicialmente, perfil de carga completa."
+    ],
+    "missing_policy": "Un registro parseado por fila, incluidos inválidos tipificados con flags en ops.row_issue. Error estructural detiene.",
+    "consumers": [
+      "core.product"
+    ],
+    "constraints": "CHECK source_record_no >= 1; parse_state controlado; las columnas de datos son anulables."
+  },
+  "stg.sellers": {
+    "grain": "Vendedor con ordinal de origen",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "seller_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.sellers.seller_id",
+        "rule": "Q-sellers-seller_id"
+      },
+      {
+        "name": "seller_zip_code_prefix",
+        "type": "varchar(5)",
+        "nullable": true,
+        "lineage": "raw.sellers.seller_zip_code_prefix",
+        "rule": "Q-sellers-seller_zip_code_prefix"
+      },
+      {
+        "name": "seller_city",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.sellers.seller_city",
+        "rule": "Q-sellers-seller_city"
+      },
+      {
+        "name": "seller_state",
+        "type": "varchar(2)",
+        "nullable": true,
+        "lineage": "raw.sellers.seller_state",
+        "rule": "Q-sellers-seller_state"
+      },
+      {
+        "name": "load_run_id",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "ops.load_run",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_file_sha256",
+        "type": "text",
+        "nullable": false,
+        "lineage": "SHA-256 del miembro exacto",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_record_no",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "Ordinal lógico 1..N tras cabecera, multilinea cuenta uno",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "parse_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "ok, marked o reject_candidate; ver reglas",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "load_run_id",
+      "source_record_no"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "load_run_id"
+        ],
+        "target": "ops.load_run",
+        "target_columns": [
+          "run_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "3095 filas v0.1",
+    "indexes": [
+      "PK; sin índices secundarios inicialmente, perfil de carga completa."
+    ],
+    "missing_policy": "Un registro parseado por fila, incluidos inválidos tipificados con flags en ops.row_issue. Error estructural detiene.",
+    "consumers": [
+      "core.seller"
+    ],
+    "constraints": "CHECK source_record_no >= 1; parse_state controlado; las columnas de datos son anulables."
+  },
+  "stg.category_translation": {
+    "grain": "Entrada de traducción con ordinal de origen",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "product_category_name",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.category_translation.product_category_name",
+        "rule": "Q-category_translation-product_category_name"
+      },
+      {
+        "name": "product_category_name_english",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.category_translation.product_category_name_english",
+        "rule": "Q-category_translation-product_category_name_english"
+      },
+      {
+        "name": "load_run_id",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "ops.load_run",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_file_sha256",
+        "type": "text",
+        "nullable": false,
+        "lineage": "SHA-256 del miembro exacto",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_record_no",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "Ordinal lógico 1..N tras cabecera, multilinea cuenta uno",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "parse_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "ok, marked o reject_candidate; ver reglas",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "load_run_id",
+      "source_record_no"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "load_run_id"
+        ],
+        "target": "ops.load_run",
+        "target_columns": [
+          "run_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "71 filas v0.1",
+    "indexes": [
+      "PK; sin índices secundarios inicialmente, perfil de carga completa."
+    ],
+    "missing_policy": "Un registro parseado por fila, incluidos inválidos tipificados con flags en ops.row_issue. Error estructural detiene.",
+    "consumers": [
+      "core.category"
+    ],
+    "constraints": "CHECK source_record_no >= 1; parse_state controlado; las columnas de datos son anulables."
+  },
+  "stg.closed_deals": {
+    "grain": "Acuerdo ganado observado con ordinal de origen",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "mql_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.closed_deals.mql_id",
+        "rule": "Q-closed_deals-mql_id"
+      },
+      {
+        "name": "seller_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.closed_deals.seller_id",
+        "rule": "Q-closed_deals-seller_id"
+      },
+      {
+        "name": "sdr_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.closed_deals.sdr_id",
+        "rule": "Q-closed_deals-sdr_id"
+      },
+      {
+        "name": "sr_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.closed_deals.sr_id",
+        "rule": "Q-closed_deals-sr_id"
+      },
+      {
+        "name": "won_date",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "raw.closed_deals.won_date",
+        "rule": "Q-closed_deals-won_date"
+      },
+      {
+        "name": "business_segment",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.closed_deals.business_segment",
+        "rule": "Q-closed_deals-business_segment"
+      },
+      {
+        "name": "lead_type",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.closed_deals.lead_type",
+        "rule": "Q-closed_deals-lead_type"
+      },
+      {
+        "name": "lead_behaviour_profile",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.closed_deals.lead_behaviour_profile",
+        "rule": "Q-closed_deals-lead_behaviour_profile"
+      },
+      {
+        "name": "has_company",
+        "type": "boolean",
+        "nullable": true,
+        "lineage": "raw.closed_deals.has_company",
+        "rule": "Q-closed_deals-has_company"
+      },
+      {
+        "name": "has_gtin",
+        "type": "boolean",
+        "nullable": true,
+        "lineage": "raw.closed_deals.has_gtin",
+        "rule": "Q-closed_deals-has_gtin"
+      },
+      {
+        "name": "average_stock",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.closed_deals.average_stock",
+        "rule": "Q-closed_deals-average_stock"
+      },
+      {
+        "name": "business_type",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.closed_deals.business_type",
+        "rule": "Q-closed_deals-business_type"
+      },
+      {
+        "name": "declared_product_catalog_size",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "raw.closed_deals.declared_product_catalog_size",
+        "rule": "Q-closed_deals-declared_product_catalog_size"
+      },
+      {
+        "name": "declared_monthly_revenue",
+        "type": "numeric(16,2)",
+        "nullable": true,
+        "lineage": "raw.closed_deals.declared_monthly_revenue",
+        "rule": "Q-closed_deals-declared_monthly_revenue"
+      },
+      {
+        "name": "load_run_id",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "ops.load_run",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_file_sha256",
+        "type": "text",
+        "nullable": false,
+        "lineage": "SHA-256 del miembro exacto",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_record_no",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "Ordinal lógico 1..N tras cabecera, multilinea cuenta uno",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "parse_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "ok, marked o reject_candidate; ver reglas",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "load_run_id",
+      "source_record_no"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "load_run_id"
+        ],
+        "target": "ops.load_run",
+        "target_columns": [
+          "run_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "842 filas v0.1",
+    "indexes": [
+      "PK; sin índices secundarios inicialmente, perfil de carga completa."
+    ],
+    "missing_policy": "Un registro parseado por fila, incluidos inválidos tipificados con flags en ops.row_issue. Error estructural detiene.",
+    "consumers": [
+      "core.deal"
+    ],
+    "constraints": "CHECK source_record_no >= 1; parse_state controlado; las columnas de datos son anulables."
+  },
+  "stg.leads": {
+    "grain": "Lead cualificado muestreado con ordinal de origen",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "mql_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.leads.mql_id",
+        "rule": "Q-leads-mql_id"
+      },
+      {
+        "name": "first_contact_date",
+        "type": "date",
+        "nullable": true,
+        "lineage": "raw.leads.first_contact_date",
+        "rule": "Q-leads-first_contact_date"
+      },
+      {
+        "name": "landing_page_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.leads.landing_page_id",
+        "rule": "Q-leads-landing_page_id"
+      },
+      {
+        "name": "origin",
+        "type": "text",
+        "nullable": true,
+        "lineage": "raw.leads.origin",
+        "rule": "Q-leads-origin"
+      },
+      {
+        "name": "load_run_id",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "ops.load_run",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_file_sha256",
+        "type": "text",
+        "nullable": false,
+        "lineage": "SHA-256 del miembro exacto",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_record_no",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "Ordinal lógico 1..N tras cabecera, multilinea cuenta uno",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "parse_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "ok, marked o reject_candidate; ver reglas",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "load_run_id",
+      "source_record_no"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "load_run_id"
+        ],
+        "target": "ops.load_run",
+        "target_columns": [
+          "run_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "8000 filas v0.1",
+    "indexes": [
+      "PK; sin índices secundarios inicialmente, perfil de carga completa."
+    ],
+    "missing_policy": "Un registro parseado por fila, incluidos inválidos tipificados con flags en ops.row_issue. Error estructural detiene.",
+    "consumers": [
+      "core.lead"
+    ],
+    "constraints": "CHECK source_record_no >= 1; parse_state controlado; las columnas de datos son anulables."
+  },
+  "core.customer": {
+    "grain": "Registro de cliente asignado al pedido",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "customer_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "stg.customers.customer_id",
+        "rule": "Q-customers-customer_id"
+      },
+      {
+        "name": "customer_unique_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.customers.customer_unique_id",
+        "rule": "Q-customers-customer_unique_id"
+      },
+      {
+        "name": "zip_prefix",
+        "type": "varchar(5)",
+        "nullable": true,
+        "lineage": "stg.customers.customer_zip_code_prefix",
+        "rule": "Q-customers-customer_zip_code_prefix"
+      },
+      {
+        "name": "city",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.customers.customer_city",
+        "rule": "Q-customers-customer_city"
+      },
+      {
+        "name": "state",
+        "type": "varchar(2)",
+        "nullable": true,
+        "lineage": "stg.customers.customer_state",
+        "rule": "Q-customers-customer_state"
+      }
+    ],
+    "key": [
+      "customer_id"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "customer_unique_id"
+        ],
+        "target": "core.buyer",
+        "target_columns": [
+          "buyer_id"
+        ],
+        "cardinality": "N:0..1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "99441 filas v0.1 elegibles por identidad, conservar cobertura con flags; validar reg. fase 03.",
+    "indexes": [
+      "(customer_unique_id) para compradores e historia por pedido"
+    ],
+    "missing_policy": "PK/FK estrictas según contrato. Valores opcionales nulos permanecen. Quarantena con linaje y alerta antes de publicar.",
+    "consumers": [
+      "mart y consumidores del modelo"
+    ],
+    "constraints": "No crear claves o categorías ficticias; validar dominios de source_columns.csv."
+  },
+  "core.orders": {
+    "grain": "Pedido",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "stg.orders.order_id",
+        "rule": "Q-orders-order_id"
+      },
+      {
+        "name": "customer_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "stg.orders.customer_id",
+        "rule": "Q-orders-customer_id"
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "nullable": false,
+        "lineage": "stg.orders.order_status",
+        "rule": "Q-orders-order_status"
+      },
+      {
+        "name": "purchased_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": false,
+        "lineage": "stg.orders.order_purchase_timestamp",
+        "rule": "Q-orders-order_purchase_timestamp"
+      },
+      {
+        "name": "approved_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "stg.orders.order_approved_at",
+        "rule": "Q-orders-order_approved_at"
+      },
+      {
+        "name": "carrier_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "stg.orders.order_delivered_carrier_date",
+        "rule": "Q-orders-order_delivered_carrier_date"
+      },
+      {
+        "name": "delivered_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "stg.orders.order_delivered_customer_date",
+        "rule": "Q-orders-order_delivered_customer_date"
+      },
+      {
+        "name": "promised_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "stg.orders.order_estimated_delivery_date",
+        "rule": "Q-orders-order_estimated_delivery_date"
+      }
+    ],
+    "key": [
+      "order_id"
+    ],
+    "unique": [
+      [
+        "customer_id"
+      ]
+    ],
+    "foreign_keys": [
+      {
+        "columns": [
+          "customer_id"
+        ],
+        "target": "core.customer",
+        "target_columns": [
+          "customer_id"
+        ],
+        "cardinality": "1:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "99441 filas v0.1 elegibles por identidad, conservar cobertura con flags; validar reg. fase 03.",
+    "indexes": [
+      "(purchased_at, status) para cortes y estados; UK(customer_id) observado y reaprobable"
+    ],
+    "missing_policy": "Identidad/pedido-cliente y fecha de compra obligatorias. Eventos secundarios nulos o invertidos permanecen con reglas en mart.order.",
+    "consumers": [
+      "mart y consumidores del modelo"
+    ],
+    "constraints": "CHECK status IN (approved,canceled,created,delivered,invoiced,processing,shipped,unavailable); UK customer_id."
+  },
+  "core.order_item": {
+    "grain": "Ítem de pedido",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "stg.order_items.order_id",
+        "rule": "Q-order_items-order_id"
+      },
+      {
+        "name": "order_item_id",
+        "type": "integer",
+        "nullable": false,
+        "lineage": "stg.order_items.order_item_id",
+        "rule": "Q-order_items-order_item_id"
+      },
+      {
+        "name": "product_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "stg.order_items.product_id",
+        "rule": "Q-order_items-product_id"
+      },
+      {
+        "name": "seller_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "stg.order_items.seller_id",
+        "rule": "Q-order_items-seller_id"
+      },
+      {
+        "name": "shipping_limit_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "stg.order_items.shipping_limit_date",
+        "rule": "Q-order_items-shipping_limit_date"
+      },
+      {
+        "name": "price",
+        "type": "numeric(16,2)",
+        "nullable": true,
+        "lineage": "stg.order_items.price",
+        "rule": "Q-order_items-price"
+      },
+      {
+        "name": "freight_value",
+        "type": "numeric(16,2)",
+        "nullable": true,
+        "lineage": "stg.order_items.freight_value",
+        "rule": "Q-order_items-freight_value"
+      }
+    ],
+    "key": [
+      "order_id",
+      "order_item_id"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "order_id"
+        ],
+        "target": "core.orders",
+        "target_columns": [
+          "order_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      },
+      {
+        "columns": [
+          "product_id"
+        ],
+        "target": "core.product",
+        "target_columns": [
+          "product_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      },
+      {
+        "columns": [
+          "seller_id"
+        ],
+        "target": "core.seller",
+        "target_columns": [
+          "seller_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "112650 filas v0.1 elegibles por identidad, conservar cobertura con flags; validar reg. fase 03.",
+    "indexes": [
+      "(seller_id, order_id) para selección sin multiplicar; (product_id, order_id) para cesta/filtro"
+    ],
+    "missing_policy": "PK/FK estrictas según contrato. Valores opcionales nulos permanecen. Quarantena con linaje y alerta antes de publicar.",
+    "consumers": [
+      "mart y consumidores del modelo"
+    ],
+    "constraints": "CHECK order_item_id>0; conservar negativos tipados con elegibilidad comercial aparte."
+  },
+  "core.payment": {
+    "grain": "Registro de pago de pedido",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "stg.payments.order_id",
+        "rule": "Q-payments-order_id"
+      },
+      {
+        "name": "payment_sequential",
+        "type": "integer",
+        "nullable": false,
+        "lineage": "stg.payments.payment_sequential",
+        "rule": "Q-payments-payment_sequential"
+      },
+      {
+        "name": "payment_type",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.payments.payment_type",
+        "rule": "Q-payments-payment_type"
+      },
+      {
+        "name": "payment_installments",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "stg.payments.payment_installments",
+        "rule": "Q-payments-payment_installments"
+      },
+      {
+        "name": "payment_value",
+        "type": "numeric(16,2)",
+        "nullable": true,
+        "lineage": "stg.payments.payment_value",
+        "rule": "Q-payments-payment_value"
+      }
+    ],
+    "key": [
+      "order_id",
+      "payment_sequential"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "order_id"
+        ],
+        "target": "core.orders",
+        "target_columns": [
+          "order_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "103886 filas v0.1 elegibles por identidad, conservar cobertura con flags; validar reg. fase 03.",
+    "indexes": [
+      "PK comienza por order_id y sirve para agrupar por pedido"
+    ],
+    "missing_policy": "PK/FK estrictas según contrato. Valores opcionales nulos permanecen. Quarantena con linaje y alerta antes de publicar.",
+    "consumers": [
+      "mart y consumidores del modelo"
+    ],
+    "constraints": "CHECK payment_sequential>0; importe negativo se retiene y se marca. NULL distinto de cero."
+  },
+  "core.review": {
+    "grain": "Registro de reseña vinculado a pedido",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "review_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "stg.reviews.review_id",
+        "rule": "Q-reviews-review_id"
+      },
+      {
+        "name": "order_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "stg.reviews.order_id",
+        "rule": "Q-reviews-order_id"
+      },
+      {
+        "name": "review_score",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "stg.reviews.review_score",
+        "rule": "Q-reviews-review_score"
+      },
+      {
+        "name": "title_present",
+        "type": "boolean",
+        "nullable": false,
+        "lineage": "(stg.reviews.review_comment_title IS NOT NULL)",
+        "rule": "Q-reviews-review_comment_title"
+      },
+      {
+        "name": "message_present",
+        "type": "boolean",
+        "nullable": false,
+        "lineage": "(stg.reviews.review_comment_message IS NOT NULL)",
+        "rule": "Q-reviews-review_comment_message"
+      },
+      {
+        "name": "created_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "stg.reviews.review_creation_date",
+        "rule": "Q-reviews-review_creation_date"
+      },
+      {
+        "name": "answered_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "stg.reviews.review_answer_timestamp",
+        "rule": "Q-reviews-review_answer_timestamp"
+      }
+    ],
+    "key": [
+      "review_id",
+      "order_id"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "order_id"
+        ],
+        "target": "core.orders",
+        "target_columns": [
+          "order_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "99224 filas v0.1 elegibles por identidad, conservar cobertura con flags; validar reg. fase 03.",
+    "indexes": [
+      "(order_id, answered_at DESC, review_id) para ranking; review_id no es UK"
+    ],
+    "missing_policy": "Par válido es identidad. Score/formato temporal incompletos afectan resumen, no retención. Texto permanece restringido en stg.",
+    "consumers": [
+      "mart y consumidores del modelo"
+    ],
+    "constraints": "CHECK score can be NULL or 1..5 in analytic projection only; raw/typed out-of-range remains and never enters mart score."
+  },
+  "core.product": {
+    "grain": "Producto",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "product_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "stg.products.product_id",
+        "rule": "Q-products-product_id"
+      },
+      {
+        "name": "category_code",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.products.product_category_name",
+        "rule": "Q-products-product_category_name"
+      },
+      {
+        "name": "product_name_length",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "stg.products.product_name_lenght",
+        "rule": "Q-products-product_name_lenght"
+      },
+      {
+        "name": "product_description_length",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "stg.products.product_description_lenght",
+        "rule": "Q-products-product_description_lenght"
+      },
+      {
+        "name": "product_photos_qty",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "stg.products.product_photos_qty",
+        "rule": "Q-products-product_photos_qty"
+      },
+      {
+        "name": "product_weight_g",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "stg.products.product_weight_g",
+        "rule": "Q-products-product_weight_g"
+      },
+      {
+        "name": "product_length_cm",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "stg.products.product_length_cm",
+        "rule": "Q-products-product_length_cm"
+      },
+      {
+        "name": "product_height_cm",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "stg.products.product_height_cm",
+        "rule": "Q-products-product_height_cm"
+      },
+      {
+        "name": "product_width_cm",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "stg.products.product_width_cm",
+        "rule": "Q-products-product_width_cm"
+      }
+    ],
+    "key": [
+      "product_id"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "category_code"
+        ],
+        "target": "core.category",
+        "target_columns": [
+          "category_code"
+        ],
+        "cardinality": "N:0..1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "32951 filas v0.1 elegibles por identidad, conservar cobertura con flags; validar reg. fase 03.",
+    "indexes": [
+      "(category_code, product_id) si el plan muestra beneficio en lectura por categoría"
+    ],
+    "missing_policy": "NULL en categoría ausente, nunca etiqueta UNK física; categoría sin traducción sí tiene fila en dimensión.",
+    "consumers": [
+      "mart y consumidores del modelo"
+    ],
+    "constraints": "No crear claves o categorías ficticias; validar dominios de source_columns.csv."
+  },
+  "core.seller": {
+    "grain": "Vendedor",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "seller_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "stg.sellers.seller_id",
+        "rule": "Q-sellers-seller_id"
+      },
+      {
+        "name": "zip_prefix",
+        "type": "varchar(5)",
+        "nullable": true,
+        "lineage": "stg.sellers.seller_zip_code_prefix",
+        "rule": "Q-sellers-seller_zip_code_prefix"
+      },
+      {
+        "name": "city",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.sellers.seller_city",
+        "rule": "Q-sellers-seller_city"
+      },
+      {
+        "name": "state",
+        "type": "varchar(2)",
+        "nullable": true,
+        "lineage": "stg.sellers.seller_state",
+        "rule": "Q-sellers-seller_state"
+      }
+    ],
+    "key": [
+      "seller_id"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "3095 filas v0.1 elegibles por identidad, conservar cobertura con flags; validar reg. fase 03.",
+    "indexes": [
+      "PK; secundarios condicionados por EXPLAIN real"
+    ],
+    "missing_policy": "PK/FK estrictas según contrato. Valores opcionales nulos permanecen. Quarantena con linaje y alerta antes de publicar.",
+    "consumers": [
+      "mart y consumidores del modelo"
+    ],
+    "constraints": "No crear claves o categorías ficticias; validar dominios de source_columns.csv."
+  },
+  "core.category": {
+    "grain": "Entrada de traducción",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "category_code",
+        "type": "text",
+        "nullable": false,
+        "lineage": "UNION DISTINCT de etiquetas presentes en stg.products y stg.category_translation",
+        "rule": "Q-category_translation-product_category_name"
+      },
+      {
+        "name": "category_label_en",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.category_translation.product_category_name_english",
+        "rule": "Q-category_translation-product_category_name_english"
+      }
+    ],
+    "key": [
+      "category_code"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "73 categorías presentes en productos o traducciones, por UNION DISTINCT; traducción anulable.",
+    "indexes": [
+      "PK; secundarios condicionados por EXPLAIN real"
+    ],
+    "missing_policy": "PK/FK estrictas según contrato. Valores opcionales nulos permanecen. Quarantena con linaje y alerta antes de publicar.",
+    "consumers": [
+      "mart y consumidores del modelo"
+    ],
+    "constraints": "PK category_code no vacío. Traducción anulable; conflicto de traducciones no se elige al azar."
+  },
+  "core.deal": {
+    "grain": "Acuerdo ganado observado",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "mql_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "stg.closed_deals.mql_id",
+        "rule": "Q-closed_deals-mql_id"
+      },
+      {
+        "name": "seller_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.closed_deals.seller_id",
+        "rule": "Q-closed_deals-seller_id"
+      },
+      {
+        "name": "sdr_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.closed_deals.sdr_id",
+        "rule": "Q-closed_deals-sdr_id"
+      },
+      {
+        "name": "sr_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.closed_deals.sr_id",
+        "rule": "Q-closed_deals-sr_id"
+      },
+      {
+        "name": "won_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "stg.closed_deals.won_date",
+        "rule": "Q-closed_deals-won_date"
+      },
+      {
+        "name": "business_segment",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.closed_deals.business_segment",
+        "rule": "Q-closed_deals-business_segment"
+      },
+      {
+        "name": "lead_type",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.closed_deals.lead_type",
+        "rule": "Q-closed_deals-lead_type"
+      },
+      {
+        "name": "lead_behaviour_profile",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.closed_deals.lead_behaviour_profile",
+        "rule": "Q-closed_deals-lead_behaviour_profile"
+      },
+      {
+        "name": "has_company",
+        "type": "boolean",
+        "nullable": true,
+        "lineage": "stg.closed_deals.has_company",
+        "rule": "Q-closed_deals-has_company"
+      },
+      {
+        "name": "has_gtin",
+        "type": "boolean",
+        "nullable": true,
+        "lineage": "stg.closed_deals.has_gtin",
+        "rule": "Q-closed_deals-has_gtin"
+      },
+      {
+        "name": "average_stock",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.closed_deals.average_stock",
+        "rule": "Q-closed_deals-average_stock"
+      },
+      {
+        "name": "business_type",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.closed_deals.business_type",
+        "rule": "Q-closed_deals-business_type"
+      },
+      {
+        "name": "declared_product_catalog_size",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "stg.closed_deals.declared_product_catalog_size",
+        "rule": "Q-closed_deals-declared_product_catalog_size"
+      },
+      {
+        "name": "declared_monthly_revenue",
+        "type": "numeric(16,2)",
+        "nullable": true,
+        "lineage": "stg.closed_deals.declared_monthly_revenue",
+        "rule": "Q-closed_deals-declared_monthly_revenue"
+      },
+      {
+        "name": "seller_id_linked",
+        "type": "text",
+        "nullable": true,
+        "lineage": "LEFT lookup exacto en core.seller por seller_id observado",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "deal_timing_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "TR-16. Válido, fecha ausente o acuerdo anterior al día de contacto",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "declared_revenue_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "TR-16. missing, zero_observed, positive_observed o negative",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "mql_id"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "mql_id"
+        ],
+        "target": "core.lead",
+        "target_columns": [
+          "mql_id"
+        ],
+        "cardinality": "0..1:1",
+        "enforcement": "FK"
+      },
+      {
+        "columns": [
+          "seller_id_linked"
+        ],
+        "target": "core.seller",
+        "target_columns": [
+          "seller_id"
+        ],
+        "cardinality": "N:0..1",
+        "enforcement": "optional FK derived; raw seller_id unconstrained"
+      }
+    ],
+    "expected_volume": "842 filas v0.1 elegibles por identidad, conservar cobertura con flags; validar reg. fase 03.",
+    "indexes": [
+      "(seller_id_linked, won_at) para seguimiento; seller_id observado sin UK"
+    ],
+    "missing_policy": "Acuerdo preservado con seller_id observado y FK nullable separada. Ausencia de lead esperado es falla estricta.",
+    "consumers": [
+      "mart y consumidores del modelo"
+    ],
+    "constraints": "CHECK seller_id_linked IS NULL OR seller_id_linked=seller_id. No FK ni UK para seller_id observado."
+  },
+  "core.lead": {
+    "grain": "Lead cualificado muestreado",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "mql_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "stg.leads.mql_id",
+        "rule": "Q-leads-mql_id"
+      },
+      {
+        "name": "first_contact_on",
+        "type": "date",
+        "nullable": false,
+        "lineage": "stg.leads.first_contact_date",
+        "rule": "Q-leads-first_contact_date"
+      },
+      {
+        "name": "landing_page_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.leads.landing_page_id",
+        "rule": "Q-leads-landing_page_id"
+      },
+      {
+        "name": "origin",
+        "type": "text",
+        "nullable": true,
+        "lineage": "stg.leads.origin",
+        "rule": "Q-leads-origin"
+      }
+    ],
+    "key": [
+      "mql_id"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "8000 filas v0.1 elegibles por identidad, conservar cobertura con flags; validar reg. fase 03.",
+    "indexes": [
+      "(first_contact_on, origin) para cohortes"
+    ],
+    "missing_policy": "PK/FK estrictas según contrato. Valores opcionales nulos permanecen. Quarantena con linaje y alerta antes de publicar.",
+    "consumers": [
+      "mart y consumidores del modelo"
+    ],
+    "constraints": "No crear claves o categorías ficticias; validar dominios de source_columns.csv."
+  },
+  "core.buyer": {
+    "grain": "Comprador observado por identidad persistente",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "buyer_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "DISTINCT core.customer.customer_unique_id conceptual, se construye desde stg.customers antes de core.customer",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "buyer_id"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "96.096 en v0.1",
+    "indexes": [
+      "PK"
+    ],
+    "missing_policy": "Sin dirección fija en esta dimensión. No unir NULL a valores ficticios.",
+    "consumers": [
+      "core.customer",
+      "mart.buyer_day"
+    ],
+    "constraints": "Identificador de la publicación, sin inferencia de persona fuera de la muestra."
+  },
+  "core.calendar": {
+    "grain": "Día de calendario civil local al extracto",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "calendar_date",
+        "type": "date",
+        "nullable": false,
+        "lineage": "Serie de días desde mínimo de los eventos/cortes analíticos aplicables",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "month_start",
+        "type": "date",
+        "nullable": false,
+        "lineage": "Primer día del mes de calendar_date",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "calendar_year",
+        "type": "smallint",
+        "nullable": false,
+        "lineage": "Año civil",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "calendar_month",
+        "type": "smallint",
+        "nullable": false,
+        "lineage": "Mes 1..12",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "calendar_date"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "Número de días desde mínimo hasta máximo acordado + 1",
+    "indexes": [
+      "PK",
+      "(month_start, calendar_date) solo si se justifica"
+    ],
+    "missing_policy": "Calendario continuo. Estado de cobertura se une desde mart.coverage_month, ausencia de registro no prueba cero ventas.",
+    "consumers": [
+      "mart.sales_day",
+      "mart.coverage_month",
+      "BI temporal"
+    ],
+    "constraints": "Excluir plazos de envío extremos del rango de comparación comercial."
+  },
+  "core.geo_prefix": {
+    "grain": "Una referencia por prefijo CEP publicado válido",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "zip_prefix",
+        "type": "varchar(5)",
+        "nullable": false,
+        "lineage": "stg.geolocation.geolocation_zip_code_prefix",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "state",
+        "type": "varchar(2)",
+        "nullable": true,
+        "lineage": "UF de mayoría estricta por tuplas distintivas",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "city_normalized",
+        "type": "text",
+        "nullable": true,
+        "lineage": "Ciudad de mayoría estricta dentro de la UF dominante",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "latitude",
+        "type": "double precision",
+        "nullable": true,
+        "lineage": "Latitud de representante observado. TR-08",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "longitude",
+        "type": "double precision",
+        "nullable": true,
+        "lineage": "Longitud de representante observado. TR-08",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_rows",
+        "type": "integer",
+        "nullable": false,
+        "lineage": "COUNT de registros typed del prefijo",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "distinct_points",
+        "type": "integer",
+        "nullable": false,
+        "lineage": "COUNT DISTINCT de pares válidos del prefijo",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "distinct_states",
+        "type": "smallint",
+        "nullable": false,
+        "lineage": "COUNT DISTINCT de UF válidas",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "dominant_state_share",
+        "type": "numeric(7,6)",
+        "nullable": true,
+        "lineage": "Votos UF dominante / tuplas distintivas de UF válida y coordenada mundialmente válida",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "p90_distance_km",
+        "type": "double precision",
+        "nullable": true,
+        "lineage": "Percentil continuo 90 de distancias del universo después de selección de UF/ciudad",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "geo_quality",
+        "type": "text",
+        "nullable": false,
+        "lineage": "TR-08. usable, no_majority_uf, no_valid_point, dispersed o heuristic_outside",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "city_ambiguous",
+        "type": "boolean",
+        "nullable": false,
+        "lineage": "No hay ciudad normalizada con mayoría estricta de tuplas de la UF",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "zip_prefix"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "19.015 prefijos observados si no aparece cambio",
+    "indexes": [
+      "PK"
+    ],
+    "missing_policy": "Cliente/vendedor con CEP no cubierto se une por LEFT. Coordenadas no usables quedan en referencia interna sin publicarse. Default de distancia exige geo_quality usable.",
+    "consumers": [
+      "mart.item",
+      "mart.geo_coverage"
+    ],
+    "constraints": "Rangos mundiales; ambos ejes NULL juntos. Retener 31 heurísticos en staging. Sin FK desde CEP crudo."
+  },
+  "core.order_seller": {
+    "grain": "Par observado pedido-vendedor",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.order_item.order_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "seller_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.order_item.seller_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "item_rows",
+        "type": "integer",
+        "nullable": false,
+        "lineage": "COUNT de ítems del par",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "order_id",
+      "seller_id"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "order_id"
+        ],
+        "target": "core.orders",
+        "target_columns": [
+          "order_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      },
+      {
+        "columns": [
+          "seller_id"
+        ],
+        "target": "core.seller",
+        "target_columns": [
+          "seller_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "COUNT(DISTINCT (order_id,seller_id)) <= 112.650",
+    "indexes": [
+      "PK",
+      "(seller_id,order_id) para filtro EXISTS"
+    ],
+    "missing_policy": "Sin fila si el pedido no tiene ítem; conteos de vendedores quedan NULL donde corresponde.",
+    "consumers": [
+      "mart.seller_day",
+      "mart.order_fact"
+    ],
+    "constraints": "Pedidos asociados por vendedor no son aditivos entre vendedor."
+  },
+  "ops.load_run": {
+    "grain": "Intento de carga del release",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "run_id",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "Identidad local de intento",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "release_key",
+        "type": "text",
+        "nullable": false,
+        "lineage": "SHA-256 de hashes CSV ordenados + versión de esquema + reglas + parámetros canónicos",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_zip_sha256",
+        "type": "text",
+        "nullable": false,
+        "lineage": "SHA del contenedor original",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "rule_version",
+        "type": "text",
+        "nullable": false,
+        "lineage": "Versión de reglas versionada",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "nullable": false,
+        "lineage": "running, failed, passed o unchanged",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "started_at",
+        "type": "timestamp with time zone",
+        "nullable": false,
+        "lineage": "Reloj UTC de operación, no datos fuente",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "finished_at",
+        "type": "timestamp with time zone",
+        "nullable": true,
+        "lineage": "Reloj UTC de cierre",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "counts",
+        "type": "jsonb",
+        "nullable": true,
+        "lineage": "Por tabla: filas, errores, flags, censura e importes agregados",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "run_id"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "Una por intento",
+    "indexes": [
+      "PK",
+      "(release_key,status) para detección de no-op"
+    ],
+    "missing_policy": "Sin datos personales. Clave release única entre intentos activos vía puntero y bloqueo exclusivo del escritor.",
+    "consumers": [
+      "operator",
+      "ops.active_release"
+    ],
+    "constraints": "CHECK estados válidos y tiempos consistentes; run exitoso no equivale a datos libres de incidencias."
+  },
+  "ops.active_release": {
+    "grain": "Puntero al único release publicado localmente",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "singleton",
+        "type": "boolean",
+        "nullable": false,
+        "lineage": "true fijo",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "run_id",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "ops.load_run.run_id de publicación exitosa",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "singleton"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "run_id"
+        ],
+        "target": "ops.load_run",
+        "target_columns": [
+          "run_id"
+        ],
+        "cardinality": "1:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "0 antes de cargar, 1 tras éxito",
+    "indexes": [
+      "PK"
+    ],
+    "missing_policy": "Si falta fila, UI muestra sin release disponible.",
+    "consumers": [
+      "mart",
+      "Streamlit"
+    ],
+    "constraints": "CHECK singleton IS TRUE; publicar en misma transacción que contenido."
+  },
+  "ops.row_issue": {
+    "grain": "Una regla detectada por registro de un intento",
+    "kind": "table",
+    "columns": [
+      {
+        "name": "run_id",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "ops.load_run",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_table",
+        "type": "text",
+        "nullable": false,
+        "lineage": "Alias contractual del CSV",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_record_no",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "Ordinal de origen, nunca ID externo",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "rule_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "TR o Q de contrato",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "severity",
+        "type": "text",
+        "nullable": false,
+        "lineage": "critical/high/medium/low",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "disposition",
+        "type": "text",
+        "nullable": false,
+        "lineage": "retain, quarantine o abort",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "run_id",
+      "source_table",
+      "source_record_no",
+      "rule_id"
+    ],
+    "unique": [],
+    "foreign_keys": [
+      {
+        "columns": [
+          "run_id"
+        ],
+        "target": "ops.load_run",
+        "target_columns": [
+          "run_id"
+        ],
+        "cardinality": "N:1",
+        "enforcement": "FK"
+      }
+    ],
+    "expected_volume": "Número de reglas fallidas por fila. Puede superar entradas.",
+    "indexes": [
+      "PK",
+      "(run_id,severity) si la vista QA lo justifica"
+    ],
+    "missing_policy": "Sin textos, IDs de Olist ni coordenadas. Ordinal cero reservado para comprobación de tabla.",
+    "consumers": [
+      "mart.data_quality local",
+      "operator"
+    ],
+    "constraints": "Relaciones a raw solo por permiso operacional, sin payload."
+  },
+  "mart.order_fact": {
+    "grain": "Un pedido anclado en core.orders",
+    "kind": "view",
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.orders.order_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.orders.status",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "purchased_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": false,
+        "lineage": "core.orders.purchased_at",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "approved_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "core.orders.approved_at",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "carrier_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "core.orders.carrier_at",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "delivered_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "core.orders.delivered_at",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "promised_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "core.orders.promised_at",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "purchase_on",
+        "type": "date",
+        "nullable": false,
+        "lineage": "DATE(purchased_at)",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "buyer_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "core.customer.customer_unique_id vía customer_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "buyer_state",
+        "type": "varchar(2)",
+        "nullable": true,
+        "lineage": "core.customer.state de ese pedido",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "item_rows",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "COUNT ítems del pedido. NULL si falta grupo",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "seller_count",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "COUNT de core.order_seller por pedido. NULL si falta grupo",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "item_price_brl",
+        "type": "numeric",
+        "nullable": true,
+        "lineage": "SUM precio si todas sus líneas son válidas para reconciliar",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "freight_brl",
+        "type": "numeric",
+        "nullable": true,
+        "lineage": "SUM flete si todas sus líneas son válidas para reconciliar",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "item_total_brl",
+        "type": "numeric",
+        "nullable": true,
+        "lineage": "SUM exacta (price+freight_value) si todas son válidas",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "payment_rows",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "COUNT líneas de pago. NULL si falta grupo",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "payment_total_brl",
+        "type": "numeric",
+        "nullable": true,
+        "lineage": "SUM exacta payment_value si todas son válidas; incluye cero y signos en diagnóstico",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "payment_delta_brl",
+        "type": "numeric",
+        "nullable": true,
+        "lineage": "payment_total_brl - item_total_brl cuando ambos existen",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "reconciliation_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "TR-12, casos mutuamente excluyentes",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "review_rows",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "COUNT reseñas enlazadas por pedido",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "order_review_score",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "Score de la última reseña con score y fechas válidos, TR-11",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "review_alt_first",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "Score de la primera reseña válida",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "review_alt_mean",
+        "type": "numeric",
+        "nullable": true,
+        "lineage": "AVG de puntuaciones válidas con fechas válidas",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "approval_seconds",
+        "type": "bigint",
+        "nullable": true,
+        "lineage": "approved_at - purchased_at en segundos si par válido",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "preparation_seconds",
+        "type": "bigint",
+        "nullable": true,
+        "lineage": "carrier_at - approved_at en segundos si par válido",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "transit_seconds",
+        "type": "bigint",
+        "nullable": true,
+        "lineage": "delivered_at - carrier_at en segundos válidos en delivered",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "delivery_seconds",
+        "type": "bigint",
+        "nullable": true,
+        "lineage": "delivered_at - purchased_at en segundos válidos en delivered",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "late_by_day",
+        "type": "boolean",
+        "nullable": true,
+        "lineage": "DATE(delivered_at)>DATE(promised_at) si par elegible",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "late_by_timestamp",
+        "type": "boolean",
+        "nullable": true,
+        "lineage": "delivered_at>promised_at en la misma población que late_by_day",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "order_quality_flags",
+        "type": "text[]",
+        "nullable": false,
+        "lineage": "TR-09: flags de eventos/pares en orden canónico, incluidos estados",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "order_id"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "= 99.441 si pasa v0.1",
+    "indexes": [
+      "Sin índice propio. Depende de índices de origen. Materializar solo tras medición."
+    ],
+    "missing_policy": "Agregado hijo ausente queda NULL. Estados y flags preservan pedido.",
+    "consumers": [
+      "Executive Overview",
+      "Sales",
+      "Customer",
+      "Logistics",
+      "CX",
+      "Financial"
+    ],
+    "constraints": "Contrato de unicidad por clave lógica; LEFT JOIN independientes 1:0..1 desde orders a agregados por order_id. Join a cliente a lo sumo 1:1.",
+    "parents": [
+      "core.orders",
+      "core.customer",
+      "core.order_item",
+      "core.order_seller",
+      "core.payment",
+      "core.review"
+    ]
+  },
+  "mart.item": {
+    "grain": "Un ítem enriquecido solo con dimensiones y contexto de pedido",
+    "kind": "view",
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.order_item.order_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "order_item_id",
+        "type": "integer",
+        "nullable": false,
+        "lineage": "core.order_item.order_item_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "seller_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.order_item.seller_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "product_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.order_item.product_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "price",
+        "type": "numeric(16,2)",
+        "nullable": true,
+        "lineage": "core.order_item.price",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "freight_value",
+        "type": "numeric(16,2)",
+        "nullable": true,
+        "lineage": "core.order_item.freight_value",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "shipping_limit_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "core.order_item.shipping_limit_at",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.orders.status",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "purchase_on",
+        "type": "date",
+        "nullable": false,
+        "lineage": "DATE(core.orders.purchased_at)",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "category_code",
+        "type": "text",
+        "nullable": true,
+        "lineage": "core.product.category_code",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "seller_state",
+        "type": "varchar(2)",
+        "nullable": true,
+        "lineage": "core.seller.state",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "buyer_state",
+        "type": "varchar(2)",
+        "nullable": true,
+        "lineage": "core.customer.state vía pedido",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "product_weight_g",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "core.product.product_weight_g",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "product_length_cm",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "core.product.product_length_cm",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "product_width_cm",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "core.product.product_width_cm",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "product_height_cm",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "core.product.product_height_cm",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "cep_distance_km",
+        "type": "double precision",
+        "nullable": true,
+        "lineage": "Haversine centros válidos de vendedor y comprador TR-08",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "distance_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "Indicador de cobertura, ambigüedad o posible discrepancia UF",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "order_id",
+      "order_item_id"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "=112.650",
+    "indexes": [
+      "Sin índice propio. Depende de índices de origen. Materializar solo tras medición."
+    ],
+    "missing_policy": "Atributos dimensionales nulos sin perder el ítem. KPIs limitan por magnitud y estado.",
+    "consumers": [
+      "Sales",
+      "Product",
+      "Seller",
+      "Geospatial",
+      "Logistics"
+    ],
+    "constraints": "Contrato de unicidad por clave lógica; Todas las dimensiones unidas N:0..1 o N:1, nunca con pagos ni reseñas.",
+    "parents": [
+      "core.order_item",
+      "core.orders",
+      "core.product",
+      "core.customer",
+      "core.seller",
+      "core.geo_prefix"
+    ]
+  },
+  "mart.payment": {
+    "grain": "Una línea de pago con fecha y estado del pedido",
+    "kind": "view",
+    "columns": [
+      {
+        "name": "order_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.payment.order_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "payment_sequential",
+        "type": "integer",
+        "nullable": false,
+        "lineage": "core.payment.payment_sequential",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "payment_type",
+        "type": "text",
+        "nullable": true,
+        "lineage": "core.payment.payment_type",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "payment_installments",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "core.payment.payment_installments",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "payment_value",
+        "type": "numeric(16,2)",
+        "nullable": true,
+        "lineage": "core.payment.payment_value",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.orders.status",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "purchase_on",
+        "type": "date",
+        "nullable": false,
+        "lineage": "DATE(core.orders.purchased_at)",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "order_id",
+      "payment_sequential"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "=103.886",
+    "indexes": [
+      "Sin índice propio. Depende de índices de origen. Materializar solo tras medición."
+    ],
+    "missing_policy": "Conservar NULL en faltantes y exponer cobertura. Cortes del contrato de población.",
+    "consumers": [
+      "Financial"
+    ],
+    "constraints": "Contrato de unicidad por clave lógica; Sin joins a ítems; compra es fecha proxy del pago.",
+    "parents": [
+      "core.payment",
+      "core.orders"
+    ]
+  },
+  "mart.review": {
+    "grain": "Una reseña con fecha/estado de pedido, sin texto",
+    "kind": "view",
+    "columns": [
+      {
+        "name": "review_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.review.review_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "order_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.review.order_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "review_score",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "core.review.review_score",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "created_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "core.review.created_at",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "answered_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "core.review.answered_at",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "title_present",
+        "type": "boolean",
+        "nullable": false,
+        "lineage": "core.review.title_present",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "message_present",
+        "type": "boolean",
+        "nullable": false,
+        "lineage": "core.review.message_present",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.orders.status",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "purchase_on",
+        "type": "date",
+        "nullable": false,
+        "lineage": "DATE(core.orders.purchased_at)",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "score_valid",
+        "type": "boolean",
+        "nullable": false,
+        "lineage": "review_score IS NOT NULL AND review_score BETWEEN 1 AND 5",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "review_id",
+      "order_id"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "=99.224",
+    "indexes": [
+      "Sin índice propio. Depende de índices de origen. Materializar solo tras medición."
+    ],
+    "missing_policy": "Disponibilidad de texto como dos booleanos. score inválido no cuenta en medias.",
+    "consumers": [
+      "CX",
+      "Statistical Insights"
+    ],
+    "constraints": "Contrato de unicidad por clave lógica; Grano reseña preservado 1:1.",
+    "parents": [
+      "core.review",
+      "core.orders"
+    ]
+  },
+  "mart.seller_day": {
+    "grain": "Vendedor y fecha de compra, actividad observada",
+    "kind": "view",
+    "columns": [
+      {
+        "name": "seller_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "mart.item.seller_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "purchase_on",
+        "type": "date",
+        "nullable": false,
+        "lineage": "mart.item.purchase_on",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "item_rows",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "COUNT entregados de vendedor×día",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "gmv_brl",
+        "type": "numeric",
+        "nullable": true,
+        "lineage": "SUM de price válidos no negativos de los ítems entregados del vendedor×día",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "associated_orders",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "COUNT de pares order_id y seller_id entregados, tras deduplicar",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "mono_review_count",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "Pedidos entregados monovendedor con score válido",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "mono_review_score_sum",
+        "type": "bigint",
+        "nullable": true,
+        "lineage": "SUM order_review_score del mismo set",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "mono_late_eligible",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "Pedidos entregados monovendedor con late_by_day no nulo",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "mono_late_count",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "SUM(late_by_day=true) de esa población",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "seller_id",
+      "purchase_on"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "Número de combinaciones de claves distintas observado en origen",
+    "indexes": [
+      "Sin índice propio. Depende de índices de origen. Materializar solo tras medición."
+    ],
+    "missing_policy": "Agregados de ítems y resultados monovendedor formados por separado antes de unión.",
+    "consumers": [
+      "Seller",
+      "Sales Intelligence"
+    ],
+    "constraints": "Contrato de unicidad por clave lógica; Preagregación explícita por clave lógica, sin recalcular clientes/pedidos distintos sumando entre grupos incompatibles.",
+    "parents": [
+      "mart.item",
+      "mart.order_fact",
+      "core.order_seller"
+    ]
+  },
+  "mart.product_day": {
+    "grain": "Producto y fecha de compra con ítems entregados",
+    "kind": "view",
+    "columns": [
+      {
+        "name": "product_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "mart.item.product_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "purchase_on",
+        "type": "date",
+        "nullable": false,
+        "lineage": "mart.item.purchase_on",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "item_rows",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "COUNT de ítems entregados",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "priced_rows",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "COUNT de ítems entregados con price elegible",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "gmv_brl",
+        "type": "numeric",
+        "nullable": true,
+        "lineage": "SUM(price válido) de mismo producto y día",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "freight_brl",
+        "type": "numeric",
+        "nullable": true,
+        "lineage": "SUM(freight_value válido) de mismo producto y día",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "associated_orders",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "COUNT DISTINCT order_id para ese producto y día, no sumar entre productos",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "product_id",
+      "purchase_on"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "Número de combinaciones de claves distintas observado en origen",
+    "indexes": [
+      "Sin índice propio. Depende de índices de origen. Materializar solo tras medición."
+    ],
+    "missing_policy": "Conservar NULL en faltantes y exponer cobertura. Cortes del contrato de población.",
+    "consumers": [
+      "Product",
+      "Sales"
+    ],
+    "constraints": "Contrato de unicidad por clave lógica; Preagregación explícita por clave lógica, sin recalcular clientes/pedidos distintos sumando entre grupos incompatibles.",
+    "parents": [
+      "mart.item"
+    ]
+  },
+  "mart.buyer_day": {
+    "grain": "Comprador observado con pedido entregado y día de compra",
+    "kind": "view",
+    "columns": [
+      {
+        "name": "buyer_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "mart.order_fact.buyer_id conocido",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "purchase_on",
+        "type": "date",
+        "nullable": false,
+        "lineage": "mart.order_fact.purchase_on",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "orders",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "COUNT entregados distintos del comprador y día",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "priced_orders",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "COUNT de órdenes con item_total_brl no NULL y líneas comercialmente elegibles",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "historical_spend_brl",
+        "type": "numeric",
+        "nullable": true,
+        "lineage": "SUM de item_total_brl solo sobre esos pedidos del comprador y día",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "buyer_id",
+      "purchase_on"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "Número de combinaciones de claves distintas observado en origen",
+    "indexes": [
+      "Sin índice propio. Depende de índices de origen. Materializar solo tras medición."
+    ],
+    "missing_policy": "Comprador sin identidad fuera de KPIs de compradores. Sin estado geográfico fijo.",
+    "consumers": [
+      "Customer"
+    ],
+    "constraints": "Contrato de unicidad por clave lógica; Preagregación explícita por clave lógica, sin recalcular clientes/pedidos distintos sumando entre grupos incompatibles.",
+    "parents": [
+      "mart.order_fact",
+      "mart.item"
+    ]
+  },
+  "mart.sales_day": {
+    "grain": "Fecha civil y estado observado con cabeceras",
+    "kind": "view",
+    "columns": [
+      {
+        "name": "purchase_on",
+        "type": "date",
+        "nullable": false,
+        "lineage": "mart.order_fact.purchase_on",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "status",
+        "type": "text",
+        "nullable": false,
+        "lineage": "mart.order_fact.status",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "orders",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "COUNT pedido en fecha y estado",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "matched_orders",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "COUNT de pedidos con los dos importes comparables",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "item_total_paired_brl",
+        "type": "numeric",
+        "nullable": true,
+        "lineage": "SUM item_total_brl en común",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "payment_total_paired_brl",
+        "type": "numeric",
+        "nullable": true,
+        "lineage": "SUM payment_total_brl en común",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "purchase_on",
+      "status"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "Número de combinaciones de claves distintas observado en origen",
+    "indexes": [
+      "Sin índice propio. Depende de índices de origen. Materializar solo tras medición."
+    ],
+    "missing_policy": "Conservar NULL en faltantes y exponer cobertura. Cortes del contrato de población.",
+    "consumers": [
+      "Executive Overview",
+      "Sales",
+      "Financial"
+    ],
+    "constraints": "Contrato de unicidad por clave lógica; Preagregación explícita por clave lógica, sin recalcular clientes/pedidos distintos sumando entre grupos incompatibles.",
+    "parents": [
+      "mart.order_fact"
+    ]
+  },
+  "mart.lead": {
+    "grain": "Un lead y acuerdo observado opcional",
+    "kind": "view",
+    "columns": [
+      {
+        "name": "mql_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.lead.mql_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "first_contact_on",
+        "type": "date",
+        "nullable": false,
+        "lineage": "core.lead.first_contact_on",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "origin",
+        "type": "text",
+        "nullable": true,
+        "lineage": "core.lead.origin",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "landing_page_id",
+        "type": "text",
+        "nullable": true,
+        "lineage": "core.lead.landing_page_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "won_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "core.deal.won_at por mql_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "deal_timing_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.deal.deal_timing_state o no_observed_deal",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "cycle_days",
+        "type": "integer",
+        "nullable": true,
+        "lineage": "DATE(won_at)-first_contact_on para acuerdos con fechas válidas",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "outcome_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "linked_valid, linked_invalid o no_observed_deal; estado descriptivo de publicación",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "mql_id"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "=8.000",
+    "indexes": [
+      "Sin índice propio. Depende de índices de origen. Materializar solo tras medición."
+    ],
+    "missing_policy": "LEFT a acuerdo 1:0..1, estado independiente de horizonte. Sin atribución de ventas a canal.",
+    "consumers": [
+      "Marketing",
+      "Sales Intelligence"
+    ],
+    "constraints": "Contrato de unicidad por clave lógica; Un lead se conserva aunque no tenga acuerdo.",
+    "parents": [
+      "core.lead",
+      "core.deal"
+    ]
+  },
+  "mart.deal_followup": {
+    "grain": "Un acuerdo y un horizonte de observación",
+    "kind": "view",
+    "columns": [
+      {
+        "name": "mql_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "core.deal.mql_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "won_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "core.deal.won_at",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "seller_id_linked",
+        "type": "text",
+        "nullable": true,
+        "lineage": "core.deal.seller_id_linked",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "horizon_days",
+        "type": "smallint",
+        "nullable": false,
+        "lineage": "Producto con {30,60,90}",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "window_end_at",
+        "type": "timestamp(0) without time zone",
+        "nullable": true,
+        "lineage": "won_at + horizon_days días",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "link_state",
+        "type": "text",
+        "nullable": false,
+        "lineage": "linked o seller_unmatched, a partir de seller_id_linked",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "eligible_window",
+        "type": "boolean",
+        "nullable": false,
+        "lineage": "won válido, fecha >= fecha operativa inicial y window_end_at <= fin operativo",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "post_order_count",
+        "type": "bigint",
+        "nullable": true,
+        "lineage": "COUNT DISTINCT pedido entregado del par seller_id/order_id dentro [won_at,window_end_at), solo linked + ventana elegible",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "first_activity_offset_days",
+        "type": "numeric",
+        "nullable": true,
+        "lineage": "Primer timestamp elegible menos won_at, en días decimales",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "attributable_item_gmv_brl",
+        "type": "numeric",
+        "nullable": true,
+        "lineage": "SUM price elegible de ítems del vendedor dentro del horizonte; falta de líneas da NULL",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "mql_id",
+      "horizon_days"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "842 × 3 candidatos antes de filtros",
+    "indexes": [
+      "Sin índice propio. Depende de índices de origen. Materializar solo tras medición."
+    ],
+    "missing_policy": "No enlazado o censurado conserva fila con actividad NULL. Enlazado en ventana y sin compra observada lleva conteo cero.",
+    "consumers": [
+      "Sales Intelligence"
+    ],
+    "constraints": "Contrato de unicidad por clave lógica; Join temporal por vendedor y antes de sumar, preagregar a mql_id/horizon_days. No sumar horizontes solapados.",
+    "parents": [
+      "core.deal",
+      "core.orders",
+      "core.order_seller",
+      "mart.item"
+    ]
+  },
+  "mart.coverage_month": {
+    "grain": "Serie temporal y mes calendario",
+    "kind": "view",
+    "columns": [
+      {
+        "name": "series",
+        "type": "text",
+        "nullable": false,
+        "lineage": "purchase, lead_contact o deal_won",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "month_start",
+        "type": "date",
+        "nullable": false,
+        "lineage": "core.calendar.month_start",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "records",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "COUNT eventos observados de serie, 0 de registros",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "observed_days",
+        "type": "smallint",
+        "nullable": false,
+        "lineage": "COUNT DISTINCT día con observación",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "calendar_days",
+        "type": "smallint",
+        "nullable": false,
+        "lineage": "Días del mes",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "coverage_status",
+        "type": "text",
+        "nullable": false,
+        "lineage": "no_observations, sparse_observation, edge o candidate",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "comparison_ready",
+        "type": "boolean",
+        "nullable": false,
+        "lineage": "CO-01; aplica a serie purchase",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "series",
+      "month_start"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "3 × meses de calendario",
+    "indexes": [
+      "Sin índice propio. Depende de índices de origen. Materializar solo tras medición."
+    ],
+    "missing_policy": "Cero de filas es conteo técnico. Mes no apto dispara N/D para comparaciones.",
+    "consumers": [
+      "Data Quality",
+      "Sales",
+      "Marketing"
+    ],
+    "constraints": "Contrato de unicidad por clave lógica; Cada serie se calcula por separado a mes y se une a calendario.",
+    "parents": [
+      "core.calendar",
+      "core.orders",
+      "core.lead",
+      "core.deal"
+    ]
+  },
+  "mart.geo_coverage": {
+    "grain": "Lado geográfico y UF observada del registro",
+    "kind": "view",
+    "columns": [
+      {
+        "name": "source_side",
+        "type": "text",
+        "nullable": false,
+        "lineage": "customer_record o seller",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "state_display",
+        "type": "text",
+        "nullable": false,
+        "lineage": "UF de origen o unknown como rótulo de salida",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "population",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "COUNT de registros de ese lado/UF",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "prefix_matched",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "COUNT con CEP que coincide",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "usable_matched",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "COUNT con referencia usable y misma UF cuando conste",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "source_side",
+      "state_display"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "≤ 2 × (27 + 1)",
+    "indexes": [
+      "Sin índice propio. Depende de índices de origen. Materializar solo tras medición."
+    ],
+    "missing_policy": "Grupo de cliente de pedido, no comprador único. Sin CEP individual.",
+    "consumers": [
+      "Geospatial",
+      "Data Quality"
+    ],
+    "constraints": "Contrato de unicidad por clave lógica; LEFT N:0..1 por prefijo en el cálculo, luego agregar.",
+    "parents": [
+      "core.customer",
+      "core.seller",
+      "core.geo_prefix"
+    ]
+  },
+  "mart.data_quality": {
+    "grain": "Intento, tabla y regla, agregado técnico",
+    "kind": "view",
+    "columns": [
+      {
+        "name": "run_id",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "ops.load_run.run_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_table",
+        "type": "text",
+        "nullable": false,
+        "lineage": "ops.row_issue.source_table",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "rule_id",
+        "type": "text",
+        "nullable": false,
+        "lineage": "ops.row_issue.rule_id",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "affected_rows",
+        "type": "bigint",
+        "nullable": false,
+        "lineage": "COUNT registros con regla por tabla/intento",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "source_rows",
+        "type": "bigint",
+        "nullable": true,
+        "lineage": "ops.load_run.counts para denominador",
+        "rule": "Retener valor tipado con semántica de origen"
+      },
+      {
+        "name": "severity",
+        "type": "text",
+        "nullable": false,
+        "lineage": "ops.row_issue.severity según versión",
+        "rule": "Retener valor tipado con semántica de origen"
+      }
+    ],
+    "key": [
+      "run_id",
+      "source_table",
+      "rule_id"
+    ],
+    "unique": [],
+    "foreign_keys": [],
+    "expected_volume": "Clave de agrupación por regla",
+    "indexes": [
+      "Sin índice propio. Depende de índices de origen. Materializar solo tras medición."
+    ],
+    "missing_policy": "No expone ordinales. Sin dimensión de entidad externa.",
+    "consumers": [
+      "Data Quality"
+    ],
+    "constraints": "Contrato de unicidad por clave lógica; Conteos de distintas reglas no se suman como filas únicas.",
+    "parents": [
+      "ops.load_run",
+      "ops.row_issue"
+    ]
+  }
+}

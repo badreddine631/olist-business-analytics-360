@@ -1,0 +1,100 @@
+digraph Logical {
+  graph [rankdir="LR", bgcolor="white", pad="0.24", nodesep="0.20", ranksep="0.43", fontname="DejaVu Sans"]
+  node [shape="box", style="rounded,filled", fontname="DejaVu Sans", fontsize="9", fillcolor="#edf3f9", color="#477091"]
+  edge [fontname="DejaVu Sans", fontsize="8", color="#547387", arrowsize="0.6"]
+  subgraph cluster_stg {
+    graph [label="11 fuentes tipadas", color="#afc2d0", fontsize="10"]
+    stg__customers [label="stg.customers"]
+    stg__geolocation [label="stg.geolocation"]
+    stg__order_items [label="stg.order_items"]
+    stg__payments [label="stg.payments"]
+    stg__reviews [label="stg.reviews"]
+    stg__orders [label="stg.orders"]
+    stg__products [label="stg.products"]
+    stg__sellers [label="stg.sellers"]
+    stg__category_translation [label="stg.category_translation"]
+    stg__closed_deals [label="stg.closed_deals"]
+    stg__leads [label="stg.leads"]
+  }
+  subgraph cluster_core {
+    graph [label="Núcleo relacional", color="#afc2d0", fontsize="10"]
+    core__customer [label="core.customer"]
+    core__orders [label="core.orders"]
+    core__order_item [label="core.order_item"]
+    core__payment [label="core.payment"]
+    core__review [label="core.review"]
+    core__product [label="core.product"]
+    core__seller [label="core.seller"]
+    core__category [label="core.category"]
+    core__deal [label="core.deal"]
+    core__lead [label="core.lead"]
+    core__buyer [label="core.buyer"]
+    core__calendar [label="core.calendar"]
+    core__geo_prefix [label="core.geo_prefix"]
+    core__order_seller [label="core.order_seller"]
+  }
+  subgraph cluster_mart {
+    graph [label="Vistas por grano", color="#afc2d0", fontsize="10"]
+    mart__order_fact [label="mart.order_fact"]
+    mart__item [label="mart.item"]
+    mart__payment [label="mart.payment"]
+    mart__review [label="mart.review"]
+    mart__seller_day [label="mart.seller_day"]
+    mart__product_day [label="mart.product_day"]
+    mart__buyer_day [label="mart.buyer_day"]
+    mart__sales_day [label="mart.sales_day"]
+    mart__lead [label="mart.lead"]
+    mart__deal_followup [label="mart.deal_followup"]
+    mart__coverage_month [label="mart.coverage_month"]
+    mart__geo_coverage [label="mart.geo_coverage"]
+    mart__data_quality [label="mart.data_quality"]
+  }
+  stg__customers -> core__customer
+  stg__geolocation -> core__geo_prefix
+  stg__order_items -> core__order_item
+  stg__payments -> core__payment
+  stg__reviews -> core__review
+  stg__orders -> core__orders
+  stg__products -> core__product
+  stg__sellers -> core__seller
+  stg__category_translation -> core__category
+  stg__closed_deals -> core__deal
+  stg__leads -> core__lead
+  core__orders -> mart__order_fact
+  core__customer -> mart__order_fact
+  core__order_item -> mart__order_fact
+  core__order_seller -> mart__order_fact
+  core__payment -> mart__order_fact
+  core__review -> mart__order_fact
+  core__order_item -> mart__item
+  core__orders -> mart__item
+  core__product -> mart__item
+  core__customer -> mart__item
+  core__seller -> mart__item
+  core__geo_prefix -> mart__item
+  core__payment -> mart__payment
+  core__orders -> mart__payment
+  core__review -> mart__review
+  core__orders -> mart__review
+  core__order_seller -> mart__seller_day
+  core__lead -> mart__lead
+  core__deal -> mart__lead
+  core__deal -> mart__deal_followup
+  core__orders -> mart__deal_followup
+  core__order_seller -> mart__deal_followup
+  core__calendar -> mart__coverage_month
+  core__orders -> mart__coverage_month
+  core__lead -> mart__coverage_month
+  core__deal -> mart__coverage_month
+  core__customer -> mart__geo_coverage
+  core__seller -> mart__geo_coverage
+  core__geo_prefix -> mart__geo_coverage
+  stg__customers -> core__buyer [style="dotted"]
+  stg__products -> core__category [style="dotted"]
+  core__order_item -> core__order_seller [style="dotted"]
+  mart__item -> mart__product_day [style="dotted"]
+  mart__order_fact -> mart__buyer_day [style="dotted"]
+  mart__order_fact -> mart__sales_day [style="dotted"]
+  ops [label="ops\nCarga y control", fillcolor="#fff1dc"]
+  ops -> mart__data_quality
+}

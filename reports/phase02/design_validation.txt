@@ -1,0 +1,4 @@
+PASS schema: 11 source tables, 70 original columns, 41 objects, 171 mapped derived fields
+PASS references: 49 KPIs, 32 questions, 15 issues, 16 pages, 73 plan rows
+PASS diagrams: 6 source/SVG pairs
+PASS evidence and fixtures: 19 calendar candidates; 11 controlled checks; historical sums and buckets exact

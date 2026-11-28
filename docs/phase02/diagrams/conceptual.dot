@@ -1,0 +1,29 @@
+digraph Conceptual {
+  graph [rankdir=TB, bgcolor="white", pad=0.22, nodesep=0.28, ranksep=0.43, fontname="DejaVu Sans"];
+  node [shape=box, style="rounded,filled", fillcolor="#edf3f9", color="#477091", fontname="DejaVu Sans", fontsize=10];
+  edge [color="#547387", arrowsize=0.65, fontname="DejaVu Sans", fontsize=8.5];
+  customer [label="Registro cliente"];
+  buyer [label="Comprador"];
+  order [label="Pedido",fillcolor="#e2f1ea"];
+  item [label="Ítem"];
+  review [label="Reseña"];
+  pay [label="Línea de pago"];
+  product [label="Producto"];
+  category [label="Categoría"];
+  pack [label="Referencias CEP"];
+  seller [label="Vendedor"];
+  lead [label="Lead",fillcolor="#fff1dc"];
+  deal [label="Acuerdo observado",fillcolor="#fff1dc"];
+  order -> customer [label="1:1"];
+  customer -> buyer [label="N:0..1"];
+  item -> order [label="N:1"];
+  review -> order [label="N:1"];
+  pay -> order [label="N:1"];
+  item -> product [label="N:1"];
+  product -> category [label="N:0..1"];
+  item -> seller [label="N:1"];
+  customer -> pack [label="Referencia opcional", style=dashed];
+  seller -> pack [label="Referencia opcional", style=dashed];
+  deal -> lead [label="0..1:1"];
+  deal -> seller [label="N:0..1",style=dashed];
+}

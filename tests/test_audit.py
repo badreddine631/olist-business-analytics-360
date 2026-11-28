@@ -4,7 +4,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
-from zipfile import ZipFile
+from zipfile import ZipFile, ZipInfo
 
 import pandas as pd
 
@@ -29,7 +29,11 @@ class AuditTests(unittest.TestCase):
             with self.subTest(member=member), tempfile.TemporaryDirectory() as folder:
                 path = Path(folder)
                 with ZipFile(path / "unsafe.zip", "w") as archive:
-                    archive.writestr(member, "unsafe")
+                    info = ZipInfo("fixture")
+                    info.filename = member
+                    archive.writestr(info, "unsafe")
+                with ZipFile(path / "unsafe.zip", "r") as archive:
+                    self.assertEqual(archive.infolist()[0].orig_filename, member)
                 with self.assertRaisesRegex(ValueError, "Unsafe ZIP member"):
                     extract_zip(path / "unsafe.zip", path / "unpacked")
                 self.assertFalse((path / "unpacked").exists())

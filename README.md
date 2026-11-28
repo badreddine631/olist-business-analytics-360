@@ -1,6 +1,6 @@
 # Olist Business Analytics 360°
 
-An independent portfolio project on historical Brazilian e-commerce and B2B lead data published by Olist. Snapshot **v0.1** covers business research and Phase 01 data auditing. [PROJECT_MASTER.md](PROJECT_MASTER.md) is the original specification. [PROJECT_STATUS.md](PROJECT_STATUS.md) records phase acceptance.
+An independent portfolio project on historical Brazilian e-commerce and B2B lead data published by Olist. Snapshot **v0.2** adds functional and technical design to the preserved Phase 01 audit and business research. [PROJECT_MASTER.md](PROJECT_MASTER.md) is the original specification. [PROJECT_STATUS.md](PROJECT_STATUS.md) records phase acceptance.
 
 ## Run Phase 01 on Windows
 
@@ -50,3 +50,17 @@ The input archive is read in place. A new temporary directory holds byte-exact e
 - [Third-party notices](THIRD_PARTY_NOTICES.md) and [handoff](HANDOFF.md)
 
 Olist's data and documentation remain subject to their applicable terms. This project is independent and was produced with AI assistance. Publication and licensing of the independent project code remain open decisions.
+
+## Phase 02 · Design snapshot v0.2
+
+The owner approved the Phase 01 baseline with documented reservations. This snapshot specifies the architecture, grains, metrics, acceptance tests and future application interactions. PostgreSQL loading and interactive analysis are planned for later phases. The Phase 01 audit commands above remain valid. See the [technical design](reports/phase02/technical_design.md), [architecture](docs/phase02/ARCHITECTURE.md), [acceptance matrix](PROJECT_STATUS.md) and [private checkout integration](docs/phase02/INTEGRATION.md).
+
+From the extracted repository in PowerShell, with the ZIPs next to the directory:
+
+```powershell
+py -3.12 scripts/phase02/verify_snapshot.py ..\Olist_Business_Analytics_360_v0.2.zip
+py -3.12 scripts/phase02/verify_baseline.py --snapshot ..\Olist_Business_Analytics_360_v0.1.zip --raw ..\Proyecto1.zip --master PROJECT_MASTER.md
+py -3.12 scripts/phase02/validate_design.py
+```
+
+On Linux or macOS use `python3.12` and slash paths. Add `--render-check` for a byte-for-byte comparison of the SVGs when Graphviz 2.42.4 is available. The design validator uses the standard library and can run without PostgreSQL. [Phase 03 gates](docs/phase02/PHASE03_ACCEPTANCE.md) cover future implementation.

@@ -1,0 +1,61 @@
+﻿status,path,baseline_sha256,reason
+NEW,.gitattributes,,Entradas históricas byte a byte; LF para texto editable
+MODIFIED,.gitignore,fb956e98fe8766c95bd38c95c459fb61668191e43cae4cbf828386762d5b67ea,Excluir configuraciones locales y salidas restringidas
+MODIFIED,CHANGELOG.md,b2ee9be4eeff1bd2ee8f999c6110489c21a8ab9661357036ff56edf5a4e3a0c7,Actualizar registro de continuidad o contrato para v0.2
+MODIFIED,DATA_DICTIONARY.md,86d454f7aeb9a36875d2ecd789d3f7374b2dab805c218a0d020192015456b69a,Actualizar registro de continuidad o contrato para v0.2
+MODIFIED,DECISION_LOG.md,6e6294f5433203703afbbffd93243b2912682b9718e097a65d5fd93101e62a0c,Actualizar registro de continuidad o contrato para v0.2
+MODIFIED,FINDINGS.md,a4d37e51eaf319762a1c3c065b43da19db73d8c5cbadf8cbbc9b987b1873d4e6,Actualizar registro de continuidad o contrato para v0.2
+MODIFIED,HANDOFF.md,2a2b591f47ad6542c7cacef9b50ae24282ed4d13ebf6609151dfded87b9a5378,Actualizar registro de continuidad o contrato para v0.2
+MODIFIED,ISSUES_LOG.md,293513370509bfc90c6b96d6b063b6f741f42015d678207931498dd660f67200,Actualizar registro de continuidad o contrato para v0.2
+MODIFIED,KPI_CATALOG.md,4118c6789106fe1bece82d58b1c5f9fcfbba1ef5306e3ba5a8b4d0c74c2f0d3f,Actualizar registro de continuidad o contrato para v0.2
+MODIFIED,LIMITATIONS.md,2ef38f807e16eeed84f707038f9e15adaedf3258e5062fbe6b782e2dd35ab76d,Actualizar registro de continuidad o contrato para v0.2
+MODIFIED,PROJECT_STATUS.md,8f2937e12498f6337ba69e76300aac3214b5dae4c7b4ecfa2fd93289745bab13,Actualizar registro de continuidad o contrato para v0.2
+MODIFIED,README.md,fb033f001d89c8f8a62c3def8b705b602fef5b73c731564eb25858434298b0dd,Actualizar registro de continuidad o contrato para v0.2
+MODIFIED,SNAPSHOT_MANIFEST.sha256,4ee9eaa4e93a810c373e12b79b3e3f750e71b57e0fa5f5bc8c234e91fa0e8a2c,Manifiesto v0.2; v0.1 conservado en docs/phase02
+MODIFIED,THIRD_PARTY_NOTICES.md,ef4f5f2fccb76d267f9d26969c604a6528c3acc32012a7cb38ed6e47f5d35f4f,Actualizar registro de continuidad o contrato para v0.2
+MODIFIED,TODO.md,4748d61921a96cc96e86ad2a0a6998eb2032ebbbff83c5b9f15fdc0aed8e5fce,Actualizar registro de continuidad o contrato para v0.2
+MODIFIED,VALIDATION_LOG.md,beb3fabc2a0fe7a29bd234b0784724db1499843ebea6421271b5ae25c6fe377e,Actualizar registro de continuidad o contrato para v0.2
+NEW,docs/phase02/ARCHITECTURE.md,,"Especificación, trazabilidad e integración de fase 02"
+NEW,docs/phase02/BUSINESS_QUESTIONS.md,,"Especificación, trazabilidad e integración de fase 02"
+NEW,docs/phase02/DATA_MODEL.md,,"Especificación, trazabilidad e integración de fase 02"
+NEW,docs/phase02/INTEGRATION.md,,"Especificación, trazabilidad e integración de fase 02"
+NEW,docs/phase02/ISSUE_TREATMENT.md,,"Especificación, trazabilidad e integración de fase 02"
+NEW,docs/phase02/KPI_PHASE01_DRAFT.md,,"Especificación, trazabilidad e integración de fase 02"
+NEW,docs/phase02/PHASE01_SNAPSHOT_MANIFEST.sha256,,"Especificación, trazabilidad e integración de fase 02"
+NEW,docs/phase02/PHASE03_ACCEPTANCE.md,,"Especificación, trazabilidad e integración de fase 02"
+NEW,docs/phase02/POPULATIONS.md,,"Especificación, trazabilidad e integración de fase 02"
+NEW,docs/phase02/STREAMLIT_DESIGN.md,,"Especificación, trazabilidad e integración de fase 02"
+NEW,docs/phase02/TEST_PLAN.md,,"Especificación, trazabilidad e integración de fase 02"
+NEW,docs/phase02/TRACEABILITY.md,,"Especificación, trazabilidad e integración de fase 02"
+NEW,docs/phase02/TRANSFORMATION_SPEC.md,,"Especificación, trazabilidad e integración de fase 02"
+NEW,docs/phase02/WORK_EXECUTION_02.md,,"Especificación, trazabilidad e integración de fase 02"
+NEW,docs/phase02/contracts/derived_fields.csv,,Contratos estructurados e inventario verificables
+NEW,docs/phase02/contracts/file_changes.csv,,Contratos estructurados e inventario verificables
+NEW,docs/phase02/contracts/issues.csv,,Contratos estructurados e inventario verificables
+NEW,docs/phase02/contracts/kpis.csv,,Contratos estructurados e inventario verificables
+NEW,docs/phase02/contracts/objects.json,,Contratos estructurados e inventario verificables
+NEW,docs/phase02/contracts/pages.csv,,Contratos estructurados e inventario verificables
+NEW,docs/phase02/contracts/questions.csv,,Contratos estructurados e inventario verificables
+NEW,docs/phase02/contracts/source_columns.csv,,Contratos estructurados e inventario verificables
+NEW,docs/phase02/contracts/tests.csv,,Contratos estructurados e inventario verificables
+NEW,docs/phase02/diagrams/architecture.dot,,Fuente editable y render del diseño
+NEW,docs/phase02/diagrams/architecture.svg,,Fuente editable y render del diseño
+NEW,docs/phase02/diagrams/conceptual.dot,,Fuente editable y render del diseño
+NEW,docs/phase02/diagrams/conceptual.svg,,Fuente editable y render del diseño
+NEW,docs/phase02/diagrams/data_flow.dot,,Fuente editable y render del diseño
+NEW,docs/phase02/diagrams/data_flow.svg,,Fuente editable y render del diseño
+NEW,docs/phase02/diagrams/logical.dot,,Fuente editable y render del diseño
+NEW,docs/phase02/diagrams/logical.svg,,Fuente editable y render del diseño
+NEW,docs/phase02/diagrams/physical_commerce.dot,,Fuente editable y render del diseño
+NEW,docs/phase02/diagrams/physical_commerce.svg,,Fuente editable y render del diseño
+NEW,docs/phase02/diagrams/physical_support.dot,,Fuente editable y render del diseño
+NEW,docs/phase02/diagrams/physical_support.svg,,Fuente editable y render del diseño
+NEW,reports/phase02/baseline_verification.json,,"Evidencia, informe técnico y aprendizaje de fase 02"
+NEW,reports/phase02/design_validation.txt,,"Evidencia, informe técnico y aprendizaje de fase 02"
+NEW,reports/phase02/learning_guide.md,,"Evidencia, informe técnico y aprendizaje de fase 02"
+NEW,reports/phase02/phase01_regression.txt,,"Evidencia, informe técnico y aprendizaje de fase 02"
+NEW,reports/phase02/technical_design.md,,"Evidencia, informe técnico y aprendizaje de fase 02"
+NEW,reports/phase02/test_report.md,,"Evidencia, informe técnico y aprendizaje de fase 02"
+NEW,scripts/phase02/validate_design.py,,Verificación documental reproducible
+NEW,scripts/phase02/verify_baseline.py,,Verificación documental reproducible
+NEW,scripts/phase02/verify_snapshot.py,,Verificación documental reproducible

@@ -1,0 +1,22 @@
+# LF for editable Phase 02 sources and metadata.
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.dot text eol=lf
+*.svg text eol=lf
+*.sha256 text eol=lf
+*.txt text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.png binary
+*.pdf binary
+
+# Immutable Phase 01 bytes. Do not renormalize historical files or commits.
+PROJECT_MASTER.md -text
+requirements-audit.txt -text
+docs/phase01/** -text
+reports/phase01/** -text
+scripts/phase01/** -text
+tests/test_audit.py -text
+docs/phase02/PHASE01_SNAPSHOT_MANIFEST.sha256 -text

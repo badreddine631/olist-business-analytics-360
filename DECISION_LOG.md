@@ -12,3 +12,30 @@
 | D08 | La licencia y alcance de datos pueden confundirse entre archivos, análisis y código. | Atribución separada y matriz por artefacto. Sin datos crudos, IDs, texto de reseñas ni PDFs de terceros en el snapshot. | Revisar portafolio y privacidad antes de publicación. Licencia del código pendiente. |
 | D09 | La especificación previa omitía tres PDFs presentes. Editarla cambiaría la línea base. | Conservar maestro byte a byte, actualizar inventario y dejar constancia en I12. | Comparación byte a byte con el adjunto y [manifiesto de fuentes](reports/phase01/source_manifest.csv). |
 | D10 | Grupos con métricas escasas podrían inducir conclusiones fuertes. | Mantener reglas, denominadores, ausencia de población y cautelas en las salidas. | Estados `DETECTED`, `NO_CASES` y `NO_POPULATION`. El perfilado estadístico describe, las pruebas de dominio evalúan coherencia. |
+
+## Decisiones de diseño · v0.2 · 28/11/2026
+
+| ID | Alternativas | Regla diseñada y justificación | Consecuencia, prueba y pendiente |
+|---|---|---|---|
+| D11 | Continuidad por remoto o snapshot | Tomar ZIP v0.1 aprobado, con CRC/manifiesto/hash y sin tocar maestro ni artefactos de fase 01. | T02-01/02. Commit de ZIP local conocido; identidad remota no comprobada. |
+| D12 | Incremental, truncar o regenerar | Regeneración del extracto histórico y DML transaccional, puntero, lock e identidad lógica. Reduce complejidad y preserva rollback. | T03-04/05. Medir capacidad y tiempos posteriores. |
+| D13 | Join directo y flotante o preagregar y Decimal | Mantener granos, NUMERIC exacto y preagregaciones separadas. Cero céntimos en invariantes; un céntimo solo para diagnóstico. | I01/I02 y T03-06/07. Quedan causas de diferencias de fuente. |
+| D14 | SLA timestamp/calendario y exclusión transversal/por par | Principal por día por medianoche observada, sensibilidad de hora y cláusulas por tramo. | I03/I04 y T03-08. Confirmar zona y SLA. |
+| D15 | Primera, última o media de reseñas | Conservar par y elegir última válida con desempate total y sensibilidad primera/media. Asociación de vendedor solo mono. | I06 y T03-09. Cobertura y selección requieren sensibilidad. |
+| D16 | Arbitraria, promedio, mediana o medoide | Mayoría UF por tuplas distintas; representante observado cercano a medianas y dispersión. Evita elegir por orden de carga. | I05/I10 y T03-10. Umbral 25 km provisional. |
+| D17 | Filtros directos, puente o semijoin | Importes por ítem, EXISTS para pedido asociado y límites de filtros de pagos/reseñas. | I01/I06, T04-01 y T10-01. No sumar asociados en grupos solapados. |
+| D18 | Última compra técnica o corte por densidad y madurez | Feb-2017 a ago-2018 ventana de compra, cortes independientes de captación y seguimiento completo por horizonte. | I07/I11 y T03-11/13. Revisar validez y sensibilidad. |
+| D19 | Métricas universales o reglas por población | O/D/U/P y cohortes con filtros explícitos. N/D y cero separados. Empates RFM/ABC y mínimos de cesta. | TK en 04–08. Auditar cobertura y cuantiles al implementar. |
+| D20 | Comparación exploratoria o inferencia previa | Especificar hipótesis, IC, clusters, familias y sensibilidad por selección. Modelos explicativos con supuestos. | M11-Q01–03 y TK-36. Causalidad indeterminada. |
+| D21 | Servicios gestionados o pila local | PostgreSQL 17, Python 3.12 y Streamlit por fases, Compose y alternativa nativa. Vistas antes de materializar. | T03-14, T09-01, T10-01 y T11-01. Pins exactos sujetos a instalación real. |
+| D22 | Exportar detalles, ocultar nombres o suprimir agregados | Datos privados, umbral 10 contribuyentes, supresión complementaria y revisión por artefacto. | I13/I15 y T03-15/T09-02. Riesgo residual y publicación pendientes. |
+| D23 | Renormalizar historia o fijar atributos | LF para texto nuevo y protección de bytes históricos. Manifiesto v0.1 archivado y copia limitada. | Verificación de índice Linux; Windows real pendiente. |
+| D24 | Parchear aviso 3.13 o preservar auditoría | Reproducir aviso aislado y mantener Python 3.12 y auditor exacto. | T02-02. Ajustar después con tests de rutas Windows y regresión. |
+| D25 | Inferir resultados ahora o diseñar decisiones trazables | Preguntas centrales/exploratorias y acciones con horizonte 30/90/180, evidencia y supuestos. | T02-03 y TK-37. Beneficios futuros requieren evidencia. |
+| D26 | Imputar faltantes y ceros o preservarlos | Conservar cero observado, trim limitado, opcionales nullable y cuarentena estricta. | I08/I09/I14 y T03-02/11/12. Semántica de ceros abierta. |
+
+
+## Independent review decisions
+
+- D27: Validate original ZIP member names before accepting normalized paths. Preserve cross-platform security tests.
+- D28: Explicitly generate JSON with LF line endings to guarantee deterministic evidence across operating systems.
