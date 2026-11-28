@@ -1,0 +1,5 @@
+﻿scenario,order_population,rows,item_source_rows,payment_source_rows,items_total_cents,payments_total_cents,items_delta_cents,payments_delta_cents,items_delta_pct,payments_delta_pct
+independent_raw,98665,,112647,103056,1584340978,1584628017,0,0,0.0,0.0
+items_x_payments,98665,117601,112647,103056,1656654385,2030813471,72313407,446185454,4.564258,28.15711
+items_x_payments_x_reviews_left,98665,118307,112647,103056,1664358784,2041684254,80017806,457056237,5.050542,28.843125
+preaggregated_by_order,98665,98665,112647,103056,1584340978,1584628017,0,0,0.0,0.0

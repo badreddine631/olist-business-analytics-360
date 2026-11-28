@@ -1,0 +1,6 @@
+/data/
+/.audit/
+/.venv/
+__pycache__/
+*.py[cod]
+/build/

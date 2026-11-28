@@ -1,0 +1,16 @@
+# Limitaciones y consecuencias analíticas
+
+| Límite | Consecuencia | Evidencia o insumo necesario |
+|---|---|---|
+| Ventanas irregulares y censura derecha | La última fecha registrada sirve como corte técnico. La cobertura puede caer antes, especialmente en septiembre–octubre de 2018. No permite medir años completos ni etiquetar abandono de comprador. | Auditoría por mes y días presentes. Buscar fecha de corte operativa y estimar solo ventanas comparables. |
+| Muestra de comercios y marketplaces observados | Los extractos no son un censo de Brasil, de Olist ni de todos los canales. No permiten medir cuota de mercado. | Denominadores externos con periodo, territorio y definición compatibles. |
+| Captación muestreada y observación selectiva de acuerdos | El universo de leads, reglas de muestreo, leads definitivos perdidos, actividades no ganadas y seguimiento completo no constan. Comparar comerciales requeriría exposición y asignación. | CRM con fechas, estados, cierre, asignación, cambios de orden y cobertura. |
+| Campos de captación autodeclarados | Los ingresos y el catálogo declarados no son ventas ni inventario observados. Ceros pueden representar valores de captura. | Semántica de campos, unidades y contraste con movimientos verificados. |
+| Faltan inversión comercial y marketing spend | CAC, ROAS, ROI y atribución por pedido no pueden estimarse con estas fuentes. Una coincidencia por vendedor no atribuye una compra a su canal de captación. | Costes de campaña, trazas de exposición y modelo de atribución. |
+| Falta contabilidad de Olist y vendedores | No se observan márgenes, comisiones, impuestos netos, coste real de envío, descuentos desglosados ni devoluciones conciliadas. El total factible de pagos no mide ingresos o beneficio de Olist. | Libro de liquidaciones, costes, descuentos, reembolsos y comisiones. |
+| Timestamps y estados sin historial operacional | Una fecha de aprobación, transportista o entrega ausente requiere interpretación por estado. La precisión de promesa y zona horaria no están confirmadas. | Calendario de negocio, definición de promesa, hora y zona, historial de cambios y registros de origen. |
+| Reseñas opcionales, múltiples y a grano de pedido | Sesgo de respuesta. No se identifica una valoración individual para un ítem o vendedor. | Regla explícita para múltiples reseñas, pedidos multivendedor y tamaños mínimos. |
+| Prefijos y aproximación geográfica | Varias coordenadas pueden coincidir con un prefijo. Una distancia aproximada no mide una ruta ni ubica una dirección. | Referencia geográfica oficial, representación robusta y validación de cobertura. |
+| Anonimización y privacidad | El editor declara anonimización. Los comentarios, ubicaciones, llaves y grupos pequeños se tratan como sensibles. | Evitar reidentificación. Revisar agregados y licencias antes de compartir. |
+| Procedencia criptográfica parcial | Los hashes permiten verificar la copia de esta entrega. No hay digest público autenticado que ate los bytes a una versión del editor. | Manifiesto o digest oficial independiente, si se vuelve necesario. |
+| Validez temporal | Los CSV describen una operación histórica, con reglas actuales posiblemente distintas. | Fuentes del periodo y confirmación contemporánea independiente si se requiere extrapolación. |

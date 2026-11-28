@@ -1,0 +1,16 @@
+﻿metric,numerator,denominator,pct,quantiles_json,scope_min,scope_max
+leads_without_observed_deal,7158,8000,89.475,,,
+linked_deals_with_two_dates,842,842,100.0,"{""max"": 427.55181713, ""median"": 14.65072917, ""min"": -1.18130787, ""p01"": 0.69813773, ""p25"": 5.85680266, ""p75"": 54.99100405, ""p95"": 210.86115336, ""p99"": 339.11605683}",,
+negative_contact_to_won_duration,1,842,0.118765,,,
+date_range_overlap,6168,8000,77.1,,2017-12-05 02:00:00,2018-05-31 00:00:00
+seller_ids_shared_by_agreements,0,842,0.0,,,
+deal_has_same_seller_dated_order,380,842,45.130641,,,
+deals_with_before_won_activity,0,842,0.0,,,
+deals_with_at_or_after_won_activity,380,842,45.130641,,,
+deals_after_last_observed_purchase,17,842,2.019002,,,2018-10-17 17:30:18
+deals_with_at_least_30d_until_last_order,806,842,95.724466,,,2018-10-17 17:30:18
+deals_with_activity_in_first_30d_given_sufficient_span,130,806,16.129032,,,2018-10-17 17:30:18
+deals_with_at_least_60d_until_last_order,775,842,92.042755,,,2018-10-17 17:30:18
+deals_with_activity_in_first_60d_given_sufficient_span,247,775,31.870968,,,2018-10-17 17:30:18
+deals_with_at_least_90d_until_last_order,746,842,88.598575,,,2018-10-17 17:30:18
+deals_with_activity_in_first_90d_given_sufficient_span,316,746,42.359249,,,2018-10-17 17:30:18

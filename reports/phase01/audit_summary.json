@@ -1,0 +1,14 @@
+{
+  "archive_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+  "crc": "VALIDATED",
+  "tables": 11,
+  "rows": 1559764,
+  "columns": 70,
+  "expected_rows": 1559764,
+  "expected_columns": 70,
+  "manifest_records": 16,
+  "checks": 479,
+  "relationships": 13,
+  "required_tables_missing": [],
+  "detected_checks": 118
+}

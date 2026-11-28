@@ -1,0 +1,1255 @@
+﻿table,column,category,count,number_of_categories,nonnull_population,pct
+customers,customer_city,[localidades agrupadas por frecuencia],1,1144,99441,0.001006
+customers,customer_city,[localidades agrupadas por frecuencia],2,658,99441,0.002011
+customers,customer_city,[localidades agrupadas por frecuencia],3,425,99441,0.003017
+customers,customer_city,[localidades agrupadas por frecuencia],4,272,99441,0.004022
+customers,customer_city,[localidades agrupadas por frecuencia],5,205,99441,0.005028
+customers,customer_city,[localidades agrupadas por frecuencia],6,134,99441,0.006034
+customers,customer_city,[localidades agrupadas por frecuencia],7,133,99441,0.007039
+customers,customer_city,[localidades agrupadas por frecuencia],8,98,99441,0.008045
+customers,customer_city,[localidades agrupadas por frecuencia],9,86,99441,0.009051
+customers,customer_city,[localidades agrupadas por frecuencia],10,80,99441,0.010056
+customers,customer_city,[localidades agrupadas por frecuencia],11,56,99441,0.011062
+customers,customer_city,[localidades agrupadas por frecuencia],12,42,99441,0.012067
+customers,customer_city,[localidades agrupadas por frecuencia],13,53,99441,0.013073
+customers,customer_city,[localidades agrupadas por frecuencia],14,37,99441,0.014079
+customers,customer_city,[localidades agrupadas por frecuencia],15,33,99441,0.015084
+customers,customer_city,[localidades agrupadas por frecuencia],16,32,99441,0.01609
+customers,customer_city,[localidades agrupadas por frecuencia],17,31,99441,0.017096
+customers,customer_city,[localidades agrupadas por frecuencia],18,35,99441,0.018101
+customers,customer_city,[localidades agrupadas por frecuencia],19,21,99441,0.019107
+customers,customer_city,[localidades agrupadas por frecuencia],20,17,99441,0.020112
+customers,customer_city,[localidades agrupadas por frecuencia],21,16,99441,0.021118
+customers,customer_city,[localidades agrupadas por frecuencia],22,19,99441,0.022124
+customers,customer_city,[localidades agrupadas por frecuencia],23,10,99441,0.023129
+customers,customer_city,[localidades agrupadas por frecuencia],24,15,99441,0.024135
+customers,customer_city,[localidades agrupadas por frecuencia],25,11,99441,0.025141
+customers,customer_city,[localidades agrupadas por frecuencia],26,13,99441,0.026146
+customers,customer_city,[localidades agrupadas por frecuencia],27,8,99441,0.027152
+customers,customer_city,[localidades agrupadas por frecuencia],28,16,99441,0.028157
+customers,customer_city,[localidades agrupadas por frecuencia],29,12,99441,0.029163
+customers,customer_city,[localidades agrupadas por frecuencia],30,9,99441,0.030169
+customers,customer_city,[localidades agrupadas por frecuencia],31,5,99441,0.031174
+customers,customer_city,[localidades agrupadas por frecuencia],32,6,99441,0.03218
+customers,customer_city,[localidades agrupadas por frecuencia],33,7,99441,0.033186
+customers,customer_city,[localidades agrupadas por frecuencia],34,9,99441,0.034191
+customers,customer_city,[localidades agrupadas por frecuencia],35,13,99441,0.035197
+customers,customer_city,[localidades agrupadas por frecuencia],36,10,99441,0.036202
+customers,customer_city,[localidades agrupadas por frecuencia],37,8,99441,0.037208
+customers,customer_city,[localidades agrupadas por frecuencia],38,6,99441,0.038214
+customers,customer_city,[localidades agrupadas por frecuencia],39,2,99441,0.039219
+customers,customer_city,[localidades agrupadas por frecuencia],40,9,99441,0.040225
+customers,customer_city,[localidades agrupadas por frecuencia],41,8,99441,0.04123
+customers,customer_city,[localidades agrupadas por frecuencia],42,6,99441,0.042236
+customers,customer_city,[localidades agrupadas por frecuencia],43,6,99441,0.043242
+customers,customer_city,[localidades agrupadas por frecuencia],44,10,99441,0.044247
+customers,customer_city,[localidades agrupadas por frecuencia],45,4,99441,0.045253
+customers,customer_city,[localidades agrupadas por frecuencia],46,5,99441,0.046259
+customers,customer_city,[localidades agrupadas por frecuencia],47,5,99441,0.047264
+customers,customer_city,[localidades agrupadas por frecuencia],48,4,99441,0.04827
+customers,customer_city,[localidades agrupadas por frecuencia],49,1,99441,0.049275
+customers,customer_city,[localidades agrupadas por frecuencia],50,5,99441,0.050281
+customers,customer_city,[localidades agrupadas por frecuencia],51,4,99441,0.051287
+customers,customer_city,[localidades agrupadas por frecuencia],52,6,99441,0.052292
+customers,customer_city,[localidades agrupadas por frecuencia],53,4,99441,0.053298
+customers,customer_city,[localidades agrupadas por frecuencia],54,9,99441,0.054304
+customers,customer_city,[localidades agrupadas por frecuencia],55,2,99441,0.055309
+customers,customer_city,[localidades agrupadas por frecuencia],56,5,99441,0.056315
+customers,customer_city,[localidades agrupadas por frecuencia],57,2,99441,0.05732
+customers,customer_city,[localidades agrupadas por frecuencia],58,2,99441,0.058326
+customers,customer_city,[localidades agrupadas por frecuencia],60,5,99441,0.060337
+customers,customer_city,[localidades agrupadas por frecuencia],61,2,99441,0.061343
+customers,customer_city,[localidades agrupadas por frecuencia],62,6,99441,0.062349
+customers,customer_city,[localidades agrupadas por frecuencia],63,4,99441,0.063354
+customers,customer_city,[localidades agrupadas por frecuencia],64,4,99441,0.06436
+customers,customer_city,[localidades agrupadas por frecuencia],65,7,99441,0.065365
+customers,customer_city,[localidades agrupadas por frecuencia],67,4,99441,0.067377
+customers,customer_city,[localidades agrupadas por frecuencia],68,1,99441,0.068382
+customers,customer_city,[localidades agrupadas por frecuencia],69,3,99441,0.069388
+customers,customer_city,[localidades agrupadas por frecuencia],71,1,99441,0.071399
+customers,customer_city,[localidades agrupadas por frecuencia],72,2,99441,0.072405
+customers,customer_city,[localidades agrupadas por frecuencia],73,2,99441,0.07341
+customers,customer_city,[localidades agrupadas por frecuencia],74,3,99441,0.074416
+customers,customer_city,[localidades agrupadas por frecuencia],75,5,99441,0.075422
+customers,customer_city,[localidades agrupadas por frecuencia],76,3,99441,0.076427
+customers,customer_city,[localidades agrupadas por frecuencia],77,1,99441,0.077433
+customers,customer_city,[localidades agrupadas por frecuencia],78,2,99441,0.078438
+customers,customer_city,[localidades agrupadas por frecuencia],79,4,99441,0.079444
+customers,customer_city,[localidades agrupadas por frecuencia],80,4,99441,0.08045
+customers,customer_city,[localidades agrupadas por frecuencia],82,1,99441,0.082461
+customers,customer_city,[localidades agrupadas por frecuencia],83,2,99441,0.083467
+customers,customer_city,[localidades agrupadas por frecuencia],84,2,99441,0.084472
+customers,customer_city,[localidades agrupadas por frecuencia],85,5,99441,0.085478
+customers,customer_city,[localidades agrupadas por frecuencia],87,1,99441,0.087489
+customers,customer_city,[localidades agrupadas por frecuencia],88,1,99441,0.088495
+customers,customer_city,[localidades agrupadas por frecuencia],89,3,99441,0.0895
+customers,customer_city,[localidades agrupadas por frecuencia],91,1,99441,0.091512
+customers,customer_city,[localidades agrupadas por frecuencia],92,1,99441,0.092517
+customers,customer_city,[localidades agrupadas por frecuencia],93,3,99441,0.093523
+customers,customer_city,[localidades agrupadas por frecuencia],94,2,99441,0.094528
+customers,customer_city,[localidades agrupadas por frecuencia],95,3,99441,0.095534
+customers,customer_city,[localidades agrupadas por frecuencia],97,1,99441,0.097545
+customers,customer_city,[localidades agrupadas por frecuencia],98,3,99441,0.098551
+customers,customer_city,[localidades agrupadas por frecuencia],100,4,99441,0.100562
+customers,customer_city,[localidades agrupadas por frecuencia],101,4,99441,0.101568
+customers,customer_city,[localidades agrupadas por frecuencia],102,1,99441,0.102573
+customers,customer_city,[localidades agrupadas por frecuencia],103,1,99441,0.103579
+customers,customer_city,[localidades agrupadas por frecuencia],105,1,99441,0.10559
+customers,customer_city,[localidades agrupadas por frecuencia],107,1,99441,0.107601
+customers,customer_city,[localidades agrupadas por frecuencia],109,2,99441,0.109613
+customers,customer_city,[localidades agrupadas por frecuencia],110,2,99441,0.110618
+customers,customer_city,[localidades agrupadas por frecuencia],111,3,99441,0.111624
+customers,customer_city,[localidades agrupadas por frecuencia],112,1,99441,0.11263
+customers,customer_city,[localidades agrupadas por frecuencia],113,3,99441,0.113635
+customers,customer_city,[localidades agrupadas por frecuencia],117,2,99441,0.117658
+customers,customer_city,[localidades agrupadas por frecuencia],119,1,99441,0.119669
+customers,customer_city,[localidades agrupadas por frecuencia],120,2,99441,0.120675
+customers,customer_city,[localidades agrupadas por frecuencia],122,2,99441,0.122686
+customers,customer_city,[localidades agrupadas por frecuencia],123,2,99441,0.123691
+customers,customer_city,[localidades agrupadas por frecuencia],125,1,99441,0.125703
+customers,customer_city,[localidades agrupadas por frecuencia],128,1,99441,0.12872
+customers,customer_city,[localidades agrupadas por frecuencia],130,1,99441,0.130731
+customers,customer_city,[localidades agrupadas por frecuencia],131,1,99441,0.131736
+customers,customer_city,[localidades agrupadas por frecuencia],133,1,99441,0.133748
+customers,customer_city,[localidades agrupadas por frecuencia],134,1,99441,0.134753
+customers,customer_city,[localidades agrupadas por frecuencia],135,1,99441,0.135759
+customers,customer_city,[localidades agrupadas por frecuencia],136,1,99441,0.136765
+customers,customer_city,[localidades agrupadas por frecuencia],137,2,99441,0.13777
+customers,customer_city,[localidades agrupadas por frecuencia],139,2,99441,0.139781
+customers,customer_city,[localidades agrupadas por frecuencia],140,1,99441,0.140787
+customers,customer_city,[localidades agrupadas por frecuencia],141,2,99441,0.141793
+customers,customer_city,[localidades agrupadas por frecuencia],143,1,99441,0.143804
+customers,customer_city,[localidades agrupadas por frecuencia],145,1,99441,0.145815
+customers,customer_city,[localidades agrupadas por frecuencia],146,1,99441,0.146821
+customers,customer_city,[localidades agrupadas por frecuencia],152,1,99441,0.152854
+customers,customer_city,[localidades agrupadas por frecuencia],153,1,99441,0.15386
+customers,customer_city,[localidades agrupadas por frecuencia],155,1,99441,0.155871
+customers,customer_city,[localidades agrupadas por frecuencia],157,1,99441,0.157883
+customers,customer_city,[localidades agrupadas por frecuencia],159,1,99441,0.159894
+customers,customer_city,[localidades agrupadas por frecuencia],161,2,99441,0.161905
+customers,customer_city,[localidades agrupadas por frecuencia],165,2,99441,0.165928
+customers,customer_city,[localidades agrupadas por frecuencia],169,1,99441,0.16995
+customers,customer_city,[localidades agrupadas por frecuencia],170,1,99441,0.170956
+customers,customer_city,[localidades agrupadas por frecuencia],171,1,99441,0.171961
+customers,customer_city,[localidades agrupadas por frecuencia],172,1,99441,0.172967
+customers,customer_city,[localidades agrupadas por frecuencia],183,2,99441,0.184029
+customers,customer_city,[localidades agrupadas por frecuencia],185,2,99441,0.18604
+customers,customer_city,[localidades agrupadas por frecuencia],186,1,99441,0.187046
+customers,customer_city,[localidades agrupadas por frecuencia],188,1,99441,0.189057
+customers,customer_city,[localidades agrupadas por frecuencia],190,1,99441,0.191068
+customers,customer_city,[localidades agrupadas por frecuencia],191,1,99441,0.192074
+customers,customer_city,[localidades agrupadas por frecuencia],194,1,99441,0.195091
+customers,customer_city,[localidades agrupadas por frecuencia],196,1,99441,0.197102
+customers,customer_city,[localidades agrupadas por frecuencia],197,1,99441,0.198107
+customers,customer_city,[localidades agrupadas por frecuencia],203,1,99441,0.204141
+customers,customer_city,[localidades agrupadas por frecuencia],207,1,99441,0.208164
+customers,customer_city,[localidades agrupadas por frecuencia],210,1,99441,0.21118
+customers,customer_city,[localidades agrupadas por frecuencia],211,1,99441,0.212186
+customers,customer_city,[localidades agrupadas por frecuencia],224,2,99441,0.225259
+customers,customer_city,[localidades agrupadas por frecuencia],225,1,99441,0.226265
+customers,customer_city,[localidades agrupadas por frecuencia],226,1,99441,0.22727
+customers,customer_city,[localidades agrupadas por frecuencia],232,1,99441,0.233304
+customers,customer_city,[localidades agrupadas por frecuencia],234,1,99441,0.235315
+customers,customer_city,[localidades agrupadas por frecuencia],238,1,99441,0.239338
+customers,customer_city,[localidades agrupadas por frecuencia],239,1,99441,0.240344
+customers,customer_city,[localidades agrupadas por frecuencia],240,1,99441,0.241349
+customers,customer_city,[localidades agrupadas por frecuencia],241,1,99441,0.242355
+customers,customer_city,[localidades agrupadas por frecuencia],247,1,99441,0.248388
+customers,customer_city,[localidades agrupadas por frecuencia],248,1,99441,0.249394
+customers,customer_city,[localidades agrupadas por frecuencia],250,1,99441,0.251405
+customers,customer_city,[localidades agrupadas por frecuencia],256,1,99441,0.257439
+customers,customer_city,[localidades agrupadas por frecuencia],264,1,99441,0.265484
+customers,customer_city,[localidades agrupadas por frecuencia],266,1,99441,0.267495
+customers,customer_city,[localidades agrupadas por frecuencia],270,1,99441,0.271518
+customers,customer_city,[localidades agrupadas por frecuencia],271,1,99441,0.272523
+customers,customer_city,[localidades agrupadas por frecuencia],273,1,99441,0.274535
+customers,customer_city,[localidades agrupadas por frecuencia],277,1,99441,0.278557
+customers,customer_city,[localidades agrupadas por frecuencia],280,1,99441,0.281574
+customers,customer_city,[localidades agrupadas por frecuencia],281,1,99441,0.28258
+customers,customer_city,[localidades agrupadas por frecuencia],285,1,99441,0.286602
+customers,customer_city,[localidades agrupadas por frecuencia],286,1,99441,0.287608
+customers,customer_city,[localidades agrupadas por frecuencia],296,1,99441,0.297664
+customers,customer_city,[localidades agrupadas por frecuencia],306,1,99441,0.30772
+customers,customer_city,[localidades agrupadas por frecuencia],316,1,99441,0.317776
+customers,customer_city,[localidades agrupadas por frecuencia],320,1,99441,0.321799
+customers,customer_city,[localidades agrupadas por frecuencia],323,1,99441,0.324816
+customers,customer_city,[localidades agrupadas por frecuencia],328,1,99441,0.329844
+customers,customer_city,[localidades agrupadas por frecuencia],334,1,99441,0.335878
+customers,customer_city,[localidades agrupadas por frecuencia],335,1,99441,0.336883
+customers,customer_city,[localidades agrupadas por frecuencia],353,1,99441,0.354984
+customers,customer_city,[localidades agrupadas por frecuencia],369,1,99441,0.371074
+customers,customer_city,[localidades agrupadas por frecuencia],374,1,99441,0.376102
+customers,customer_city,[localidades agrupadas por frecuencia],380,1,99441,0.382136
+customers,customer_city,[localidades agrupadas por frecuencia],383,1,99441,0.385153
+customers,customer_city,[localidades agrupadas por frecuencia],409,1,99441,0.411299
+customers,customer_city,[localidades agrupadas por frecuencia],426,1,99441,0.428395
+customers,customer_city,[localidades agrupadas por frecuencia],427,1,99441,0.4294
+customers,customer_city,[localidades agrupadas por frecuencia],433,1,99441,0.435434
+customers,customer_city,[localidades agrupadas por frecuencia],442,1,99441,0.444485
+customers,customer_city,[localidades agrupadas por frecuencia],447,1,99441,0.449513
+customers,customer_city,[localidades agrupadas por frecuencia],510,1,99441,0.512867
+customers,customer_city,[localidades agrupadas por frecuencia],565,1,99441,0.568176
+customers,customer_city,[localidades agrupadas por frecuencia],570,1,99441,0.573204
+customers,customer_city,[localidades agrupadas por frecuencia],613,1,99441,0.616446
+customers,customer_city,[localidades agrupadas por frecuencia],633,1,99441,0.636558
+customers,customer_city,[localidades agrupadas por frecuencia],654,1,99441,0.657676
+customers,customer_city,[localidades agrupadas por frecuencia],691,1,99441,0.694884
+customers,customer_city,[localidades agrupadas por frecuencia],692,1,99441,0.69589
+customers,customer_city,[localidades agrupadas por frecuencia],713,1,99441,0.717008
+customers,customer_city,[localidades agrupadas por frecuencia],746,1,99441,0.750194
+customers,customer_city,[localidades agrupadas por frecuencia],797,1,99441,0.80148
+customers,customer_city,[localidades agrupadas por frecuencia],849,1,99441,0.853773
+customers,customer_city,[localidades agrupadas por frecuencia],938,1,99441,0.943273
+customers,customer_city,[localidades agrupadas por frecuencia],1189,1,99441,1.195684
+customers,customer_city,[localidades agrupadas por frecuencia],1245,1,99441,1.251999
+customers,customer_city,[localidades agrupadas por frecuencia],1379,1,99441,1.386752
+customers,customer_city,[localidades agrupadas por frecuencia],1444,1,99441,1.452117
+customers,customer_city,[localidades agrupadas por frecuencia],1521,1,99441,1.52955
+customers,customer_city,[localidades agrupadas por frecuencia],2131,1,99441,2.142979
+customers,customer_city,[localidades agrupadas por frecuencia],2773,1,99441,2.788588
+customers,customer_city,[localidades agrupadas por frecuencia],6882,1,99441,6.920687
+customers,customer_city,[localidades agrupadas por frecuencia],15540,1,99441,15.627357
+customers,customer_state,SP,41746,,99441,41.980672
+customers,customer_state,RJ,12852,,99441,12.924247
+customers,customer_state,MG,11635,,99441,11.700405
+customers,customer_state,RS,5466,,99441,5.496727
+customers,customer_state,PR,5045,,99441,5.07336
+customers,customer_state,SC,3637,,99441,3.657445
+customers,customer_state,BA,3380,,99441,3.399
+customers,customer_state,DF,2140,,99441,2.15203
+customers,customer_state,ES,2033,,99441,2.044428
+customers,customer_state,GO,2020,,99441,2.031355
+customers,customer_state,PE,1652,,99441,1.661287
+customers,customer_state,CE,1336,,99441,1.34351
+customers,customer_state,PA,975,,99441,0.980481
+customers,customer_state,MT,907,,99441,0.912099
+customers,customer_state,MA,747,,99441,0.751199
+customers,customer_state,MS,715,,99441,0.719019
+customers,customer_state,PB,536,,99441,0.539013
+customers,customer_state,PI,495,,99441,0.497783
+customers,customer_state,RN,485,,99441,0.487726
+customers,customer_state,AL,413,,99441,0.415322
+customers,customer_state,SE,350,,99441,0.351967
+customers,customer_state,TO,280,,99441,0.281574
+customers,customer_state,RO,253,,99441,0.254422
+customers,customer_state,AM,148,,99441,0.148832
+customers,customer_state,AC,81,,99441,0.081455
+customers,customer_state,AP,68,,99441,0.068382
+customers,customer_state,RR,46,,99441,0.046259
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1,822,1000163,0.0001
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2,588,1000163,0.0002
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],3,464,1000163,0.0003
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],4,393,1000163,0.0004
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],5,304,1000163,0.0005
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],6,289,1000163,0.0006
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],7,267,1000163,0.0007
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],8,221,1000163,0.0008
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],9,214,1000163,0.0009
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],10,168,1000163,0.001
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],11,142,1000163,0.0011
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],12,157,1000163,0.0012
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],13,137,1000163,0.0013
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],14,124,1000163,0.0014
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],15,136,1000163,0.0015
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],16,114,1000163,0.0016
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],17,109,1000163,0.0017
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],18,86,1000163,0.0018
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],19,111,1000163,0.0019
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],20,92,1000163,0.002
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],21,93,1000163,0.0021
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],22,77,1000163,0.0022
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],23,72,1000163,0.0023
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],24,61,1000163,0.0024
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],25,68,1000163,0.0025
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],26,65,1000163,0.0026
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],27,49,1000163,0.0027
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],28,48,1000163,0.0028
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],29,44,1000163,0.0029
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],30,58,1000163,0.003
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],31,51,1000163,0.003099
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],32,50,1000163,0.003199
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],33,41,1000163,0.003299
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],34,50,1000163,0.003399
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],35,31,1000163,0.003499
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],36,49,1000163,0.003599
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],37,40,1000163,0.003699
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],38,37,1000163,0.003799
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],39,36,1000163,0.003899
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],40,35,1000163,0.003999
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],41,28,1000163,0.004099
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],42,28,1000163,0.004199
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],43,28,1000163,0.004299
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],44,41,1000163,0.004399
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],45,31,1000163,0.004499
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],46,26,1000163,0.004599
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],47,31,1000163,0.004699
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],48,22,1000163,0.004799
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],49,31,1000163,0.004899
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],50,21,1000163,0.004999
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],51,14,1000163,0.005099
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],52,18,1000163,0.005199
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],53,18,1000163,0.005299
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],54,21,1000163,0.005399
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],55,29,1000163,0.005499
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],56,21,1000163,0.005599
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],57,16,1000163,0.005699
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],58,17,1000163,0.005799
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],59,16,1000163,0.005899
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],60,18,1000163,0.005999
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],61,16,1000163,0.006099
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],62,16,1000163,0.006199
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],63,14,1000163,0.006299
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],64,13,1000163,0.006399
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],65,21,1000163,0.006499
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],66,13,1000163,0.006599
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],67,17,1000163,0.006699
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],68,14,1000163,0.006799
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],69,10,1000163,0.006899
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],70,9,1000163,0.006999
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],71,11,1000163,0.007099
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],72,8,1000163,0.007199
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],73,16,1000163,0.007299
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],74,16,1000163,0.007399
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],75,15,1000163,0.007499
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],76,18,1000163,0.007599
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],77,18,1000163,0.007699
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],78,5,1000163,0.007799
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],79,15,1000163,0.007899
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],80,13,1000163,0.007999
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],81,12,1000163,0.008099
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],82,20,1000163,0.008199
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],83,15,1000163,0.008299
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],84,6,1000163,0.008399
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],85,13,1000163,0.008499
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],86,11,1000163,0.008599
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],87,12,1000163,0.008699
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],88,10,1000163,0.008799
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],89,16,1000163,0.008899
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],90,6,1000163,0.008999
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],91,14,1000163,0.009099
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],92,17,1000163,0.009199
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],93,14,1000163,0.009298
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],94,13,1000163,0.009398
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],95,12,1000163,0.009498
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],96,11,1000163,0.009598
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],97,15,1000163,0.009698
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],98,2,1000163,0.009798
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],99,12,1000163,0.009898
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],100,7,1000163,0.009998
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],101,6,1000163,0.010098
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],102,10,1000163,0.010198
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],103,11,1000163,0.010298
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],104,3,1000163,0.010398
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],105,6,1000163,0.010498
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],106,8,1000163,0.010598
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],107,4,1000163,0.010698
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],108,6,1000163,0.010798
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],109,8,1000163,0.010898
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],110,7,1000163,0.010998
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],111,6,1000163,0.011098
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],112,7,1000163,0.011198
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],113,4,1000163,0.011298
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],114,9,1000163,0.011398
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],115,5,1000163,0.011498
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],116,12,1000163,0.011598
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],117,4,1000163,0.011698
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],118,2,1000163,0.011798
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],119,11,1000163,0.011898
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],120,5,1000163,0.011998
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],121,2,1000163,0.012098
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],122,3,1000163,0.012198
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],123,1,1000163,0.012298
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],124,5,1000163,0.012398
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],125,2,1000163,0.012498
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],126,5,1000163,0.012598
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],127,5,1000163,0.012698
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],128,7,1000163,0.012798
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],129,7,1000163,0.012898
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],130,4,1000163,0.012998
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],131,3,1000163,0.013098
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],132,6,1000163,0.013198
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],133,5,1000163,0.013298
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],134,9,1000163,0.013398
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],135,5,1000163,0.013498
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],136,5,1000163,0.013598
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],137,8,1000163,0.013698
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],138,4,1000163,0.013798
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],139,3,1000163,0.013898
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],140,8,1000163,0.013998
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],141,3,1000163,0.014098
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],142,5,1000163,0.014198
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],143,3,1000163,0.014298
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],144,4,1000163,0.014398
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],145,3,1000163,0.014498
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],146,3,1000163,0.014598
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],147,3,1000163,0.014698
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],148,6,1000163,0.014798
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],149,3,1000163,0.014898
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],150,3,1000163,0.014998
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],151,3,1000163,0.015098
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],152,2,1000163,0.015198
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],153,4,1000163,0.015298
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],154,4,1000163,0.015397
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],155,4,1000163,0.015497
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],156,5,1000163,0.015597
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],158,6,1000163,0.015797
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],159,2,1000163,0.015897
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],160,2,1000163,0.015997
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],161,3,1000163,0.016097
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],162,4,1000163,0.016197
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],163,4,1000163,0.016297
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],164,3,1000163,0.016397
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],165,1,1000163,0.016497
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],166,6,1000163,0.016597
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],167,5,1000163,0.016697
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],168,4,1000163,0.016797
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],169,3,1000163,0.016897
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],170,2,1000163,0.016997
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],171,5,1000163,0.017097
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],172,7,1000163,0.017197
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],174,3,1000163,0.017397
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],175,3,1000163,0.017497
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],176,1,1000163,0.017597
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],177,4,1000163,0.017697
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],178,4,1000163,0.017797
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],179,2,1000163,0.017897
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],180,4,1000163,0.017997
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],181,2,1000163,0.018097
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],182,2,1000163,0.018197
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],183,7,1000163,0.018297
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],184,4,1000163,0.018397
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],185,2,1000163,0.018497
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],186,7,1000163,0.018597
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],187,4,1000163,0.018697
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],188,4,1000163,0.018797
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],189,2,1000163,0.018897
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],190,1,1000163,0.018997
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],191,4,1000163,0.019097
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],192,1,1000163,0.019197
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],193,1,1000163,0.019297
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],194,4,1000163,0.019397
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],195,3,1000163,0.019497
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],196,3,1000163,0.019597
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],197,4,1000163,0.019697
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],198,4,1000163,0.019797
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],199,2,1000163,0.019897
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],200,1,1000163,0.019997
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],201,3,1000163,0.020097
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],203,2,1000163,0.020297
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],204,5,1000163,0.020397
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],205,1,1000163,0.020497
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],206,1,1000163,0.020597
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],208,2,1000163,0.020797
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],209,1,1000163,0.020897
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],211,1,1000163,0.021097
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],212,2,1000163,0.021197
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],213,3,1000163,0.021297
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],215,1,1000163,0.021496
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],216,2,1000163,0.021596
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],217,2,1000163,0.021696
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],218,3,1000163,0.021796
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],219,4,1000163,0.021896
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],220,5,1000163,0.021996
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],221,2,1000163,0.022096
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],222,1,1000163,0.022196
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],223,1,1000163,0.022296
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],224,2,1000163,0.022396
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],225,2,1000163,0.022496
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],226,1,1000163,0.022596
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],227,3,1000163,0.022696
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],228,4,1000163,0.022796
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],229,1,1000163,0.022896
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],230,1,1000163,0.022996
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],232,1,1000163,0.023196
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],233,1,1000163,0.023296
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],234,2,1000163,0.023396
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],235,3,1000163,0.023496
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],236,2,1000163,0.023596
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],238,3,1000163,0.023796
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],239,3,1000163,0.023896
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],240,3,1000163,0.023996
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],241,1,1000163,0.024096
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],242,2,1000163,0.024196
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],243,2,1000163,0.024296
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],244,3,1000163,0.024396
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],245,3,1000163,0.024496
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],247,4,1000163,0.024696
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],248,1,1000163,0.024796
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],249,2,1000163,0.024896
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],250,1,1000163,0.024996
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],251,3,1000163,0.025096
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],252,1,1000163,0.025196
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],253,2,1000163,0.025296
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],254,1,1000163,0.025396
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],255,4,1000163,0.025496
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],256,1,1000163,0.025596
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],257,1,1000163,0.025696
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],259,1,1000163,0.025896
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],260,4,1000163,0.025996
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],261,4,1000163,0.026096
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],262,2,1000163,0.026196
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],263,1,1000163,0.026296
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],264,2,1000163,0.026396
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],265,3,1000163,0.026496
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],266,1,1000163,0.026596
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],269,3,1000163,0.026896
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],272,1,1000163,0.027196
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],273,1,1000163,0.027296
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],274,1,1000163,0.027396
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],276,2,1000163,0.027596
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],277,3,1000163,0.027695
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],278,2,1000163,0.027795
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],280,2,1000163,0.027995
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],281,3,1000163,0.028095
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],283,3,1000163,0.028295
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],284,3,1000163,0.028395
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],285,2,1000163,0.028495
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],286,2,1000163,0.028595
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],287,2,1000163,0.028695
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],288,2,1000163,0.028795
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],289,2,1000163,0.028895
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],291,1,1000163,0.029095
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],294,1,1000163,0.029395
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],295,1,1000163,0.029495
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],296,3,1000163,0.029595
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],297,1,1000163,0.029695
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],299,2,1000163,0.029895
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],301,1,1000163,0.030095
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],302,2,1000163,0.030195
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],305,2,1000163,0.030495
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],306,3,1000163,0.030595
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],307,1,1000163,0.030695
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],308,2,1000163,0.030795
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],309,2,1000163,0.030895
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],311,1,1000163,0.031095
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],313,1,1000163,0.031295
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],314,1,1000163,0.031395
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],315,1,1000163,0.031495
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],317,2,1000163,0.031695
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],320,4,1000163,0.031995
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],321,2,1000163,0.032095
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],322,1,1000163,0.032195
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],323,2,1000163,0.032295
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],329,2,1000163,0.032895
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],330,2,1000163,0.032995
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],331,3,1000163,0.033095
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],334,2,1000163,0.033395
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],335,2,1000163,0.033495
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],337,1,1000163,0.033695
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],338,1,1000163,0.033794
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],340,3,1000163,0.033994
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],342,1,1000163,0.034194
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],345,2,1000163,0.034494
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],347,1,1000163,0.034694
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],348,1,1000163,0.034794
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],352,2,1000163,0.035194
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],353,1,1000163,0.035294
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],355,1,1000163,0.035494
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],356,2,1000163,0.035594
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],357,1,1000163,0.035694
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],358,1,1000163,0.035794
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],359,1,1000163,0.035894
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],361,3,1000163,0.036094
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],362,1,1000163,0.036194
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],363,1,1000163,0.036294
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],364,2,1000163,0.036394
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],366,1,1000163,0.036594
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],369,2,1000163,0.036894
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],370,1,1000163,0.036994
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],372,1,1000163,0.037194
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],376,3,1000163,0.037594
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],377,1,1000163,0.037694
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],378,1,1000163,0.037794
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],380,1,1000163,0.037994
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],382,1,1000163,0.038194
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],385,1,1000163,0.038494
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],390,2,1000163,0.038994
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],392,1,1000163,0.039194
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],397,1,1000163,0.039694
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],399,1,1000163,0.039893
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],401,1,1000163,0.040093
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],402,1,1000163,0.040193
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],404,1,1000163,0.040393
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],405,1,1000163,0.040493
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],406,2,1000163,0.040593
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],407,1,1000163,0.040693
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],408,2,1000163,0.040793
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],409,2,1000163,0.040893
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],411,2,1000163,0.041093
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],412,1,1000163,0.041193
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],413,1,1000163,0.041293
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],414,1,1000163,0.041393
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],416,1,1000163,0.041593
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],417,1,1000163,0.041693
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],419,2,1000163,0.041893
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],421,2,1000163,0.042093
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],423,1,1000163,0.042293
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],425,1,1000163,0.042493
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],429,4,1000163,0.042893
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],431,2,1000163,0.043093
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],432,3,1000163,0.043193
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],434,1,1000163,0.043393
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],436,2,1000163,0.043593
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],443,2,1000163,0.044293
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],445,1,1000163,0.044493
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],446,2,1000163,0.044593
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],449,1,1000163,0.044893
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],450,1,1000163,0.044993
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],459,1,1000163,0.045893
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],461,2,1000163,0.046092
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],466,2,1000163,0.046592
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],472,1,1000163,0.047192
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],474,1,1000163,0.047392
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],475,1,1000163,0.047492
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],476,1,1000163,0.047592
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],479,1,1000163,0.047892
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],480,1,1000163,0.047992
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],481,1,1000163,0.048092
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],482,1,1000163,0.048192
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],486,3,1000163,0.048592
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],488,1,1000163,0.048792
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],489,1,1000163,0.048892
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],490,1,1000163,0.048992
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],492,1,1000163,0.049192
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],495,3,1000163,0.049492
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],497,2,1000163,0.049692
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],498,2,1000163,0.049792
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],500,2,1000163,0.049992
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],501,2,1000163,0.050092
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],502,1,1000163,0.050192
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],504,3,1000163,0.050392
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],509,2,1000163,0.050892
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],518,1,1000163,0.051792
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],521,1,1000163,0.052092
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],525,1,1000163,0.052491
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],527,1,1000163,0.052691
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],528,1,1000163,0.052791
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],531,1,1000163,0.053091
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],532,1,1000163,0.053191
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],538,2,1000163,0.053791
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],544,1,1000163,0.054391
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],546,3,1000163,0.054591
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],550,2,1000163,0.054991
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],551,2,1000163,0.055091
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],552,1,1000163,0.055191
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],558,2,1000163,0.055791
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],559,1,1000163,0.055891
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],567,1,1000163,0.056691
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],573,1,1000163,0.057291
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],575,1,1000163,0.057491
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],581,1,1000163,0.058091
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],582,2,1000163,0.058191
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],583,1,1000163,0.05829
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],585,1,1000163,0.05849
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],588,1,1000163,0.05879
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],589,1,1000163,0.05889
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],590,1,1000163,0.05899
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],591,1,1000163,0.05909
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],593,1,1000163,0.05929
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],596,2,1000163,0.05959
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],602,1,1000163,0.06019
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],605,1,1000163,0.06049
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],606,1,1000163,0.06059
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],609,1,1000163,0.06089
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],616,1,1000163,0.06159
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],625,1,1000163,0.06249
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],626,1,1000163,0.06259
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],627,1,1000163,0.06269
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],629,1,1000163,0.06289
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],630,1,1000163,0.06299
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],631,2,1000163,0.06309
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],632,1,1000163,0.06319
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],637,2,1000163,0.06369
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],639,2,1000163,0.06389
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],645,1,1000163,0.064489
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],648,1,1000163,0.064789
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],651,1,1000163,0.065089
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],654,2,1000163,0.065389
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],660,1,1000163,0.065989
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],665,1,1000163,0.066489
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],666,1,1000163,0.066589
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],667,1,1000163,0.066689
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],668,1,1000163,0.066789
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],669,1,1000163,0.066889
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],672,1,1000163,0.067189
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],673,1,1000163,0.067289
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],678,1,1000163,0.067789
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],679,1,1000163,0.067889
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],686,1,1000163,0.068589
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],688,1,1000163,0.068789
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],689,1,1000163,0.068889
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],690,1,1000163,0.068989
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],695,1,1000163,0.069489
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],704,1,1000163,0.070389
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],710,1,1000163,0.070988
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],714,1,1000163,0.071388
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],721,1,1000163,0.072088
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],722,1,1000163,0.072188
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],725,1,1000163,0.072488
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],731,1,1000163,0.073088
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],733,1,1000163,0.073288
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],734,1,1000163,0.073388
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],735,1,1000163,0.073488
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],737,1,1000163,0.073688
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],745,1,1000163,0.074488
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],748,1,1000163,0.074788
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],751,1,1000163,0.075088
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],757,1,1000163,0.075688
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],762,1,1000163,0.076188
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],764,1,1000163,0.076388
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],773,1,1000163,0.077287
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],776,1,1000163,0.077587
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],793,1,1000163,0.079287
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],794,1,1000163,0.079387
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],805,1,1000163,0.080487
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],818,1,1000163,0.081787
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],819,1,1000163,0.081887
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],823,1,1000163,0.082287
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],836,1,1000163,0.083586
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],838,2,1000163,0.083786
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],845,1,1000163,0.084486
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],850,1,1000163,0.084986
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],855,2,1000163,0.085486
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],859,1,1000163,0.085886
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],861,1,1000163,0.086086
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],871,1,1000163,0.087086
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],878,1,1000163,0.087786
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],879,1,1000163,0.087886
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],891,1,1000163,0.089085
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],908,1,1000163,0.090785
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],911,2,1000163,0.091085
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],913,3,1000163,0.091285
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],919,1,1000163,0.091885
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],926,1,1000163,0.092585
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],930,1,1000163,0.092985
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],935,1,1000163,0.093485
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],938,1,1000163,0.093785
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],944,1,1000163,0.094385
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],958,1,1000163,0.095784
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],965,2,1000163,0.096484
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],973,1,1000163,0.097284
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],982,1,1000163,0.098184
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],988,1,1000163,0.098784
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],998,1,1000163,0.099784
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1027,1,1000163,0.102683
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1029,1,1000163,0.102883
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1033,2,1000163,0.103283
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1040,1,1000163,0.103983
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1043,1,1000163,0.104283
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1048,1,1000163,0.104783
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1053,1,1000163,0.105283
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1069,2,1000163,0.106883
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1072,2,1000163,0.107183
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1080,1,1000163,0.107982
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1087,1,1000163,0.108682
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1089,1,1000163,0.108882
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1106,1,1000163,0.110582
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1134,1,1000163,0.113382
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1141,1,1000163,0.114081
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1145,1,1000163,0.114481
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1154,1,1000163,0.115381
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1169,1,1000163,0.116881
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1188,1,1000163,0.118781
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1202,1,1000163,0.12018
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1206,3,1000163,0.12058
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1222,1,1000163,0.12218
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1241,1,1000163,0.12408
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1242,1,1000163,0.12418
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1245,1,1000163,0.12448
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1251,1,1000163,0.12508
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1254,1,1000163,0.12538
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1270,1,1000163,0.126979
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1281,1,1000163,0.128079
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1312,1,1000163,0.131179
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1321,1,1000163,0.132078
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1330,2,1000163,0.132978
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1333,1,1000163,0.133278
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1338,1,1000163,0.133778
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1348,1,1000163,0.134778
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1394,1,1000163,0.139377
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1397,1,1000163,0.139677
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1398,1,1000163,0.139777
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1400,1,1000163,0.139977
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1458,1,1000163,0.145776
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1477,1,1000163,0.147676
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1481,1,1000163,0.148076
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1498,1,1000163,0.149776
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1517,1,1000163,0.151675
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1606,1,1000163,0.160574
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1609,1,1000163,0.160874
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1650,1,1000163,0.164973
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1682,1,1000163,0.168173
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1685,1,1000163,0.168473
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1733,1,1000163,0.173272
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1753,1,1000163,0.175271
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1760,1,1000163,0.175971
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1774,1,1000163,0.177371
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1823,1,1000163,0.18227
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1843,1,1000163,0.18427
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1846,1,1000163,0.18457
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1853,1,1000163,0.18527
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1896,1,1000163,0.189569
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1903,1,1000163,0.190269
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1916,1,1000163,0.191569
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1931,1,1000163,0.193069
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1958,1,1000163,0.195768
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1971,1,1000163,0.197068
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1973,1,1000163,0.197268
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],1999,2,1000163,0.199867
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2005,1,1000163,0.200467
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2040,1,1000163,0.203967
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2048,1,1000163,0.204767
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2053,1,1000163,0.205267
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2067,1,1000163,0.206666
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2087,1,1000163,0.208666
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2104,1,1000163,0.210366
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2142,1,1000163,0.214165
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2168,1,1000163,0.216765
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2171,1,1000163,0.217065
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2176,1,1000163,0.217565
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2180,1,1000163,0.217964
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2211,1,1000163,0.221064
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2229,1,1000163,0.222864
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2260,1,1000163,0.225963
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2298,1,1000163,0.229763
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2300,1,1000163,0.229963
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2317,1,1000163,0.231662
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2407,1,1000163,0.240661
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2450,1,1000163,0.24496
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2462,1,1000163,0.24616
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2506,1,1000163,0.250559
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2514,1,1000163,0.251359
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2651,1,1000163,0.265057
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2840,1,1000163,0.283954
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2922,1,1000163,0.292152
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2952,1,1000163,0.295152
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],2986,1,1000163,0.298551
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],3041,1,1000163,0.30405
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],3144,1,1000163,0.314349
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],3190,1,1000163,0.318948
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],3270,1,1000163,0.326947
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],3444,1,1000163,0.344344
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],3478,1,1000163,0.347743
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],3520,1,1000163,0.351943
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],3601,1,1000163,0.360041
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],3759,1,1000163,0.375839
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],3789,1,1000163,0.378838
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],3913,1,1000163,0.391236
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],4022,1,1000163,0.402134
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],4148,1,1000163,0.414732
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],4187,1,1000163,0.418632
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],4332,1,1000163,0.433129
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],4395,1,1000163,0.439428
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],4679,1,1000163,0.467824
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],4971,1,1000163,0.497019
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],5000,1,1000163,0.499919
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],5361,1,1000163,0.536013
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],5479,1,1000163,0.547811
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],5538,1,1000163,0.55371
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],5661,1,1000163,0.566008
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],6168,1,1000163,0.616699
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],6534,1,1000163,0.653294
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],6863,1,1000163,0.686188
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],7658,1,1000163,0.765675
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],8112,1,1000163,0.811068
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],10470,1,1000163,1.046829
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],11340,1,1000163,1.133815
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],11866,1,1000163,1.186407
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],13521,1,1000163,1.35188
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],16593,1,1000163,1.65903
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],24918,1,1000163,2.491394
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],27805,1,1000163,2.780047
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],62151,1,1000163,6.214087
+geolocation,geolocation_city,[localidades agrupadas por frecuencia],135800,1,1000163,13.577787
+geolocation,geolocation_state,SP,404268,,1000163,40.420212
+geolocation,geolocation_state,MG,126336,,1000163,12.631541
+geolocation,geolocation_state,RJ,121169,,1000163,12.114925
+geolocation,geolocation_state,RS,61851,,1000163,6.184092
+geolocation,geolocation_state,PR,57859,,1000163,5.784957
+geolocation,geolocation_state,SC,38328,,1000163,3.832175
+geolocation,geolocation_state,BA,36045,,1000163,3.603913
+geolocation,geolocation_state,GO,20139,,1000163,2.013572
+geolocation,geolocation_state,ES,16748,,1000163,1.674527
+geolocation,geolocation_state,PE,16432,,1000163,1.642932
+geolocation,geolocation_state,DF,12986,,1000163,1.298388
+geolocation,geolocation_state,MT,12031,,1000163,1.202904
+geolocation,geolocation_state,CE,11674,,1000163,1.16721
+geolocation,geolocation_state,PA,10853,,1000163,1.085123
+geolocation,geolocation_state,MS,10431,,1000163,1.04293
+geolocation,geolocation_state,MA,7853,,1000163,0.785172
+geolocation,geolocation_state,PB,5538,,1000163,0.55371
+geolocation,geolocation_state,RN,5041,,1000163,0.504018
+geolocation,geolocation_state,PI,4549,,1000163,0.454826
+geolocation,geolocation_state,AL,4183,,1000163,0.418232
+geolocation,geolocation_state,TO,3576,,1000163,0.357542
+geolocation,geolocation_state,SE,3563,,1000163,0.356242
+geolocation,geolocation_state,RO,3478,,1000163,0.347743
+geolocation,geolocation_state,AM,2432,,1000163,0.24316
+geolocation,geolocation_state,AC,1301,,1000163,0.130079
+geolocation,geolocation_state,AP,853,,1000163,0.085286
+geolocation,geolocation_state,RR,646,,1000163,0.064589
+payments,payment_type,credit_card,76795,,103886,73.922376
+payments,payment_type,boleto,19784,,103886,19.043952
+payments,payment_type,voucher,5775,,103886,5.558978
+payments,payment_type,debit_card,1529,,103886,1.471806
+payments,payment_type,not_defined,3,,103886,0.002888
+reviews,review_score,5,57328,,99224,57.776344
+reviews,review_score,4,19142,,99224,19.291704
+reviews,review_score,1,11424,,99224,11.513344
+reviews,review_score,3,8179,,99224,8.242965
+reviews,review_score,2,3151,,99224,3.175643
+orders,order_status,delivered,96478,,99441,97.020344
+orders,order_status,shipped,1107,,99441,1.113223
+orders,order_status,canceled,625,,99441,0.628513
+orders,order_status,unavailable,609,,99441,0.612423
+orders,order_status,invoiced,314,,99441,0.315765
+orders,order_status,processing,301,,99441,0.302692
+orders,order_status,created,5,,99441,0.005028
+orders,order_status,approved,2,,99441,0.002011
+products,product_category_name,cama_mesa_banho,3029,,32341,9.36582
+products,product_category_name,esporte_lazer,2867,,32341,8.864908
+products,product_category_name,moveis_decoracao,2657,,32341,8.215578
+products,product_category_name,beleza_saude,2444,,32341,7.556971
+products,product_category_name,utilidades_domesticas,2335,,32341,7.219938
+products,product_category_name,automotivo,1900,,32341,5.874896
+products,product_category_name,informatica_acessorios,1639,,32341,5.067871
+products,product_category_name,brinquedos,1411,,32341,4.362883
+products,product_category_name,relogios_presentes,1329,,32341,4.109335
+products,product_category_name,telefonia,1134,,32341,3.506385
+products,product_category_name,bebes,919,,32341,2.841594
+products,product_category_name,perfumaria,868,,32341,2.6839
+products,product_category_name,fashion_bolsas_e_acessorios,849,,32341,2.625151
+products,product_category_name,papelaria,849,,32341,2.625151
+products,product_category_name,cool_stuff,789,,32341,2.439628
+products,product_category_name,ferramentas_jardim,753,,32341,2.328314
+products,product_category_name,pet_shop,719,,32341,2.223184
+products,product_category_name,eletronicos,517,,32341,1.59859
+products,product_category_name,construcao_ferramentas_construcao,400,,32341,1.23682
+products,product_category_name,eletrodomesticos,370,,32341,1.144059
+products,product_category_name,malas_acessorios,349,,32341,1.079126
+products,product_category_name,consoles_games,317,,32341,0.98018
+products,product_category_name,moveis_escritorio,309,,32341,0.955444
+products,product_category_name,instrumentos_musicais,289,,32341,0.893603
+products,product_category_name,eletroportateis,231,,32341,0.714264
+products,product_category_name,casa_construcao,225,,32341,0.695711
+products,product_category_name,livros_interesse_geral,216,,32341,0.667883
+products,product_category_name,fashion_calcados,173,,32341,0.534925
+products,product_category_name,moveis_sala,156,,32341,0.48236
+products,product_category_name,climatizacao,124,,32341,0.383414
+products,product_category_name,livros_tecnicos,123,,32341,0.380322
+products,product_category_name,telefonia_fixa,116,,32341,0.358678
+products,product_category_name,casa_conforto,111,,32341,0.343218
+products,product_category_name,alimentos_bebidas,104,,32341,0.321573
+products,product_category_name,market_place,104,,32341,0.321573
+products,product_category_name,fashion_roupa_masculina,95,,32341,0.293745
+products,product_category_name,moveis_cozinha_area_de_servico_jantar_e_jardim,94,,32341,0.290653
+products,product_category_name,sinalizacao_e_seguranca,93,,32341,0.287561
+products,product_category_name,construcao_ferramentas_seguranca,91,,32341,0.281377
+products,product_category_name,eletrodomesticos_2,90,,32341,0.278285
+products,product_category_name,construcao_ferramentas_jardim,88,,32341,0.2721
+products,product_category_name,alimentos,82,,32341,0.253548
+products,product_category_name,bebidas,81,,32341,0.250456
+products,product_category_name,construcao_ferramentas_iluminacao,78,,32341,0.24118
+products,product_category_name,agro_industria_e_comercio,74,,32341,0.228812
+products,product_category_name,industria_comercio_e_negocios,68,,32341,0.210259
+products,product_category_name,artigos_de_natal,65,,32341,0.200983
+products,product_category_name,audio,58,,32341,0.179339
+products,product_category_name,artes,55,,32341,0.170063
+products,product_category_name,fashion_underwear_e_moda_praia,53,,32341,0.163879
+products,product_category_name,dvds_blu_ray,48,,32341,0.148418
+products,product_category_name,moveis_quarto,45,,32341,0.139142
+products,product_category_name,construcao_ferramentas_ferramentas,39,,32341,0.12059
+products,product_category_name,livros_importados,31,,32341,0.095854
+products,product_category_name,portateis_casa_forno_e_cafe,31,,32341,0.095854
+products,product_category_name,pcs,30,,32341,0.092762
+products,product_category_name,cine_foto,28,,32341,0.086577
+products,product_category_name,fashion_roupa_feminina,27,,32341,0.083485
+products,product_category_name,musica,27,,32341,0.083485
+products,product_category_name,artigos_de_festas,26,,32341,0.080393
+products,product_category_name,artes_e_artesanato,19,,32341,0.058749
+products,product_category_name,fashion_esporte,19,,32341,0.058749
+products,product_category_name,flores,14,,32341,0.043289
+products,product_category_name,fraldas_higiene,12,,32341,0.037105
+products,product_category_name,la_cuisine,10,,32341,0.030921
+products,product_category_name,moveis_colchao_e_estofado,10,,32341,0.030921
+products,product_category_name,portateis_cozinha_e_preparadores_de_alimentos,10,,32341,0.030921
+products,product_category_name,tablets_impressao_imagem,9,,32341,0.027828
+products,product_category_name,casa_conforto_2,5,,32341,0.01546
+products,product_category_name,fashion_roupa_infanto_juvenil,5,,32341,0.01546
+products,product_category_name,pc_gamer,3,,32341,0.009276
+products,product_category_name,seguros_e_servicos,2,,32341,0.006184
+products,product_category_name,cds_dvds_musicais,1,,32341,0.003092
+sellers,seller_city,[localidades agrupadas por frecuencia],1,342,3095,0.03231
+sellers,seller_city,[localidades agrupadas por frecuencia],2,87,3095,0.06462
+sellers,seller_city,[localidades agrupadas por frecuencia],3,46,3095,0.096931
+sellers,seller_city,[localidades agrupadas por frecuencia],4,33,3095,0.129241
+sellers,seller_city,[localidades agrupadas por frecuencia],5,14,3095,0.161551
+sellers,seller_city,[localidades agrupadas por frecuencia],6,11,3095,0.193861
+sellers,seller_city,[localidades agrupadas por frecuencia],7,6,3095,0.226171
+sellers,seller_city,[localidades agrupadas por frecuencia],8,10,3095,0.258481
+sellers,seller_city,[localidades agrupadas por frecuencia],9,8,3095,0.290792
+sellers,seller_city,[localidades agrupadas por frecuencia],10,12,3095,0.323102
+sellers,seller_city,[localidades agrupadas por frecuencia],11,2,3095,0.355412
+sellers,seller_city,[localidades agrupadas por frecuencia],12,5,3095,0.387722
+sellers,seller_city,[localidades agrupadas por frecuencia],13,3,3095,0.420032
+sellers,seller_city,[localidades agrupadas por frecuencia],14,3,3095,0.452342
+sellers,seller_city,[localidades agrupadas por frecuencia],15,2,3095,0.484653
+sellers,seller_city,[localidades agrupadas por frecuencia],16,1,3095,0.516963
+sellers,seller_city,[localidades agrupadas por frecuencia],17,1,3095,0.549273
+sellers,seller_city,[localidades agrupadas por frecuencia],18,3,3095,0.581583
+sellers,seller_city,[localidades agrupadas por frecuencia],20,2,3095,0.646204
+sellers,seller_city,[localidades agrupadas por frecuencia],21,1,3095,0.678514
+sellers,seller_city,[localidades agrupadas por frecuencia],22,1,3095,0.710824
+sellers,seller_city,[localidades agrupadas por frecuencia],23,1,3095,0.743134
+sellers,seller_city,[localidades agrupadas por frecuencia],26,1,3095,0.840065
+sellers,seller_city,[localidades agrupadas por frecuencia],28,2,3095,0.904685
+sellers,seller_city,[localidades agrupadas por frecuencia],32,3,3095,1.033926
+sellers,seller_city,[localidades agrupadas por frecuencia],33,1,3095,1.066236
+sellers,seller_city,[localidades agrupadas por frecuencia],40,1,3095,1.292407
+sellers,seller_city,[localidades agrupadas por frecuencia],41,1,3095,1.324717
+sellers,seller_city,[localidades agrupadas por frecuencia],45,1,3095,1.453958
+sellers,seller_city,[localidades agrupadas por frecuencia],49,1,3095,1.583199
+sellers,seller_city,[localidades agrupadas por frecuencia],50,1,3095,1.615509
+sellers,seller_city,[localidades agrupadas por frecuencia],52,1,3095,1.680129
+sellers,seller_city,[localidades agrupadas por frecuencia],68,1,3095,2.197092
+sellers,seller_city,[localidades agrupadas por frecuencia],96,1,3095,3.101777
+sellers,seller_city,[localidades agrupadas por frecuencia],127,1,3095,4.103393
+sellers,seller_city,[localidades agrupadas por frecuencia],694,1,3095,22.423263
+sellers,seller_state,SP,1849,,3095,59.741519
+sellers,seller_state,PR,349,,3095,11.276252
+sellers,seller_state,MG,244,,3095,7.883683
+sellers,seller_state,SC,190,,3095,6.138934
+sellers,seller_state,RJ,171,,3095,5.52504
+sellers,seller_state,RS,129,,3095,4.168013
+sellers,seller_state,GO,40,,3095,1.292407
+sellers,seller_state,DF,30,,3095,0.969305
+sellers,seller_state,ES,23,,3095,0.743134
+sellers,seller_state,BA,19,,3095,0.613893
+sellers,seller_state,CE,13,,3095,0.420032
+sellers,seller_state,PE,9,,3095,0.290792
+sellers,seller_state,PB,6,,3095,0.193861
+sellers,seller_state,MS,5,,3095,0.161551
+sellers,seller_state,RN,5,,3095,0.161551
+sellers,seller_state,MT,4,,3095,0.129241
+sellers,seller_state,RO,2,,3095,0.06462
+sellers,seller_state,SE,2,,3095,0.06462
+sellers,seller_state,AC,1,,3095,0.03231
+sellers,seller_state,AM,1,,3095,0.03231
+sellers,seller_state,MA,1,,3095,0.03231
+sellers,seller_state,PA,1,,3095,0.03231
+sellers,seller_state,PI,1,,3095,0.03231
+category_translation,product_category_name,agro_industria_e_comercio,1,,71,1.408451
+category_translation,product_category_name,alimentos,1,,71,1.408451
+category_translation,product_category_name,alimentos_bebidas,1,,71,1.408451
+category_translation,product_category_name,artes,1,,71,1.408451
+category_translation,product_category_name,artes_e_artesanato,1,,71,1.408451
+category_translation,product_category_name,artigos_de_festas,1,,71,1.408451
+category_translation,product_category_name,artigos_de_natal,1,,71,1.408451
+category_translation,product_category_name,audio,1,,71,1.408451
+category_translation,product_category_name,automotivo,1,,71,1.408451
+category_translation,product_category_name,bebes,1,,71,1.408451
+category_translation,product_category_name,bebidas,1,,71,1.408451
+category_translation,product_category_name,beleza_saude,1,,71,1.408451
+category_translation,product_category_name,brinquedos,1,,71,1.408451
+category_translation,product_category_name,cama_mesa_banho,1,,71,1.408451
+category_translation,product_category_name,casa_conforto,1,,71,1.408451
+category_translation,product_category_name,casa_conforto_2,1,,71,1.408451
+category_translation,product_category_name,casa_construcao,1,,71,1.408451
+category_translation,product_category_name,cds_dvds_musicais,1,,71,1.408451
+category_translation,product_category_name,cine_foto,1,,71,1.408451
+category_translation,product_category_name,climatizacao,1,,71,1.408451
+category_translation,product_category_name,consoles_games,1,,71,1.408451
+category_translation,product_category_name,construcao_ferramentas_construcao,1,,71,1.408451
+category_translation,product_category_name,construcao_ferramentas_ferramentas,1,,71,1.408451
+category_translation,product_category_name,construcao_ferramentas_iluminacao,1,,71,1.408451
+category_translation,product_category_name,construcao_ferramentas_jardim,1,,71,1.408451
+category_translation,product_category_name,construcao_ferramentas_seguranca,1,,71,1.408451
+category_translation,product_category_name,cool_stuff,1,,71,1.408451
+category_translation,product_category_name,dvds_blu_ray,1,,71,1.408451
+category_translation,product_category_name,eletrodomesticos,1,,71,1.408451
+category_translation,product_category_name,eletrodomesticos_2,1,,71,1.408451
+category_translation,product_category_name,eletronicos,1,,71,1.408451
+category_translation,product_category_name,eletroportateis,1,,71,1.408451
+category_translation,product_category_name,esporte_lazer,1,,71,1.408451
+category_translation,product_category_name,fashion_bolsas_e_acessorios,1,,71,1.408451
+category_translation,product_category_name,fashion_calcados,1,,71,1.408451
+category_translation,product_category_name,fashion_esporte,1,,71,1.408451
+category_translation,product_category_name,fashion_roupa_feminina,1,,71,1.408451
+category_translation,product_category_name,fashion_roupa_infanto_juvenil,1,,71,1.408451
+category_translation,product_category_name,fashion_roupa_masculina,1,,71,1.408451
+category_translation,product_category_name,fashion_underwear_e_moda_praia,1,,71,1.408451
+category_translation,product_category_name,ferramentas_jardim,1,,71,1.408451
+category_translation,product_category_name,flores,1,,71,1.408451
+category_translation,product_category_name,fraldas_higiene,1,,71,1.408451
+category_translation,product_category_name,industria_comercio_e_negocios,1,,71,1.408451
+category_translation,product_category_name,informatica_acessorios,1,,71,1.408451
+category_translation,product_category_name,instrumentos_musicais,1,,71,1.408451
+category_translation,product_category_name,la_cuisine,1,,71,1.408451
+category_translation,product_category_name,livros_importados,1,,71,1.408451
+category_translation,product_category_name,livros_interesse_geral,1,,71,1.408451
+category_translation,product_category_name,livros_tecnicos,1,,71,1.408451
+category_translation,product_category_name,malas_acessorios,1,,71,1.408451
+category_translation,product_category_name,market_place,1,,71,1.408451
+category_translation,product_category_name,moveis_colchao_e_estofado,1,,71,1.408451
+category_translation,product_category_name,moveis_cozinha_area_de_servico_jantar_e_jardim,1,,71,1.408451
+category_translation,product_category_name,moveis_decoracao,1,,71,1.408451
+category_translation,product_category_name,moveis_escritorio,1,,71,1.408451
+category_translation,product_category_name,moveis_quarto,1,,71,1.408451
+category_translation,product_category_name,moveis_sala,1,,71,1.408451
+category_translation,product_category_name,musica,1,,71,1.408451
+category_translation,product_category_name,papelaria,1,,71,1.408451
+category_translation,product_category_name,pcs,1,,71,1.408451
+category_translation,product_category_name,perfumaria,1,,71,1.408451
+category_translation,product_category_name,pet_shop,1,,71,1.408451
+category_translation,product_category_name,portateis_casa_forno_e_cafe,1,,71,1.408451
+category_translation,product_category_name,relogios_presentes,1,,71,1.408451
+category_translation,product_category_name,seguros_e_servicos,1,,71,1.408451
+category_translation,product_category_name,sinalizacao_e_seguranca,1,,71,1.408451
+category_translation,product_category_name,tablets_impressao_imagem,1,,71,1.408451
+category_translation,product_category_name,telefonia,1,,71,1.408451
+category_translation,product_category_name,telefonia_fixa,1,,71,1.408451
+category_translation,product_category_name,utilidades_domesticas,1,,71,1.408451
+category_translation,product_category_name_english,agro_industry_and_commerce,1,,71,1.408451
+category_translation,product_category_name_english,air_conditioning,1,,71,1.408451
+category_translation,product_category_name_english,art,1,,71,1.408451
+category_translation,product_category_name_english,arts_and_craftmanship,1,,71,1.408451
+category_translation,product_category_name_english,audio,1,,71,1.408451
+category_translation,product_category_name_english,auto,1,,71,1.408451
+category_translation,product_category_name_english,baby,1,,71,1.408451
+category_translation,product_category_name_english,bed_bath_table,1,,71,1.408451
+category_translation,product_category_name_english,books_general_interest,1,,71,1.408451
+category_translation,product_category_name_english,books_imported,1,,71,1.408451
+category_translation,product_category_name_english,books_technical,1,,71,1.408451
+category_translation,product_category_name_english,cds_dvds_musicals,1,,71,1.408451
+category_translation,product_category_name_english,christmas_supplies,1,,71,1.408451
+category_translation,product_category_name_english,cine_photo,1,,71,1.408451
+category_translation,product_category_name_english,computers,1,,71,1.408451
+category_translation,product_category_name_english,computers_accessories,1,,71,1.408451
+category_translation,product_category_name_english,consoles_games,1,,71,1.408451
+category_translation,product_category_name_english,construction_tools_construction,1,,71,1.408451
+category_translation,product_category_name_english,construction_tools_lights,1,,71,1.408451
+category_translation,product_category_name_english,construction_tools_safety,1,,71,1.408451
+category_translation,product_category_name_english,cool_stuff,1,,71,1.408451
+category_translation,product_category_name_english,costruction_tools_garden,1,,71,1.408451
+category_translation,product_category_name_english,costruction_tools_tools,1,,71,1.408451
+category_translation,product_category_name_english,diapers_and_hygiene,1,,71,1.408451
+category_translation,product_category_name_english,drinks,1,,71,1.408451
+category_translation,product_category_name_english,dvds_blu_ray,1,,71,1.408451
+category_translation,product_category_name_english,electronics,1,,71,1.408451
+category_translation,product_category_name_english,fashio_female_clothing,1,,71,1.408451
+category_translation,product_category_name_english,fashion_bags_accessories,1,,71,1.408451
+category_translation,product_category_name_english,fashion_childrens_clothes,1,,71,1.408451
+category_translation,product_category_name_english,fashion_male_clothing,1,,71,1.408451
+category_translation,product_category_name_english,fashion_shoes,1,,71,1.408451
+category_translation,product_category_name_english,fashion_sport,1,,71,1.408451
+category_translation,product_category_name_english,fashion_underwear_beach,1,,71,1.408451
+category_translation,product_category_name_english,fixed_telephony,1,,71,1.408451
+category_translation,product_category_name_english,flowers,1,,71,1.408451
+category_translation,product_category_name_english,food,1,,71,1.408451
+category_translation,product_category_name_english,food_drink,1,,71,1.408451
+category_translation,product_category_name_english,furniture_bedroom,1,,71,1.408451
+category_translation,product_category_name_english,furniture_decor,1,,71,1.408451
+category_translation,product_category_name_english,furniture_living_room,1,,71,1.408451
+category_translation,product_category_name_english,furniture_mattress_and_upholstery,1,,71,1.408451
+category_translation,product_category_name_english,garden_tools,1,,71,1.408451
+category_translation,product_category_name_english,health_beauty,1,,71,1.408451
+category_translation,product_category_name_english,home_appliances,1,,71,1.408451
+category_translation,product_category_name_english,home_appliances_2,1,,71,1.408451
+category_translation,product_category_name_english,home_comfort_2,1,,71,1.408451
+category_translation,product_category_name_english,home_confort,1,,71,1.408451
+category_translation,product_category_name_english,home_construction,1,,71,1.408451
+category_translation,product_category_name_english,housewares,1,,71,1.408451
+category_translation,product_category_name_english,industry_commerce_and_business,1,,71,1.408451
+category_translation,product_category_name_english,kitchen_dining_laundry_garden_furniture,1,,71,1.408451
+category_translation,product_category_name_english,la_cuisine,1,,71,1.408451
+category_translation,product_category_name_english,luggage_accessories,1,,71,1.408451
+category_translation,product_category_name_english,market_place,1,,71,1.408451
+category_translation,product_category_name_english,music,1,,71,1.408451
+category_translation,product_category_name_english,musical_instruments,1,,71,1.408451
+category_translation,product_category_name_english,office_furniture,1,,71,1.408451
+category_translation,product_category_name_english,party_supplies,1,,71,1.408451
+category_translation,product_category_name_english,perfumery,1,,71,1.408451
+category_translation,product_category_name_english,pet_shop,1,,71,1.408451
+category_translation,product_category_name_english,security_and_services,1,,71,1.408451
+category_translation,product_category_name_english,signaling_and_security,1,,71,1.408451
+category_translation,product_category_name_english,small_appliances,1,,71,1.408451
+category_translation,product_category_name_english,small_appliances_home_oven_and_coffee,1,,71,1.408451
+category_translation,product_category_name_english,sports_leisure,1,,71,1.408451
+category_translation,product_category_name_english,stationery,1,,71,1.408451
+category_translation,product_category_name_english,tablets_printing_image,1,,71,1.408451
+category_translation,product_category_name_english,telephony,1,,71,1.408451
+category_translation,product_category_name_english,toys,1,,71,1.408451
+category_translation,product_category_name_english,watches_gifts,1,,71,1.408451
+closed_deals,business_segment,home_decor,105,,841,12.485137
+closed_deals,business_segment,health_beauty,93,,841,11.058264
+closed_deals,business_segment,car_accessories,77,,841,9.155767
+closed_deals,business_segment,household_utilities,71,,841,8.442331
+closed_deals,business_segment,construction_tools_house_garden,69,,841,8.204518
+closed_deals,business_segment,audio_video_electronics,64,,841,7.609988
+closed_deals,business_segment,computers,34,,841,4.042806
+closed_deals,business_segment,pet,30,,841,3.567182
+closed_deals,business_segment,food_supplement,28,,841,3.32937
+closed_deals,business_segment,food_drink,26,,841,3.091558
+closed_deals,business_segment,sports_leisure,25,,841,2.972652
+closed_deals,business_segment,bags_backpacks,22,,841,2.615933
+closed_deals,business_segment,bed_bath_table,22,,841,2.615933
+closed_deals,business_segment,toys,20,,841,2.378121
+closed_deals,business_segment,fashion_accessories,19,,841,2.259215
+closed_deals,business_segment,home_office_furniture,14,,841,1.664685
+closed_deals,business_segment,phone_mobile,13,,841,1.545779
+closed_deals,business_segment,stationery,13,,841,1.545779
+closed_deals,business_segment,handcrafted,12,,841,1.426873
+closed_deals,business_segment,small_appliances,12,,841,1.426873
+closed_deals,business_segment,baby,10,,841,1.189061
+closed_deals,business_segment,books,9,,841,1.070155
+closed_deals,business_segment,music_instruments,9,,841,1.070155
+closed_deals,business_segment,jewerly,8,,841,0.951249
+closed_deals,business_segment,watches,8,,841,0.951249
+closed_deals,business_segment,home_appliances,7,,841,0.832342
+closed_deals,business_segment,gifts,5,,841,0.59453
+closed_deals,business_segment,party,5,,841,0.59453
+closed_deals,business_segment,air_conditioning,3,,841,0.356718
+closed_deals,business_segment,other,3,,841,0.356718
+closed_deals,business_segment,games_consoles,2,,841,0.237812
+closed_deals,business_segment,perfume,2,,841,0.237812
+closed_deals,business_segment,religious,1,,841,0.118906
+closed_deals,lead_type,online_medium,332,,836,39.712919
+closed_deals,lead_type,online_big,126,,836,15.07177
+closed_deals,lead_type,industry,123,,836,14.712919
+closed_deals,lead_type,offline,104,,836,12.440191
+closed_deals,lead_type,online_small,77,,836,9.210526
+closed_deals,lead_type,online_beginner,57,,836,6.818182
+closed_deals,lead_type,online_top,14,,836,1.674641
+closed_deals,lead_type,other,3,,836,0.358852
+closed_deals,lead_behaviour_profile,cat,407,,665,61.203008
+closed_deals,lead_behaviour_profile,eagle,123,,665,18.496241
+closed_deals,lead_behaviour_profile,wolf,95,,665,14.285714
+closed_deals,lead_behaviour_profile,shark,24,,665,3.609023
+closed_deals,lead_behaviour_profile,"cat, wolf",8,,665,1.203008
+closed_deals,lead_behaviour_profile,"eagle, cat",3,,665,0.451128
+closed_deals,lead_behaviour_profile,"eagle, wolf",3,,665,0.451128
+closed_deals,lead_behaviour_profile,"shark, cat",1,,665,0.150376
+closed_deals,lead_behaviour_profile,"shark, wolf",1,,665,0.150376
+closed_deals,has_company,True,58,,63,92.063492
+closed_deals,has_company,False,5,,63,7.936508
+closed_deals,has_gtin,True,54,,64,84.375
+closed_deals,has_gtin,False,10,,64,15.625
+closed_deals,average_stock,5-20,22,,66,33.333333
+closed_deals,average_stock,50-200,15,,66,22.727273
+closed_deals,average_stock,1-5,10,,66,15.151515
+closed_deals,average_stock,20-50,8,,66,12.121212
+closed_deals,average_stock,200+,7,,66,10.606061
+closed_deals,average_stock,unknown,4,,66,6.060606
+closed_deals,business_type,reseller,587,,832,70.552885
+closed_deals,business_type,manufacturer,242,,832,29.086538
+closed_deals,business_type,other,3,,832,0.360577
+leads,origin,organic_search,2296,,7940,28.916877
+leads,origin,paid_search,1586,,7940,19.974811
+leads,origin,social,1350,,7940,17.002519
+leads,origin,unknown,1099,,7940,13.84131
+leads,origin,direct_traffic,499,,7940,6.284635
+leads,origin,email,493,,7940,6.209068
+leads,origin,referral,284,,7940,3.576826
+leads,origin,other,150,,7940,1.889169
+leads,origin,display,118,,7940,1.486146
+leads,origin,other_publicities,65,,7940,0.81864

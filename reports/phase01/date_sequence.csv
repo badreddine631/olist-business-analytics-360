@@ -1,0 +1,64 @@
+﻿status,later_event,earlier_event,eligible,reversed_timestamp,reversed_calendar_day,reversed_only_within_day,pct,note
+ALL,approval,purchase,99281,0,0,0,0.0,Eventos registrados
+ALL,carrier,purchase,97658,166,2,164,0.169981,Eventos registrados
+ALL,delivery,purchase,96476,0,0,0,0.0,Eventos registrados
+ALL,carrier,approval,97644,1359,680,679,1.391791,Eventos registrados
+ALL,delivery,approval,96462,61,38,23,0.063237,Eventos registrados
+ALL,delivery,carrier,96475,23,20,3,0.02384,Eventos registrados
+ALL,estimate,purchase,99441,0,0,0,0.0,"Estimación, no evento real"
+approved,approval,purchase,2,0,0,0,0.0,Eventos registrados
+approved,carrier,purchase,0,0,0,0,,Eventos registrados
+approved,delivery,purchase,0,0,0,0,,Eventos registrados
+approved,carrier,approval,0,0,0,0,,Eventos registrados
+approved,delivery,approval,0,0,0,0,,Eventos registrados
+approved,delivery,carrier,0,0,0,0,,Eventos registrados
+approved,estimate,purchase,2,0,0,0,0.0,"Estimación, no evento real"
+canceled,approval,purchase,484,0,0,0,0.0,Eventos registrados
+canceled,carrier,purchase,75,0,0,0,0.0,Eventos registrados
+canceled,delivery,purchase,6,0,0,0,0.0,Eventos registrados
+canceled,carrier,approval,75,0,0,0,0.0,Eventos registrados
+canceled,delivery,approval,6,0,0,0,0.0,Eventos registrados
+canceled,delivery,carrier,6,0,0,0,0.0,Eventos registrados
+canceled,estimate,purchase,625,0,0,0,0.0,"Estimación, no evento real"
+created,approval,purchase,0,0,0,0,,Eventos registrados
+created,carrier,purchase,0,0,0,0,,Eventos registrados
+created,delivery,purchase,0,0,0,0,,Eventos registrados
+created,carrier,approval,0,0,0,0,,Eventos registrados
+created,delivery,approval,0,0,0,0,,Eventos registrados
+created,delivery,carrier,0,0,0,0,,Eventos registrados
+created,estimate,purchase,5,0,0,0,0.0,"Estimación, no evento real"
+delivered,approval,purchase,96464,0,0,0,0.0,Eventos registrados
+delivered,carrier,purchase,96476,165,2,163,0.171027,Eventos registrados
+delivered,delivery,purchase,96470,0,0,0,0.0,Eventos registrados
+delivered,carrier,approval,96462,1350,674,676,1.399515,Eventos registrados
+delivered,delivery,approval,96456,61,38,23,0.063241,Eventos registrados
+delivered,delivery,carrier,96469,23,20,3,0.023842,Eventos registrados
+delivered,estimate,purchase,96478,0,0,0,0.0,"Estimación, no evento real"
+invoiced,approval,purchase,314,0,0,0,0.0,Eventos registrados
+invoiced,carrier,purchase,0,0,0,0,,Eventos registrados
+invoiced,delivery,purchase,0,0,0,0,,Eventos registrados
+invoiced,carrier,approval,0,0,0,0,,Eventos registrados
+invoiced,delivery,approval,0,0,0,0,,Eventos registrados
+invoiced,delivery,carrier,0,0,0,0,,Eventos registrados
+invoiced,estimate,purchase,314,0,0,0,0.0,"Estimación, no evento real"
+processing,approval,purchase,301,0,0,0,0.0,Eventos registrados
+processing,carrier,purchase,0,0,0,0,,Eventos registrados
+processing,delivery,purchase,0,0,0,0,,Eventos registrados
+processing,carrier,approval,0,0,0,0,,Eventos registrados
+processing,delivery,approval,0,0,0,0,,Eventos registrados
+processing,delivery,carrier,0,0,0,0,,Eventos registrados
+processing,estimate,purchase,301,0,0,0,0.0,"Estimación, no evento real"
+shipped,approval,purchase,1107,0,0,0,0.0,Eventos registrados
+shipped,carrier,purchase,1107,1,0,1,0.090334,Eventos registrados
+shipped,delivery,purchase,0,0,0,0,,Eventos registrados
+shipped,carrier,approval,1107,9,6,3,0.813008,Eventos registrados
+shipped,delivery,approval,0,0,0,0,,Eventos registrados
+shipped,delivery,carrier,0,0,0,0,,Eventos registrados
+shipped,estimate,purchase,1107,0,0,0,0.0,"Estimación, no evento real"
+unavailable,approval,purchase,609,0,0,0,0.0,Eventos registrados
+unavailable,carrier,purchase,0,0,0,0,,Eventos registrados
+unavailable,delivery,purchase,0,0,0,0,,Eventos registrados
+unavailable,carrier,approval,0,0,0,0,,Eventos registrados
+unavailable,delivery,approval,0,0,0,0,,Eventos registrados
+unavailable,delivery,carrier,0,0,0,0,,Eventos registrados
+unavailable,estimate,purchase,609,0,0,0,0.0,"Estimación, no evento real"

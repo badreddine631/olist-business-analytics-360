@@ -1,0 +1,22 @@
+# Atribución y licencias de terceros
+
+**Atribución propuesta para material autorizado.** Datos de **Olist**, *Brazilian E-Commerce Public Dataset by Olist* y *Marketing Funnel by Olist*, publicados en Kaggle bajo **CC BY-NC-SA 4.0 Internacional**. Para esta fase se calcularon estadísticas agregadas, comprobaciones de integridad, comparaciones temporales y reconciliaciones. Los archivos originales del propietario se conservaron byte a byte. Proyecto independiente, sin participación ni aval de Olist. Añadir en cada artefacto compartido un enlace razonable a fuente y licencia, identificar cambios y conservar avisos aplicables que hubiera suministrado el licenciante.
+
+- [Olist, Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+- [Olist, Marketing Funnel by Olist](https://www.kaggle.com/datasets/olistbr/marketing-funnel-olist)
+- [Creative Commons, Deed](https://creativecommons.org/licenses/by-nc-sa/4.0/) y [código legal en español](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.es)
+
+Las copias de ambas fichas dentro del ZIP y sus variantes indexadas muestran la misma licencia. Las páginas canónicas respondieron al acceso, pero su contenido dinámico no ofreció texto legible mediante la apertura directa. El Deed sirve de resumen. Se consultaron el código legal web y la copia del propietario, con atención a las secciones 1–4. Los hashes distinguen estos archivos locales, sin una referencia criptográfica del editor autenticada. La fecha de consulta y sus límites se registran en [SOURCES.md](docs/phase01/SOURCES.md).
+
+La licencia concede facultades sobre los derechos cubiertos con finalidad no comercial. NoComercial se evalúa por la finalidad principal de uso, incluida la ventaja comercial o compensación monetaria. Al compartir material licenciado, la sección 3(a) exige atribución y avisos aplicables. Al compartir material adaptado, la sección 3(b) exige una licencia con los mismos elementos o compatible. La sección 4 establece reglas adicionales si aplican derechos sui generis sobre bases de datos y se incorpora o comparte una parte sustancial. La licencia no garantiza permisos de privacidad, imagen o marcas. Esta nota es operativa y no constituye asesoramiento jurídico.
+
+| Artefacto | Uso en v0.1 | Comprobación previa a una eventual publicación |
+|---|---|---|
+| CSV original, incluso muestra | Lectura privada desde el ZIP del propietario | No incluirlo en repositorios ni adjuntos públicos por defecto. Revisar finalidad, atribución, derechos y privacidad antes de cualquier redistribución. |
+| Base derivada o extracto sustancial | Diagnósticos temporales en memoria | Evaluar adaptación, derechos de base y CompartirIgual. Revisar privacidad y mantener no publicación por defecto. |
+| Código independiente | Scripts propios de auditoría, sin filas crudas ni copias de PDFs | Mantener procedencia de dependencias. El propietario decidirá la licencia del código. Verificar si ejemplos, textos o activos incorporan material de terceros. |
+| Informe o agregado | XLS/CSV de datos fuente excluidos. La entrega privada contiene tablas agregadas y prosa propia | Examinar si cifras, tablas, material adaptado o grupos pequeños revelan contenido protegido o identificable. Considerar finalidad del portafolio, atribución y permisos. |
+| Captura de un informe, web o app | Las capturas adjuntas solo sirven como evidencia del propietario | Verificar material visible, marca, texto, IDs, mapas y granularidad. No inferir autorización por ser una captura. |
+| App pública | Evaluación pendiente en una fase autorizada | Una demo accesible, un endpoint y una exportación pueden compartir datos. Revisar finalidad, permiso aplicable, filtrado, privacidad y términos antes de desplegar. |
+
+La evaluación del portafolio depende de su uso concreto. Solicitar permiso al titular si la finalidad comercial o los derechos dejan dudas relevantes. Conciliar necesidades de empleo, contratación, monetización y difusión antes de subir artefactos. Conservar solo evidencia agregada para esta entrega. Suprimir comentarios, IDs individuales, coordenadas puntuales de ejemplo y cruces que permitan reidentificar. Los cuantiles geográficos corresponden a columnas completas y no forman pares de una persona o una dirección.

@@ -1,0 +1,52 @@
+# Olist Business Analytics 360°
+
+An independent portfolio project on historical Brazilian e-commerce and B2B lead data published by Olist. Snapshot **v0.1** covers business research and Phase 01 data auditing. [PROJECT_MASTER.md](PROJECT_MASTER.md) is the original specification. [PROJECT_STATUS.md](PROJECT_STATUS.md) records phase acceptance.
+
+## Run Phase 01 on Windows
+
+Use Python 3.12 (the audit was run with 3.12.14). Allow enough local space for roughly 129 MB of temporarily extracted files, the input archive and the Python environment. The auditor uses in-memory data frames. An installation with 4 GB of available RAM is a reasonable starting point.
+
+Open PowerShell in the extracted `olist-business-analytics-360` directory. Put the original `Proyecto1.zip` next to that directory. If your download is named `Proyecto1(1).zip`, use its name in the path or rename it before running.
+
+```powershell
+$olistZip = (Resolve-Path ..\Proyecto1.zip).Path
+$olistExpected = '3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057'
+if ((Get-FileHash $olistZip -Algorithm SHA256).Hash.ToLowerInvariant() -ne $olistExpected) {
+    throw "The input ZIP differs from the audited snapshot."
+}
+py -3.12 -m venv .venv
+$olistPython = '.\.venv\Scripts\python.exe'
+& $olistPython -m pip install -r requirements-audit.txt
+& $olistPython -m unittest discover -s tests -v
+& $olistPython scripts/phase01/audit.py --zip $olistZip --out .audit/run01
+& $olistPython scripts/phase01/verify_evidence.py .audit/run01 --compare reports/phase01
+```
+
+An additional standard-library cross-check recomputes reconciliation, fan-out and purchase coverage directly from the ZIP.
+
+```powershell
+& $olistPython scripts/phase01/independent_crosscheck.py --zip $olistZip --evidence .audit/run01
+```
+
+PowerShell verification compares data artifacts byte for byte, with chart comparison available separately via `--check-chart` on a matching graphics environment. When Git is installed, use `git config core.autocrlf false` for a local checkout that must preserve exact bytes from the ZIP.
+
+## Linux or macOS
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements-audit.txt
+.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python scripts/phase01/audit.py --zip ../Proyecto1.zip --out .audit/run01
+.venv/bin/python scripts/phase01/verify_evidence.py .audit/run01 --compare reports/phase01
+```
+
+The input archive is read in place. A new temporary directory holds byte-exact extracted files and is removed automatically. Use `--work-dir` to choose an existing parent for that temporary directory. Select a fresh `--out` directory per run. Audit evidence is UTF-8 CSV with BOM and JSON, plus a coverage chart. Exit status `2` denotes a missing/invalid input requirement or a count mismatch. A detected business-quality condition does not itself change the audit exit status.
+
+## Evidence
+
+- [Business research](reports/phase01/business_research.md) and [source register](docs/phase01/SOURCES.md)
+- [Technical audit](reports/phase01/technical_audit.md), [tests](reports/phase01/test_report.md) and [auditor output](reports/phase01/)
+- [Observed relationships](docs/phase01/OBSERVED_SCHEMA.md), [dictionary](DATA_DICTIONARY.md) and [Phase 01 learning guide](reports/phase01/learning_guide.md)
+- [Third-party notices](THIRD_PARTY_NOTICES.md) and [handoff](HANDOFF.md)
+
+Olist's data and documentation remain subject to their applicable terms. This project is independent and was produced with AI assistance. Publication and licensing of the independent project code remain open decisions.

@@ -1,0 +1,12 @@
+﻿table,rows,expected_rows,row_difference,columns,expected_columns,read_errors,exact_duplicate_extra_rows,exact_duplicate_rows_all,grain,original_columns_json
+customers,99441,99441,0,5,5,0,0,0,Registro de cliente asignado al pedido,"[""customer_id"", ""customer_unique_id"", ""customer_zip_code_prefix"", ""customer_city"", ""customer_state""]"
+geolocation,1000163,1000163,0,5,5,0,261831,390005,Observación geográfica de prefijo,"[""geolocation_zip_code_prefix"", ""geolocation_lat"", ""geolocation_lng"", ""geolocation_city"", ""geolocation_state""]"
+order_items,112650,112650,0,7,7,0,0,0,Ítem de pedido,"[""order_id"", ""order_item_id"", ""product_id"", ""seller_id"", ""shipping_limit_date"", ""price"", ""freight_value""]"
+payments,103886,103886,0,5,5,0,0,0,Registro de pago de pedido,"[""order_id"", ""payment_sequential"", ""payment_type"", ""payment_installments"", ""payment_value""]"
+reviews,99224,99224,0,7,7,0,0,0,Registro de reseña vinculado a pedido,"[""review_id"", ""order_id"", ""review_score"", ""review_comment_title"", ""review_comment_message"", ""review_creation_date"", ""review_answer_timestamp""]"
+orders,99441,99441,0,8,8,0,0,0,Pedido,"[""order_id"", ""customer_id"", ""order_status"", ""order_purchase_timestamp"", ""order_approved_at"", ""order_delivered_carrier_date"", ""order_delivered_customer_date"", ""order_estimated_delivery_date""]"
+products,32951,32951,0,9,9,0,0,0,Producto,"[""product_id"", ""product_category_name"", ""product_name_lenght"", ""product_description_lenght"", ""product_photos_qty"", ""product_weight_g"", ""product_length_cm"", ""product_height_cm"", ""product_width_cm""]"
+sellers,3095,3095,0,4,4,0,0,0,Vendedor,"[""seller_id"", ""seller_zip_code_prefix"", ""seller_city"", ""seller_state""]"
+category_translation,71,71,0,2,2,0,0,0,Entrada de traducción,"[""product_category_name"", ""product_category_name_english""]"
+closed_deals,842,842,0,14,14,0,0,0,Acuerdo ganado observado,"[""mql_id"", ""seller_id"", ""sdr_id"", ""sr_id"", ""won_date"", ""business_segment"", ""lead_type"", ""lead_behaviour_profile"", ""has_company"", ""has_gtin"", ""average_stock"", ""business_type"", ""declared_product_catalog_size"", ""declared_monthly_revenue""]"
+leads,8000,8000,0,4,4,0,0,0,Lead cualificado muestreado,"[""mql_id"", ""first_contact_date"", ""landing_page_id"", ""origin""]"

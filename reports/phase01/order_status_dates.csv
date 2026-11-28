@@ -1,0 +1,46 @@
+﻿status,field,orders,missing_or_invalid,pct,assumption
+ALL,order_purchase_timestamp,99441,0,0.0,esperado
+ALL,order_approved_at,99441,160,0.160899,depende del estado o agregado de estados
+ALL,order_delivered_carrier_date,99441,1783,1.793023,depende del estado o agregado de estados
+ALL,order_delivered_customer_date,99441,2965,2.981668,depende del estado o agregado de estados
+ALL,order_estimated_delivery_date,99441,0,0.0,esperado
+approved,order_purchase_timestamp,2,0,0.0,esperado
+approved,order_approved_at,2,0,0.0,depende del estado
+approved,order_delivered_carrier_date,2,2,100.0,depende del estado
+approved,order_delivered_customer_date,2,2,100.0,depende del estado
+approved,order_estimated_delivery_date,2,0,0.0,esperado
+canceled,order_purchase_timestamp,625,0,0.0,esperado
+canceled,order_approved_at,625,141,22.56,depende del estado
+canceled,order_delivered_carrier_date,625,550,88.0,depende del estado
+canceled,order_delivered_customer_date,625,619,99.04,depende del estado
+canceled,order_estimated_delivery_date,625,0,0.0,esperado
+created,order_purchase_timestamp,5,0,0.0,esperado
+created,order_approved_at,5,5,100.0,depende del estado
+created,order_delivered_carrier_date,5,5,100.0,depende del estado
+created,order_delivered_customer_date,5,5,100.0,depende del estado
+created,order_estimated_delivery_date,5,0,0.0,esperado
+delivered,order_purchase_timestamp,96478,0,0.0,esperado
+delivered,order_approved_at,96478,14,0.014511,esperado
+delivered,order_delivered_carrier_date,96478,2,0.002073,esperado
+delivered,order_delivered_customer_date,96478,8,0.008292,esperado
+delivered,order_estimated_delivery_date,96478,0,0.0,esperado
+invoiced,order_purchase_timestamp,314,0,0.0,esperado
+invoiced,order_approved_at,314,0,0.0,depende del estado
+invoiced,order_delivered_carrier_date,314,314,100.0,depende del estado
+invoiced,order_delivered_customer_date,314,314,100.0,depende del estado
+invoiced,order_estimated_delivery_date,314,0,0.0,esperado
+processing,order_purchase_timestamp,301,0,0.0,esperado
+processing,order_approved_at,301,0,0.0,depende del estado
+processing,order_delivered_carrier_date,301,301,100.0,depende del estado
+processing,order_delivered_customer_date,301,301,100.0,depende del estado
+processing,order_estimated_delivery_date,301,0,0.0,esperado
+shipped,order_purchase_timestamp,1107,0,0.0,esperado
+shipped,order_approved_at,1107,0,0.0,depende del estado
+shipped,order_delivered_carrier_date,1107,0,0.0,depende del estado
+shipped,order_delivered_customer_date,1107,1107,100.0,depende del estado
+shipped,order_estimated_delivery_date,1107,0,0.0,esperado
+unavailable,order_purchase_timestamp,609,0,0.0,esperado
+unavailable,order_approved_at,609,0,0.0,depende del estado
+unavailable,order_delivered_carrier_date,609,609,100.0,depende del estado
+unavailable,order_delivered_customer_date,609,609,100.0,depende del estado
+unavailable,order_estimated_delivery_date,609,0,0.0,esperado
