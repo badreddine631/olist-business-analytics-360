@@ -39,3 +39,23 @@
 
 - D27: Validate original ZIP member names before accepting normalized paths. Preserve cross-platform security tests.
 - D28: Explicitly generate JSON with LF line endings to guarantee deterministic evidence across operating systems.
+
+## Decisiones Fase 03
+
+| ID | Decisión y alternativa | Efecto comprobado / pendiente |
+|---|---|---|
+| D29 | Baseline por bytes de v0.2_VALIDATED, preservar todo artefacto histórico. Hash de release usa alias unívocos del manifiesto, ordenados, reglas, parámetros y migraciones. | 98 archivos verificados, historial y commits privados conservados. Clave y huellas coinciden tras restore. |
+| D30 | PostgreSQL nativo Debian 17.12 en TCP local, en lugar de compilación que requirió bison o socket Unix bloqueado. | Carga real y 14 pruebas T03 pass. Compose fijado por digest queda por ejecutar. |
+| D31 | COPY a temporales y DML ordenado en lugar de INSERTs individuales o TRUNCATE. | 1.559.764 filas, lector concurrente estable, bloqueo de escritor rival y rollback recuperable. |
+| D32 | 41 objetos contractuales más ops.schema_migration y ops.parameters. Dos vistas consume, función de distancia y procedimiento de estadísticas con operación fija. | Roles verificados, 0 concesiones PUBLIC y 11 denegaciones. El indicador candidato de privacidad se limita a cobertura mensual. |
+| D33 | Preagregar fuentes independientes y clasificar con banda exacta de un céntimo para diagnóstico. | 110 particiones, 0 filas/centavos de desviación de cada importe frente a línea. |
+| D34 | Comparar referencias geográficas con 10/25/50 km y piloto de 25 CEP. Mantener 25 km configurado. | Diferencia máxima piloto de 1,241775 km. Revisión espacial amplia en su fase. |
+| D35 | Restaurar backup privado con herramientas 17.x y sin datos adjuntos, huellas ordenadas por grano. | 37 huellas, release y reconciliación verificadas en destino separado. Secuencia, tiempos e intentos quedan fuera de identidad lógica. |
+
+
+## Independent Phase 03 decisions
+
+- D36: Use Docker Desktop and WSL 2 as the primary Windows environment.
+- D37: Use host port 15432 without changing the source code.
+- D38: Execute operational mutation tests on a separate database.
+- D39: Preserve the historical PNG despite binary encoding differences.

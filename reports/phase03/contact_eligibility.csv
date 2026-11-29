@@ -1,0 +1,7 @@
+variant,horizon_days,observation_end,observed_contacts,censored,known_invalid,eligible,linked_within_window
+principal,30,2018-11-01,5998,0,1,5997,543
+principal,60,2018-11-01,5998,0,1,5997,633
+principal,90,2018-11-01,5998,0,1,5997,677
+sensitivity_2017,30,2018-11-01,7996,0,1,7995,546
+sensitivity_2017,60,2018-11-01,7996,0,1,7995,643
+sensitivity_2017,90,2018-11-01,7996,0,1,7995,690

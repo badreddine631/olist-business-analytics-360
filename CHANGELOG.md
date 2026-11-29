@@ -24,3 +24,19 @@
 - Enforced LF line endings in audit JSON output.
 - Added three ZIP security regression tests.
 - Validated 12 unit tests and 19 evidence files on Windows.
+
+## v0.3 · 28/11/2026
+
+- Construcción desde el snapshot v0.2_VALIDATED del propietario, incluida su revisión Windows y las tres regresiones de rutas ZIP.
+- Seis migraciones y 41 contratos implementados en PostgreSQL 17.12. Agregados, flags, roles y cálculos exactos sobre datos reales.
+- CLI de carga/validación, Compose fijado por digest, ruta nativa, preflight, rollback transaccional y restauración probados.
+- Evidencias, diagnóstico de sensibilidad, manual, guía formativa, snapshot, manifiesto y delta. Windows y Docker operativo quedan pendientes.
+
+
+## v0.3 - Independent Windows validation
+
+- Validated PostgreSQL 17.12 through Docker and WSL 2.
+- Passed 21 unit tests and 15 operational tests on the primary route.
+- Reproduced 37 logical fingerprints and 19 historical evidence files.
+- Validated backup, restore, rollback, concurrency and persistence.
+- No implementation changes required.

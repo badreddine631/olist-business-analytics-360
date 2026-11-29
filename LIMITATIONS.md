@@ -18,3 +18,15 @@
 ## Límites del diseño · v0.2
 
 Cortes de cobertura y umbral espacial de 25 km son provisionales y versionados. Densidad diaria no acredita exhaustividad. Se desconoce el reloj de compra/acuerdo y la hora de primer contacto. Las líneas son proxy de unidades y el scorecard monovendedor recoge asociaciones. La política de grupos pequeños reduce exposición y exige comprobar reconstrucción por diferencia. Windows, PostgreSQL, restauración, roles, tiempos y caché se probarán al implementar. La aprobación de fase 01 comunicada por el propietario no aporta por sí sola evidencia de PowerShell o hash autenticado editorial.
+
+## Límites operativos · v0.3
+
+PostgreSQL y restauración/roles verificados en Linux nativo. T03-14 pendiente en Windows y Docker. El PNG coincide en Linux, su comparación no formó parte de la revisión Windows del propietario. Corte, geografía, semántica de importes, licencia del código e identidad criptográfica editorial siguen con las salvedades anteriores. Las latencias son observaciones del entorno de ensayo.
+
+
+## Independent Windows validation update
+
+The primary Docker route passed operational validation.
+Native PostgreSQL on Windows and PowerShell remain untested.
+Historical PNG binary identity differs, but RGB pixels match.
+Local secret ACLs and Docker security-profile review remain open.

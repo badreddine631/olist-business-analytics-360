@@ -1,0 +1,15 @@
+.git
+.env
+.env.local
+.secrets
+.audit
+.venv
+data
+backups
+exports
+build
+upload
+**/__pycache__
+*.zip
+*.dump
+*.backup

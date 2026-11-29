@@ -1,6 +1,6 @@
-# Estado del proyecto · v0.2
+# Estado del proyecto · v0.3
 
-**Fase 01 ejecutada** el 28/11/2026. Estado de los entregables técnicos validado en el entorno de ejecución. El propietario comunicó aprobación independiente con salvedades y publicación de v0.1 en su GitHub privado. Verificación Windows y commit remoto pendientes de evidencia independiente en este entorno. Fase 02 completada a nivel de diseño. Fases 03–12 requieren su encargo.
+Las fases 01 y 02 fueron revisadas por el propietario. v0.2_VALIDATED incorpora 12 unitarias Windows, 19 artefactos no gráficos reproducidos y el cálculo económico independiente, y corresponde al commit privado comunicado. La Fase 03 se implementó y probó en PostgreSQL 17.12 nativo sobre Linux. Candidata v0.3 pendiente de auditoría independiente y de ejecución operativa Windows.
 
 | ID | Estado | Evidencia |
 |---|---|---|
@@ -43,7 +43,7 @@
 | P02-07 | VALIDADO | [73 pruebas](docs/phase02/TEST_PLAN.md), casos controlados y [criterios de fase 03](docs/phase02/PHASE03_ACCEPTANCE.md). Pruebas operativas NOT_RUN. |
 | P02-08 | VALIDADO | [Informe](reports/phase02/technical_design.md), [guía](reports/phase02/learning_guide.md), [traspaso](HANDOFF.md) y snapshot verificado. |
 
-Aprobación independiente v0.2 **PENDIENTE**. Los estados globales anteriores conservan el hito v0.1. La [trazabilidad](docs/phase02/TRACEABILITY.md) detalla el avance de diseño.
+Aprobación independiente v0.2 **CONFIRMADA por el propietario**. Los estados globales anteriores conservan el hito v0.1. La [trazabilidad](docs/phase02/TRACEABILITY.md) detalla el avance de diseño.
 
 
 ## Independent Windows review
@@ -52,3 +52,28 @@ Phase 02 design validation passed on Windows.
 Security and reproducibility issues I19-I20 resolved.
 12/12 unit tests and 19/19 evidence files validated.
 Final Git integration pending. Phase 03 not authorized.
+
+## Fase 03 · candidata v0.3
+
+| ID | Estado | Evidencia |
+|---|---|---|
+| P03-01 | PASS | 11 CSV, 70 campos y 1.559.764 filas stg. Rutas, hashes, CRC y forma comprobaron la entrada. |
+| P03-02 | PASS | 41 objetos, claves y balances del catálogo real. 842 acuerdos, incluidos 462 sin vendedor enlazado. |
+| P03-03 | PASS | 13 granos lógicos de mart, joins de CEP sin aumento y conciliación exacta en 110 particiones. |
+| P03-04 | PASS | Flags por par/estado, faltantes, ceros, calendario, censura y sensibilidades agregadas. |
+| P03-05 | PASS | Carga repetida unchanged, rollback, lectura concurrente, escritor rival rechazado y recuperación con 37 huellas idénticas. |
+| P03-06 | PARCIAL | T03-15 PASS en Linux. T03-14 NOT_RUN para instalación Windows y Docker Compose. |
+
+[Informe de pruebas](reports/phase03/test_report.md). La aceptación de v0.3 y la autorización de las fases siguientes corresponden al propietario.
+
+
+## Independent Phase 03 validation
+
+P03-01 through P03-05: PASS.
+P03-06: PASS for the primary Windows Docker route.
+Native installation and PowerShell remain untested.
+Local secret ACL and Docker security-profile review remain open.
+Technical validation completed. Git publication pending.
+Phase 04 requires explicit authorization.
+
+This section supersedes earlier pending Windows validation states.

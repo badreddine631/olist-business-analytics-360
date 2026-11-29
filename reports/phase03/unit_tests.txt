@@ -1,0 +1,14 @@
+test_ancestor_and_case_collisions (test_phase03_source.SourceSafetyTests.test_ancestor_and_case_collisions) ... ok
+test_crc_detects_corruption (test_phase03_source.SourceSafetyTests.test_crc_detects_corruption) ... ok
+test_document_change_needs_approval_but_csv_changes_are_blocked (test_phase03_source.SourceSafetyTests.test_document_change_needs_approval_but_csv_changes_are_blocked) ... ok
+test_header_csv_width_and_logical_multiline_ordinals (test_phase03_source.SourceSafetyTests.test_header_csv_width_and_logical_multiline_ordinals) ... ok
+test_original_path_names (test_phase03_source.SourceSafetyTests.test_original_path_names) ... ok
+test_symlink_and_resource_limit (test_phase03_source.SourceSafetyTests.test_symlink_and_resource_limit) ... ok
+test_exact_types (test_phase03_source.TypingTests.test_exact_types) ... ok
+test_flags_keep_zero_and_distinguish_absence (test_phase03_source.TypingTests.test_flags_keep_zero_and_distinguish_absence) ... ok
+test_invalid_scale_offsets_and_domains (test_phase03_source.TypingTests.test_invalid_scale_offsets_and_domains) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.008s
+
+OK

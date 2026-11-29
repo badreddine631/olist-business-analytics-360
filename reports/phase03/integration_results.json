@@ -1,0 +1,195 @@
+{
+  "T03-01": {
+    "fixtures": "test_phase03_source.py: unsafe paths, CRC, SHA, documentary change, size limits",
+    "real": {
+      "archive_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+      "document_differences": [],
+      "source_fields": 70,
+      "source_members": 15,
+      "source_rows": 1559764,
+      "source_tables": 11,
+      "state": "dry_run"
+    },
+    "seconds": 2.587,
+    "status": "PASS"
+  },
+  "T03-02": {
+    "evidence": "unit_tests.txt and database_columns.csv",
+    "real": "70 contractual fields in stage, nine synthetic source/type tests",
+    "status": "PASS"
+  },
+  "T03-03": {
+    "real": "Duplicate PK, orphan FK and zero ordinal rejected; row/column catalog and balances verified",
+    "seconds": 0.027,
+    "status": "PASS"
+  },
+  "T03-04": {
+    "real": {
+      "failed_attempt_status": "registered",
+      "identical_content_objects": 37,
+      "reader": "three equal snapshots while writer held a partially written transaction and after rollback",
+      "second_writer": "rejected",
+      "unchanged": "unchanged"
+    },
+    "seconds": 84.174,
+    "status": "PASS"
+  },
+  "T03-05": {
+    "real": {
+      "identical_content_objects": 37,
+      "private_dump_bytes": 84797046,
+      "reader_after_successful_republication": "old transaction stable, new transaction sees new release",
+      "reconciliation_matches": true,
+      "release_key_matches": true,
+      "restored": true
+    },
+    "seconds": 200.68,
+    "status": "PASS"
+  },
+  "T03-06": {
+    "real": {
+      "independent_line_differences": "0 rows & 0 cents per source per partition",
+      "partitions": 110,
+      "raw_join_diagnostic": {
+        "common_orders": 98665,
+        "naive_items_brl": "16643587.84",
+        "naive_join_rows": 118307,
+        "naive_payments_brl": "20416842.54"
+      }
+    },
+    "status": "PASS"
+  },
+  "T03-07": {
+    "real": {
+      "exact": 98089,
+      "one_cent": 273,
+      "only_items": 1,
+      "only_payments": 775,
+      "outside_one_cent": 303
+    },
+    "status": "PASS"
+  },
+  "T03-08": {
+    "real": {
+      "carrier_before_approval_flags": 1359,
+      "delivered_without_actual": 8,
+      "promise": {
+        "candidate_same_day": 1292,
+        "candidate_scope": 96470,
+        "original_scope": 96476,
+        "same_day_after_promise": 1292
+      }
+    },
+    "status": "PASS"
+  },
+  "T03-09": {
+    "real": {
+      "fixture": "lexical ID tie break; rolled back",
+      "latest_vs_first_different": 201,
+      "multi_seller_reviews": 1264,
+      "repeated_ids": 789,
+      "repeated_orders": 547,
+      "reviews": 99224,
+      "seller_summary_differences": 0,
+      "with_text": 40950
+    },
+    "status": "PASS"
+  },
+  "T03-10": {
+    "real": {
+      "exact_extra": 261831,
+      "fixture": "UF tie yields no usable point; rolled back",
+      "join_customer": 99441,
+      "join_seller": 3095,
+      "multiple_coordinate_prefixes": 17781,
+      "outside_rectangle": 31,
+      "staging_rows": 1000163,
+      "unmatched_customer": 278,
+      "unmatched_seller": 7
+    },
+    "status": "PASS"
+  },
+  "T03-11": {
+    "real": {
+      "after_last_purchase": 17,
+      "before_contact": 1,
+      "deal_rows": 842,
+      "half_open_fixture": "start included; end excluded",
+      "historical": [
+        {
+          "activity_any_status": 130,
+          "activity_delivered": 128,
+          "agreements": 842,
+          "cutoff": "2018-10-17 17:30:18",
+          "horizon_days": 30,
+          "sufficient_window": 806,
+          "usable_links": 380,
+          "variant": "historical_technical"
+        },
+        {
+          "activity_any_status": 247,
+          "activity_delivered": 246,
+          "agreements": 842,
+          "cutoff": "2018-10-17 17:30:18",
+          "horizon_days": 60,
+          "sufficient_window": 775,
+          "usable_links": 380,
+          "variant": "historical_technical"
+        },
+        {
+          "activity_any_status": 316,
+          "activity_delivered": 314,
+          "agreements": 842,
+          "cutoff": "2018-10-17 17:30:18",
+          "horizon_days": 90,
+          "sufficient_window": 746,
+          "usable_links": 372,
+          "variant": "historical_technical"
+        }
+      ],
+      "lead_rows": 8000,
+      "lead_without_observed_deal": 7158,
+      "unmatched_seller": 462,
+      "zero_observed": 797
+    },
+    "status": "PASS"
+  },
+  "T03-12": {
+    "real": {
+      "card_installments_zero": 2,
+      "category_missing": 610,
+      "freight_zero": 383,
+      "payment_zero": 9,
+      "translation_missing": 13,
+      "weight_zero": 4,
+      "whitespace_only_reviews": {
+        "Q-reviews-review_comment_message:space_only": 27,
+        "Q-reviews-review_comment_title:space_only": 2
+      }
+    },
+    "status": "PASS"
+  },
+  "T03-13": {
+    "real": {
+      "candidate_95_percent": 19,
+      "comparison_ready": 19,
+      "jan_2017_observed_days": 27,
+      "nov_2016_observed_days": 0
+    },
+    "status": "PASS"
+  },
+  "T03-14": {
+    "reason": "No Windows or Docker runtime in this execution; native Linux passed",
+    "status": "NOT_RUN"
+  },
+  "T03-15": {
+    "real": {
+      "analyst_read_orders": 99441,
+      "consumer_months": 27,
+      "denials": 11,
+      "public_object_grants": 0,
+      "suppressed_months": 5
+    },
+    "status": "PASS"
+  }
+}

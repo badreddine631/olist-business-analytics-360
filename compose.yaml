@@ -1,0 +1,76 @@
+services:
+  db:
+    image: postgres:17.12-bookworm@sha256:1eff563f6c868b9b433566e9f3cf6e5c79fbd3b95bf70ec7277d376cdbfc50d7
+    environment:
+      POSTGRES_USER: olist_admin
+      POSTGRES_DB: ${OLIST_PG_DATABASE:-olist}
+      POSTGRES_PASSWORD_FILE: /run/secrets/pg_admin
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C --data-checksums --auth-host=scram-sha-256"
+    secrets: [pg_admin]
+    volumes:
+      - olist_pg:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:${OLIST_PG_PORT:-5432}:5432"
+    networks: [olist_local]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 4s
+      retries: 15
+  migrator:
+    build: .
+    profiles: [tools]
+    user: "${OLIST_CONTAINER_UID:-1000}:${OLIST_CONTAINER_GID:-1000}"
+    tmpfs:
+      - /work:mode=1777
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["migrate"]
+    environment:
+      OLIST_PG_HOST: db
+      OLIST_PG_DATABASE: ${OLIST_PG_DATABASE:-olist}
+      OLIST_PG_USER: olist_admin
+      OLIST_PG_PASSWORD_FILE: /run/secrets/pg_admin
+      OLIST_LOG_DIR: /work/logs
+    secrets: [pg_admin]
+    networks: [olist_local]
+  loader:
+    build: .
+    profiles: [tools]
+    user: "${OLIST_CONTAINER_UID:-1000}:${OLIST_CONTAINER_GID:-1000}"
+    tmpfs:
+      - /work:mode=1777
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["load"]
+    environment:
+      OLIST_RAW_ZIP: /input/Proyecto1.zip
+      OLIST_WORK_DIR: /work/candidate
+      OLIST_LOG_DIR: /work/logs
+      OLIST_PG_HOST: db
+      OLIST_PG_PORT: "5432"
+      OLIST_PG_DATABASE: ${OLIST_PG_DATABASE:-olist}
+      OLIST_PG_USER: olist_ingest
+      OLIST_PG_PASSWORD_FILE: /run/secrets/pg_loader
+      OLIST_RULE_VERSION: ${OLIST_RULE_VERSION:-03.1}
+    secrets: [pg_loader]
+    volumes:
+      - type: bind
+        source: ${OLIST_SOURCE_FILE:-./data/raw/Proyecto1.zip}
+        target: /input/Proyecto1.zip
+        read_only: true
+        bind:
+          create_host_path: false
+    networks: [olist_local]
+networks:
+  olist_local:
+    driver: bridge
+volumes:
+  olist_pg:
+secrets:
+  pg_admin:
+    file: ${OLIST_ADMIN_SECRET:-./.secrets/pg-admin.txt}
+  pg_loader:
+    file: ${OLIST_LOADER_SECRET:-./.secrets/pg-loader.txt}

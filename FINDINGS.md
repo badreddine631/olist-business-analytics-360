@@ -18,3 +18,12 @@
 | DF02 | CO-01 identifica 19 meses candidatos con observación diaria. | Reservar comparaciones para meses elegibles y conservar los demás para diagnóstico. |
 | DF03 | El grano, los vendedores no enlazados y las dos sumas de fuente requieren caminos separados. | Preagregación, FK derivada y filtros de atribución verificables. |
 | DF04 | Once comprobaciones controladas y validación de referencias. | Acreditan consistencia de contratos seleccionados. ETL, app y métricas quedan planificados. |
+
+## Hallazgos técnicos de implementación · v0.3
+
+- F03-01: los 110 estratos de mes/estado conservaron los importes de línea exactos de ambas fuentes.
+- F03-02: la restauración separada reprodujo la misma release y 37 fingerprints. El lector antiguo mantuvo datos coherentes ante rollback y ante una publicación posterior.
+- F03-03: 13 granos de mart verificados. 278 clientes y 7 vendedores sin correspondencia CEP preservados.
+- F03-04: ninguna concesión PUBLIC sobre datos del proyecto. Dos vistas de consumo limitadas y prueba de 11 denegaciones.
+
+[Evidencia](reports/phase03/test_report.md)

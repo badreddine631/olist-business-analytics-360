@@ -9,3 +9,7 @@ __pycache__/
 /.secrets/
 /exports/
 /backups/
+/.pgdata/
+/postgres-data/
+*.dump
+*.backup

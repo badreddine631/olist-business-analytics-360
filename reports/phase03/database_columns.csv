@@ -1,0 +1,361 @@
+object,ordinal,field,type,not_null,kind
+consume.purchase_month_coverage,1,month_start,date,False,v
+consume.purchase_month_coverage,2,observed_orders,bigint,False,v
+consume.purchase_month_coverage,3,observed_days,smallint,False,v
+consume.purchase_month_coverage,4,calendar_days,smallint,False,v
+consume.purchase_month_coverage,5,coverage_status,text,False,v
+consume.purchase_month_coverage,6,comparison_ready,boolean,False,v
+consume.release_status,1,release_key,text,False,v
+consume.release_status,2,rule_version,text,False,v
+consume.release_status,3,finished_at,timestamp with time zone,False,v
+core.buyer,1,buyer_id,text,True,r
+core.calendar,1,calendar_date,date,True,r
+core.calendar,2,month_start,date,True,r
+core.calendar,3,calendar_year,smallint,True,r
+core.calendar,4,calendar_month,smallint,True,r
+core.category,1,category_code,text,True,r
+core.category,2,category_label_en,text,False,r
+core.customer,1,customer_id,text,True,r
+core.customer,2,customer_unique_id,text,False,r
+core.customer,3,zip_prefix,character varying(5),False,r
+core.customer,4,city,text,False,r
+core.customer,5,state,character varying(2),False,r
+core.deal,1,mql_id,text,True,r
+core.deal,2,seller_id,text,False,r
+core.deal,3,sdr_id,text,False,r
+core.deal,4,sr_id,text,False,r
+core.deal,5,won_at,timestamp(0) without time zone,False,r
+core.deal,6,business_segment,text,False,r
+core.deal,7,lead_type,text,False,r
+core.deal,8,lead_behaviour_profile,text,False,r
+core.deal,9,has_company,boolean,False,r
+core.deal,10,has_gtin,boolean,False,r
+core.deal,11,average_stock,text,False,r
+core.deal,12,business_type,text,False,r
+core.deal,13,declared_product_catalog_size,integer,False,r
+core.deal,14,declared_monthly_revenue,"numeric(16,2)",False,r
+core.deal,15,seller_id_linked,text,False,r
+core.deal,16,deal_timing_state,text,True,r
+core.deal,17,declared_revenue_state,text,True,r
+core.geo_prefix,1,zip_prefix,character varying(5),True,r
+core.geo_prefix,2,state,character varying(2),False,r
+core.geo_prefix,3,city_normalized,text,False,r
+core.geo_prefix,4,latitude,double precision,False,r
+core.geo_prefix,5,longitude,double precision,False,r
+core.geo_prefix,6,source_rows,integer,True,r
+core.geo_prefix,7,distinct_points,integer,True,r
+core.geo_prefix,8,distinct_states,smallint,True,r
+core.geo_prefix,9,dominant_state_share,"numeric(7,6)",False,r
+core.geo_prefix,10,p90_distance_km,double precision,False,r
+core.geo_prefix,11,geo_quality,text,True,r
+core.geo_prefix,12,city_ambiguous,boolean,True,r
+core.lead,1,mql_id,text,True,r
+core.lead,2,first_contact_on,date,True,r
+core.lead,3,landing_page_id,text,False,r
+core.lead,4,origin,text,False,r
+core.order_item,1,order_id,text,True,r
+core.order_item,2,order_item_id,integer,True,r
+core.order_item,3,product_id,text,True,r
+core.order_item,4,seller_id,text,True,r
+core.order_item,5,shipping_limit_at,timestamp(0) without time zone,False,r
+core.order_item,6,price,"numeric(16,2)",False,r
+core.order_item,7,freight_value,"numeric(16,2)",False,r
+core.order_seller,1,order_id,text,True,r
+core.order_seller,2,seller_id,text,True,r
+core.order_seller,3,item_rows,integer,True,r
+core.orders,1,order_id,text,True,r
+core.orders,2,customer_id,text,True,r
+core.orders,3,status,text,True,r
+core.orders,4,purchased_at,timestamp(0) without time zone,True,r
+core.orders,5,approved_at,timestamp(0) without time zone,False,r
+core.orders,6,carrier_at,timestamp(0) without time zone,False,r
+core.orders,7,delivered_at,timestamp(0) without time zone,False,r
+core.orders,8,promised_at,timestamp(0) without time zone,False,r
+core.payment,1,order_id,text,True,r
+core.payment,2,payment_sequential,integer,True,r
+core.payment,3,payment_type,text,False,r
+core.payment,4,payment_installments,integer,False,r
+core.payment,5,payment_value,"numeric(16,2)",False,r
+core.product,1,product_id,text,True,r
+core.product,2,category_code,text,False,r
+core.product,3,product_name_length,integer,False,r
+core.product,4,product_description_length,integer,False,r
+core.product,5,product_photos_qty,integer,False,r
+core.product,6,product_weight_g,integer,False,r
+core.product,7,product_length_cm,integer,False,r
+core.product,8,product_height_cm,integer,False,r
+core.product,9,product_width_cm,integer,False,r
+core.review,1,review_id,text,True,r
+core.review,2,order_id,text,True,r
+core.review,3,review_score,integer,False,r
+core.review,4,title_present,boolean,True,r
+core.review,5,message_present,boolean,True,r
+core.review,6,created_at,timestamp(0) without time zone,False,r
+core.review,7,answered_at,timestamp(0) without time zone,False,r
+core.seller,1,seller_id,text,True,r
+core.seller,2,zip_prefix,character varying(5),False,r
+core.seller,3,city,text,False,r
+core.seller,4,state,character varying(2),False,r
+mart.buyer_day,1,buyer_id,text,False,v
+mart.buyer_day,2,purchase_on,date,False,v
+mart.buyer_day,3,orders,bigint,False,v
+mart.buyer_day,4,priced_orders,bigint,False,v
+mart.buyer_day,5,historical_spend_brl,numeric,False,v
+mart.coverage_month,1,series,text,False,v
+mart.coverage_month,2,month_start,date,False,v
+mart.coverage_month,3,records,bigint,False,v
+mart.coverage_month,4,observed_days,smallint,False,v
+mart.coverage_month,5,calendar_days,smallint,False,v
+mart.coverage_month,6,coverage_status,text,False,v
+mart.coverage_month,7,comparison_ready,boolean,False,v
+mart.data_quality,1,run_id,bigint,False,v
+mart.data_quality,2,source_table,text,False,v
+mart.data_quality,3,rule_id,text,False,v
+mart.data_quality,4,affected_rows,bigint,False,v
+mart.data_quality,5,source_rows,bigint,False,v
+mart.data_quality,6,severity,text,False,v
+mart.deal_followup,1,mql_id,text,False,v
+mart.deal_followup,2,won_at,timestamp(0) without time zone,False,v
+mart.deal_followup,3,seller_id_linked,text,False,v
+mart.deal_followup,4,horizon_days,smallint,False,v
+mart.deal_followup,5,window_end_at,timestamp(0) without time zone,False,v
+mart.deal_followup,6,link_state,text,False,v
+mart.deal_followup,7,eligible_window,boolean,False,v
+mart.deal_followup,8,post_order_count,bigint,False,v
+mart.deal_followup,9,first_activity_offset_days,numeric,False,v
+mart.deal_followup,10,attributable_item_gmv_brl,numeric,False,v
+mart.geo_coverage,1,source_side,text,False,v
+mart.geo_coverage,2,state_display,text,False,v
+mart.geo_coverage,3,population,bigint,False,v
+mart.geo_coverage,4,prefix_matched,bigint,False,v
+mart.geo_coverage,5,usable_matched,bigint,False,v
+mart.item,1,order_id,text,False,v
+mart.item,2,order_item_id,integer,False,v
+mart.item,3,seller_id,text,False,v
+mart.item,4,product_id,text,False,v
+mart.item,5,price,"numeric(16,2)",False,v
+mart.item,6,freight_value,"numeric(16,2)",False,v
+mart.item,7,shipping_limit_at,timestamp(0) without time zone,False,v
+mart.item,8,status,text,False,v
+mart.item,9,purchase_on,date,False,v
+mart.item,10,category_code,text,False,v
+mart.item,11,seller_state,character varying(2),False,v
+mart.item,12,buyer_state,character varying(2),False,v
+mart.item,13,product_weight_g,integer,False,v
+mart.item,14,product_length_cm,integer,False,v
+mart.item,15,product_width_cm,integer,False,v
+mart.item,16,product_height_cm,integer,False,v
+mart.item,17,cep_distance_km,double precision,False,v
+mart.item,18,distance_state,text,False,v
+mart.lead,1,mql_id,text,False,v
+mart.lead,2,first_contact_on,date,False,v
+mart.lead,3,landing_page_id,text,False,v
+mart.lead,4,origin,text,False,v
+mart.lead,5,won_at,timestamp(0) without time zone,False,v
+mart.lead,6,deal_timing_state,text,False,v
+mart.lead,7,cycle_days,integer,False,v
+mart.lead,8,outcome_state,text,False,v
+mart.order_fact,1,order_id,text,False,v
+mart.order_fact,2,status,text,False,v
+mart.order_fact,3,purchased_at,timestamp(0) without time zone,False,v
+mart.order_fact,4,approved_at,timestamp(0) without time zone,False,v
+mart.order_fact,5,carrier_at,timestamp(0) without time zone,False,v
+mart.order_fact,6,delivered_at,timestamp(0) without time zone,False,v
+mart.order_fact,7,promised_at,timestamp(0) without time zone,False,v
+mart.order_fact,8,purchase_on,date,False,v
+mart.order_fact,9,buyer_id,text,False,v
+mart.order_fact,10,buyer_state,character varying(2),False,v
+mart.order_fact,11,item_rows,integer,False,v
+mart.order_fact,12,seller_count,integer,False,v
+mart.order_fact,13,item_price_brl,numeric,False,v
+mart.order_fact,14,freight_brl,numeric,False,v
+mart.order_fact,15,item_total_brl,numeric,False,v
+mart.order_fact,16,payment_rows,integer,False,v
+mart.order_fact,17,payment_total_brl,numeric,False,v
+mart.order_fact,18,payment_delta_brl,numeric,False,v
+mart.order_fact,19,reconciliation_state,text,False,v
+mart.order_fact,20,review_rows,integer,False,v
+mart.order_fact,21,order_review_score,integer,False,v
+mart.order_fact,22,review_alt_first,integer,False,v
+mart.order_fact,23,review_alt_mean,numeric,False,v
+mart.order_fact,24,approval_seconds,bigint,False,v
+mart.order_fact,25,preparation_seconds,bigint,False,v
+mart.order_fact,26,transit_seconds,bigint,False,v
+mart.order_fact,27,delivery_seconds,bigint,False,v
+mart.order_fact,28,late_by_day,boolean,False,v
+mart.order_fact,29,late_by_timestamp,boolean,False,v
+mart.order_fact,30,order_quality_flags,text[],False,v
+mart.payment,1,order_id,text,False,v
+mart.payment,2,payment_sequential,integer,False,v
+mart.payment,3,payment_type,text,False,v
+mart.payment,4,payment_installments,integer,False,v
+mart.payment,5,payment_value,"numeric(16,2)",False,v
+mart.payment,6,status,text,False,v
+mart.payment,7,purchase_on,date,False,v
+mart.product_day,1,product_id,text,False,v
+mart.product_day,2,purchase_on,date,False,v
+mart.product_day,3,item_rows,bigint,False,v
+mart.product_day,4,priced_rows,bigint,False,v
+mart.product_day,5,gmv_brl,numeric,False,v
+mart.product_day,6,freight_brl,numeric,False,v
+mart.product_day,7,associated_orders,bigint,False,v
+mart.review,1,review_id,text,False,v
+mart.review,2,order_id,text,False,v
+mart.review,3,review_score,integer,False,v
+mart.review,4,title_present,boolean,False,v
+mart.review,5,message_present,boolean,False,v
+mart.review,6,created_at,timestamp(0) without time zone,False,v
+mart.review,7,answered_at,timestamp(0) without time zone,False,v
+mart.review,8,status,text,False,v
+mart.review,9,purchase_on,date,False,v
+mart.review,10,score_valid,boolean,False,v
+mart.sales_day,1,purchase_on,date,False,v
+mart.sales_day,2,status,text,False,v
+mart.sales_day,3,orders,bigint,False,v
+mart.sales_day,4,matched_orders,bigint,False,v
+mart.sales_day,5,item_total_paired_brl,numeric,False,v
+mart.sales_day,6,payment_total_paired_brl,numeric,False,v
+mart.seller_day,1,seller_id,text,False,v
+mart.seller_day,2,purchase_on,date,False,v
+mart.seller_day,3,item_rows,bigint,False,v
+mart.seller_day,4,gmv_brl,numeric,False,v
+mart.seller_day,5,associated_orders,bigint,False,v
+mart.seller_day,6,mono_review_count,bigint,False,v
+mart.seller_day,7,mono_review_score_sum,bigint,False,v
+mart.seller_day,8,mono_late_eligible,bigint,False,v
+mart.seller_day,9,mono_late_count,bigint,False,v
+ops.active_release,1,singleton,boolean,True,r
+ops.active_release,2,run_id,bigint,True,r
+ops.load_run,1,run_id,bigint,True,r
+ops.load_run,2,release_key,text,True,r
+ops.load_run,3,source_zip_sha256,text,True,r
+ops.load_run,4,rule_version,text,True,r
+ops.load_run,5,status,text,True,r
+ops.load_run,6,started_at,timestamp with time zone,True,r
+ops.load_run,7,finished_at,timestamp with time zone,False,r
+ops.load_run,8,counts,jsonb,False,r
+ops.parameters,1,singleton,boolean,True,r
+ops.parameters,2,rules,jsonb,True,r
+ops.row_issue,1,run_id,bigint,True,r
+ops.row_issue,2,source_table,text,True,r
+ops.row_issue,3,source_record_no,bigint,True,r
+ops.row_issue,4,rule_id,text,True,r
+ops.row_issue,5,severity,text,True,r
+ops.row_issue,6,disposition,text,True,r
+ops.schema_migration,1,name,text,True,r
+ops.schema_migration,2,sha256,text,True,r
+ops.schema_migration,3,applied_at,timestamp with time zone,True,r
+stg.category_translation,1,product_category_name,text,False,r
+stg.category_translation,2,product_category_name_english,text,False,r
+stg.category_translation,3,load_run_id,bigint,True,r
+stg.category_translation,4,source_file_sha256,text,True,r
+stg.category_translation,5,source_record_no,bigint,True,r
+stg.category_translation,6,parse_state,text,True,r
+stg.closed_deals,1,mql_id,text,False,r
+stg.closed_deals,2,seller_id,text,False,r
+stg.closed_deals,3,sdr_id,text,False,r
+stg.closed_deals,4,sr_id,text,False,r
+stg.closed_deals,5,won_date,timestamp(0) without time zone,False,r
+stg.closed_deals,6,business_segment,text,False,r
+stg.closed_deals,7,lead_type,text,False,r
+stg.closed_deals,8,lead_behaviour_profile,text,False,r
+stg.closed_deals,9,has_company,boolean,False,r
+stg.closed_deals,10,has_gtin,boolean,False,r
+stg.closed_deals,11,average_stock,text,False,r
+stg.closed_deals,12,business_type,text,False,r
+stg.closed_deals,13,declared_product_catalog_size,integer,False,r
+stg.closed_deals,14,declared_monthly_revenue,"numeric(16,2)",False,r
+stg.closed_deals,15,load_run_id,bigint,True,r
+stg.closed_deals,16,source_file_sha256,text,True,r
+stg.closed_deals,17,source_record_no,bigint,True,r
+stg.closed_deals,18,parse_state,text,True,r
+stg.customers,1,customer_id,text,False,r
+stg.customers,2,customer_unique_id,text,False,r
+stg.customers,3,customer_zip_code_prefix,character varying(5),False,r
+stg.customers,4,customer_city,text,False,r
+stg.customers,5,customer_state,character varying(2),False,r
+stg.customers,6,load_run_id,bigint,True,r
+stg.customers,7,source_file_sha256,text,True,r
+stg.customers,8,source_record_no,bigint,True,r
+stg.customers,9,parse_state,text,True,r
+stg.geolocation,1,geolocation_zip_code_prefix,character varying(5),False,r
+stg.geolocation,2,geolocation_lat,double precision,False,r
+stg.geolocation,3,geolocation_lng,double precision,False,r
+stg.geolocation,4,geolocation_city,text,False,r
+stg.geolocation,5,geolocation_state,character varying(2),False,r
+stg.geolocation,6,load_run_id,bigint,True,r
+stg.geolocation,7,source_file_sha256,text,True,r
+stg.geolocation,8,source_record_no,bigint,True,r
+stg.geolocation,9,parse_state,text,True,r
+stg.leads,1,mql_id,text,False,r
+stg.leads,2,first_contact_date,date,False,r
+stg.leads,3,landing_page_id,text,False,r
+stg.leads,4,origin,text,False,r
+stg.leads,5,load_run_id,bigint,True,r
+stg.leads,6,source_file_sha256,text,True,r
+stg.leads,7,source_record_no,bigint,True,r
+stg.leads,8,parse_state,text,True,r
+stg.order_items,1,order_id,text,False,r
+stg.order_items,2,order_item_id,integer,False,r
+stg.order_items,3,product_id,text,False,r
+stg.order_items,4,seller_id,text,False,r
+stg.order_items,5,shipping_limit_date,timestamp(0) without time zone,False,r
+stg.order_items,6,price,"numeric(16,2)",False,r
+stg.order_items,7,freight_value,"numeric(16,2)",False,r
+stg.order_items,8,load_run_id,bigint,True,r
+stg.order_items,9,source_file_sha256,text,True,r
+stg.order_items,10,source_record_no,bigint,True,r
+stg.order_items,11,parse_state,text,True,r
+stg.orders,1,order_id,text,False,r
+stg.orders,2,customer_id,text,False,r
+stg.orders,3,order_status,text,False,r
+stg.orders,4,order_purchase_timestamp,timestamp(0) without time zone,False,r
+stg.orders,5,order_approved_at,timestamp(0) without time zone,False,r
+stg.orders,6,order_delivered_carrier_date,timestamp(0) without time zone,False,r
+stg.orders,7,order_delivered_customer_date,timestamp(0) without time zone,False,r
+stg.orders,8,order_estimated_delivery_date,timestamp(0) without time zone,False,r
+stg.orders,9,load_run_id,bigint,True,r
+stg.orders,10,source_file_sha256,text,True,r
+stg.orders,11,source_record_no,bigint,True,r
+stg.orders,12,parse_state,text,True,r
+stg.payments,1,order_id,text,False,r
+stg.payments,2,payment_sequential,integer,False,r
+stg.payments,3,payment_type,text,False,r
+stg.payments,4,payment_installments,integer,False,r
+stg.payments,5,payment_value,"numeric(16,2)",False,r
+stg.payments,6,load_run_id,bigint,True,r
+stg.payments,7,source_file_sha256,text,True,r
+stg.payments,8,source_record_no,bigint,True,r
+stg.payments,9,parse_state,text,True,r
+stg.products,1,product_id,text,False,r
+stg.products,2,product_category_name,text,False,r
+stg.products,3,product_name_lenght,integer,False,r
+stg.products,4,product_description_lenght,integer,False,r
+stg.products,5,product_photos_qty,integer,False,r
+stg.products,6,product_weight_g,integer,False,r
+stg.products,7,product_length_cm,integer,False,r
+stg.products,8,product_height_cm,integer,False,r
+stg.products,9,product_width_cm,integer,False,r
+stg.products,10,load_run_id,bigint,True,r
+stg.products,11,source_file_sha256,text,True,r
+stg.products,12,source_record_no,bigint,True,r
+stg.products,13,parse_state,text,True,r
+stg.reviews,1,review_id,text,False,r
+stg.reviews,2,order_id,text,False,r
+stg.reviews,3,review_score,integer,False,r
+stg.reviews,4,review_comment_title,text,False,r
+stg.reviews,5,review_comment_message,text,False,r
+stg.reviews,6,review_creation_date,timestamp(0) without time zone,False,r
+stg.reviews,7,review_answer_timestamp,timestamp(0) without time zone,False,r
+stg.reviews,8,load_run_id,bigint,True,r
+stg.reviews,9,source_file_sha256,text,True,r
+stg.reviews,10,source_record_no,bigint,True,r
+stg.reviews,11,parse_state,text,True,r
+stg.sellers,1,seller_id,text,False,r
+stg.sellers,2,seller_zip_code_prefix,character varying(5),False,r
+stg.sellers,3,seller_city,text,False,r
+stg.sellers,4,seller_state,character varying(2),False,r
+stg.sellers,5,load_run_id,bigint,True,r
+stg.sellers,6,source_file_sha256,text,True,r
+stg.sellers,7,source_record_no,bigint,True,r
+stg.sellers,8,parse_state,text,True,r

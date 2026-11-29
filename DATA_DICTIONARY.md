@@ -154,3 +154,7 @@ Lead cualificado muestreado.
 ## Extensión contractual · v0.2
 
 El perfil histórico permanece arriba. Las [70 reglas originales](docs/phase02/contracts/source_columns.csv) añaden destino y tipo SQL, nulabilidad, unidad, formato, trim/nulos, preservación, flag y tratamiento por columna. La [especificación](docs/phase02/TRANSFORMATION_SPEC.md) describe severidad, orden y conservación. El [diccionario derivado](docs/phase02/contracts/derived_fields.csv) declara tipo, grano, fórmula y linaje. [objects.json](docs/phase02/contracts/objects.json) contiene claves, cardinalidades, restricciones, cobertura, índices propuestos y consumidores. Los nombres corregidos de longitud de producto solo se aplican en core.
+
+## Contratos en PostgreSQL · v0.3
+
+La [inspección del catálogo real](reports/phase03/database_columns.csv) verifica los 70 campos de origen y los objetos core/mart previstos. Los campos staging conservan número de registro, SHA de miembro y estado. El maestro y los perfiles previos se preservan. [Inventario y filas](reports/phase03/object_inventory.csv) · [Reglas ejecutadas](docs/phase03/ISSUE_IMPLEMENTATION.md)

@@ -1,0 +1,10 @@
+variant,cutoff,horizon_days,agreements,sufficient_window,usable_links,activity_any_status,activity_delivered
+historical_technical,2018-10-17 17:30:18,30,842,806,380,130,128
+historical_technical,2018-10-17 17:30:18,60,842,775,380,247,246
+historical_technical,2018-10-17 17:30:18,90,842,746,372,316,314
+operating_all_states,2018-09-01 00:00:00,30,842,759,377,128,126
+operating_all_states,2018-09-01 00:00:00,60,842,723,367,235,234
+operating_all_states,2018-09-01 00:00:00,90,842,666,345,290,288
+prudent_august,2018-08-01 00:00:00,30,842,721,367,119,117
+prudent_august,2018-08-01 00:00:00,60,842,666,345,214,213
+prudent_august,2018-08-01 00:00:00,90,842,548,282,229,227

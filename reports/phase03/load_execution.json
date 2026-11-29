@@ -1,0 +1,223 @@
+{
+  "archive_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+  "document_differences": [],
+  "money": {
+    "buckets": {
+      "exact": 98089,
+      "one_cent": 273,
+      "only_items": 1,
+      "only_payments": 775,
+      "outside_one_cent": 303
+    },
+    "item_brl": "15843409.78",
+    "orders": 98665,
+    "payment_brl": "15846280.17",
+    "period_state_partitions": 110
+  },
+  "objects": {
+    "core": 14,
+    "mart": 13,
+    "ops": 3,
+    "stg": 11
+  },
+  "postgresql_version": 170012,
+  "publication_seconds": 77.469,
+  "quarantine_records": 0,
+  "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+  "rule_version": "03.1",
+  "run_id": 2,
+  "source_fields": 70,
+  "source_members": 15,
+  "source_rows": 1559764,
+  "source_tables": 11,
+  "stage_copy": {
+    "category_translation": {
+      "decoded": 71,
+      "flags": 0,
+      "seconds": 0.003,
+      "states": {
+        "ok": 71
+      }
+    },
+    "closed_deals": {
+      "decoded": 842,
+      "flags": 4097,
+      "seconds": 0.022,
+      "states": {
+        "marked": 816,
+        "ok": 26
+      }
+    },
+    "customers": {
+      "decoded": 99441,
+      "flags": 0,
+      "seconds": 0.868,
+      "states": {
+        "ok": 99441
+      }
+    },
+    "geolocation": {
+      "decoded": 1000163,
+      "flags": 57,
+      "seconds": 10.406,
+      "states": {
+        "marked": 31,
+        "ok": 1000132
+      }
+    },
+    "leads": {
+      "decoded": 8000,
+      "flags": 60,
+      "seconds": 0.063,
+      "states": {
+        "marked": 60,
+        "ok": 7940
+      }
+    },
+    "order_items": {
+      "decoded": 112650,
+      "flags": 383,
+      "seconds": 1.562,
+      "states": {
+        "marked": 383,
+        "ok": 112267
+      }
+    },
+    "orders": {
+      "decoded": 99441,
+      "flags": 4908,
+      "seconds": 1.635,
+      "states": {
+        "marked": 2980,
+        "ok": 96461
+      }
+    },
+    "payments": {
+      "decoded": 103886,
+      "flags": 11,
+      "seconds": 0.939,
+      "states": {
+        "marked": 11,
+        "ok": 103875
+      }
+    },
+    "products": {
+      "decoded": 32951,
+      "flags": 2452,
+      "seconds": 0.471,
+      "states": {
+        "marked": 615,
+        "ok": 32336
+      }
+    },
+    "reviews": {
+      "decoded": 99224,
+      "flags": 145932,
+      "seconds": 1.524,
+      "states": {
+        "marked": 89395,
+        "ok": 9829
+      }
+    },
+    "sellers": {
+      "decoded": 3095,
+      "flags": 0,
+      "seconds": 0.023,
+      "states": {
+        "ok": 3095
+      }
+    }
+  },
+  "state": "passed",
+  "tables": {
+    "category_translation": {
+      "decoded": 71,
+      "promoted": 0,
+      "quarantined": 0,
+      "source_sha256": "a81f0d1f27b27e7293f761bc79e3ce8f348ee39c4b3ed3e49bde38f478586278",
+      "staging": 71,
+      "staging_only": 71
+    },
+    "closed_deals": {
+      "decoded": 842,
+      "promoted": 842,
+      "quarantined": 0,
+      "source_sha256": "1433f402d8fff00ca167579de641d9525f6e846368958c166f699ef1b0c31f3d",
+      "staging": 842,
+      "staging_only": 0
+    },
+    "customers": {
+      "decoded": 99441,
+      "promoted": 99441,
+      "quarantined": 0,
+      "source_sha256": "983a422239e1712ded753b3bf9ecf47dc73f144d306029dcfa99e70a226883d2",
+      "staging": 99441,
+      "staging_only": 0
+    },
+    "geolocation": {
+      "decoded": 1000163,
+      "promoted": 0,
+      "quarantined": 0,
+      "source_sha256": "b514f6fc991b9566aeba02aa5d67e2c3630f034b60a0e05aa0d082a3b66d88d6",
+      "staging": 1000163,
+      "staging_only": 1000163
+    },
+    "leads": {
+      "decoded": 8000,
+      "promoted": 8000,
+      "quarantined": 0,
+      "source_sha256": "5537753b7549ce4068e52e2402c29f2773c5375fc0575520ae8f3f301f666573",
+      "staging": 8000,
+      "staging_only": 0
+    },
+    "order_items": {
+      "decoded": 112650,
+      "promoted": 112650,
+      "quarantined": 0,
+      "source_sha256": "0bc4d068c4fe38cbb01bd90e8746e3c613fe7b4baef75fab7b0e329701c3e279",
+      "staging": 112650,
+      "staging_only": 0
+    },
+    "orders": {
+      "decoded": 99441,
+      "promoted": 99441,
+      "quarantined": 0,
+      "source_sha256": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf",
+      "staging": 99441,
+      "staging_only": 0
+    },
+    "payments": {
+      "decoded": 103886,
+      "promoted": 103886,
+      "quarantined": 0,
+      "source_sha256": "4f713964f2815dbbaa40b9488268c55aac3627bfce5aa96cf58d1f3616de3cc0",
+      "staging": 103886,
+      "staging_only": 0
+    },
+    "products": {
+      "decoded": 32951,
+      "promoted": 32951,
+      "quarantined": 0,
+      "source_sha256": "3e6569628a17fbc75fd206ee357b59e20364b9afa90f5b6cd5b4d624c58aa9cc",
+      "staging": 32951,
+      "staging_only": 0
+    },
+    "reviews": {
+      "decoded": 99224,
+      "promoted": 99224,
+      "quarantined": 0,
+      "source_sha256": "012b61c7593e34f51fa614efdf802b9c7056ce6aae5307ddb93236e7cfc797d7",
+      "staging": 99224,
+      "staging_only": 0
+    },
+    "sellers": {
+      "decoded": 3095,
+      "promoted": 3095,
+      "quarantined": 0,
+      "source_sha256": "1f643d2b950373b85735e7794b20986f528d7a000432e7c6f9bcbb44d0846a0e",
+      "staging": 3095,
+      "staging_only": 0
+    }
+  },
+  "total_seconds": 99.717
+}

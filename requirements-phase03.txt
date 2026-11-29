@@ -1,0 +1,4 @@
+psycopg[binary]==3.2.13
+psycopg-binary==3.2.13
+typing-extensions==4.15.0
+tzdata==2025.2

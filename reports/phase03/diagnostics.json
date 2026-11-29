@@ -1,0 +1,588 @@
+{
+  "sequence": [
+    {
+      "pair": "approval_purchase",
+      "status": "ALL",
+      "eligible": 99281,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "carrier_approval",
+      "status": "ALL",
+      "eligible": 97644,
+      "reversed_day": 680,
+      "reversed_timestamp": 1359
+    },
+    {
+      "pair": "carrier_purchase",
+      "status": "ALL",
+      "eligible": 97658,
+      "reversed_day": 2,
+      "reversed_timestamp": 166
+    },
+    {
+      "pair": "delivery_approval",
+      "status": "ALL",
+      "eligible": 96462,
+      "reversed_day": 38,
+      "reversed_timestamp": 61
+    },
+    {
+      "pair": "delivery_carrier",
+      "status": "ALL",
+      "eligible": 96475,
+      "reversed_day": 20,
+      "reversed_timestamp": 23
+    },
+    {
+      "pair": "delivery_purchase",
+      "status": "ALL",
+      "eligible": 96476,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "estimate_purchase",
+      "status": "ALL",
+      "eligible": 99441,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "approval_purchase",
+      "status": "approved",
+      "eligible": 2,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "carrier_approval",
+      "status": "approved",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "carrier_purchase",
+      "status": "approved",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_approval",
+      "status": "approved",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_carrier",
+      "status": "approved",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_purchase",
+      "status": "approved",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "estimate_purchase",
+      "status": "approved",
+      "eligible": 2,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "approval_purchase",
+      "status": "canceled",
+      "eligible": 484,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "carrier_approval",
+      "status": "canceled",
+      "eligible": 75,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "carrier_purchase",
+      "status": "canceled",
+      "eligible": 75,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_approval",
+      "status": "canceled",
+      "eligible": 6,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_carrier",
+      "status": "canceled",
+      "eligible": 6,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_purchase",
+      "status": "canceled",
+      "eligible": 6,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "estimate_purchase",
+      "status": "canceled",
+      "eligible": 625,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "approval_purchase",
+      "status": "created",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "carrier_approval",
+      "status": "created",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "carrier_purchase",
+      "status": "created",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_approval",
+      "status": "created",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_carrier",
+      "status": "created",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_purchase",
+      "status": "created",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "estimate_purchase",
+      "status": "created",
+      "eligible": 5,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "approval_purchase",
+      "status": "delivered",
+      "eligible": 96464,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "carrier_approval",
+      "status": "delivered",
+      "eligible": 96462,
+      "reversed_day": 674,
+      "reversed_timestamp": 1350
+    },
+    {
+      "pair": "carrier_purchase",
+      "status": "delivered",
+      "eligible": 96476,
+      "reversed_day": 2,
+      "reversed_timestamp": 165
+    },
+    {
+      "pair": "delivery_approval",
+      "status": "delivered",
+      "eligible": 96456,
+      "reversed_day": 38,
+      "reversed_timestamp": 61
+    },
+    {
+      "pair": "delivery_carrier",
+      "status": "delivered",
+      "eligible": 96469,
+      "reversed_day": 20,
+      "reversed_timestamp": 23
+    },
+    {
+      "pair": "delivery_purchase",
+      "status": "delivered",
+      "eligible": 96470,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "estimate_purchase",
+      "status": "delivered",
+      "eligible": 96478,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "approval_purchase",
+      "status": "invoiced",
+      "eligible": 314,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "carrier_approval",
+      "status": "invoiced",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "carrier_purchase",
+      "status": "invoiced",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_approval",
+      "status": "invoiced",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_carrier",
+      "status": "invoiced",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_purchase",
+      "status": "invoiced",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "estimate_purchase",
+      "status": "invoiced",
+      "eligible": 314,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "approval_purchase",
+      "status": "processing",
+      "eligible": 301,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "carrier_approval",
+      "status": "processing",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "carrier_purchase",
+      "status": "processing",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_approval",
+      "status": "processing",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_carrier",
+      "status": "processing",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_purchase",
+      "status": "processing",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "estimate_purchase",
+      "status": "processing",
+      "eligible": 301,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "approval_purchase",
+      "status": "shipped",
+      "eligible": 1107,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "carrier_approval",
+      "status": "shipped",
+      "eligible": 1107,
+      "reversed_day": 6,
+      "reversed_timestamp": 9
+    },
+    {
+      "pair": "carrier_purchase",
+      "status": "shipped",
+      "eligible": 1107,
+      "reversed_day": 0,
+      "reversed_timestamp": 1
+    },
+    {
+      "pair": "delivery_approval",
+      "status": "shipped",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_carrier",
+      "status": "shipped",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_purchase",
+      "status": "shipped",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "estimate_purchase",
+      "status": "shipped",
+      "eligible": 1107,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "approval_purchase",
+      "status": "unavailable",
+      "eligible": 609,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "carrier_approval",
+      "status": "unavailable",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "carrier_purchase",
+      "status": "unavailable",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_approval",
+      "status": "unavailable",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_carrier",
+      "status": "unavailable",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "delivery_purchase",
+      "status": "unavailable",
+      "eligible": 0,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    },
+    {
+      "pair": "estimate_purchase",
+      "status": "unavailable",
+      "eligible": 609,
+      "reversed_day": 0,
+      "reversed_timestamp": 0
+    }
+  ],
+  "missing_events": [
+    {
+      "orders": 2,
+      "status": "approved",
+      "missing_carrier": 2,
+      "missing_promise": 0,
+      "missing_approval": 0,
+      "missing_delivery": 2
+    },
+    {
+      "orders": 625,
+      "status": "canceled",
+      "missing_carrier": 550,
+      "missing_promise": 0,
+      "missing_approval": 141,
+      "missing_delivery": 619
+    },
+    {
+      "orders": 5,
+      "status": "created",
+      "missing_carrier": 5,
+      "missing_promise": 0,
+      "missing_approval": 5,
+      "missing_delivery": 5
+    },
+    {
+      "orders": 96478,
+      "status": "delivered",
+      "missing_carrier": 2,
+      "missing_promise": 0,
+      "missing_approval": 14,
+      "missing_delivery": 8
+    },
+    {
+      "orders": 314,
+      "status": "invoiced",
+      "missing_carrier": 314,
+      "missing_promise": 0,
+      "missing_approval": 0,
+      "missing_delivery": 314
+    },
+    {
+      "orders": 301,
+      "status": "processing",
+      "missing_carrier": 301,
+      "missing_promise": 0,
+      "missing_approval": 0,
+      "missing_delivery": 301
+    },
+    {
+      "orders": 1107,
+      "status": "shipped",
+      "missing_carrier": 0,
+      "missing_promise": 0,
+      "missing_approval": 0,
+      "missing_delivery": 1107
+    },
+    {
+      "orders": 609,
+      "status": "unavailable",
+      "missing_carrier": 609,
+      "missing_promise": 0,
+      "missing_approval": 0,
+      "missing_delivery": 609
+    }
+  ],
+  "promise": {
+    "original_scope": 96476,
+    "candidate_scope": 96470,
+    "candidate_same_day": 1292,
+    "same_day_after_promise": 1292
+  },
+  "reviews": {
+    "reviews": 99224,
+    "with_text": 40950,
+    "repeated_ids": 789,
+    "repeated_orders": 547,
+    "multi_seller_reviews": 1264,
+    "latest_vs_first_different": 201
+  },
+  "products": {
+    "weight_zero": 4,
+    "category_missing": 610,
+    "translation_missing": 13
+  },
+  "zeros": {
+    "freight_zero": 383,
+    "payment_zero": 9,
+    "card_installments_zero": 2
+  },
+  "funnel": {
+    "deal_rows": 842,
+    "lead_rows": 8000,
+    "zero_observed": 797,
+    "before_contact": 1,
+    "unmatched_seller": 462,
+    "after_last_purchase": 17,
+    "lead_without_observed_deal": 7158
+  },
+  "geography": {
+    "exact_extra": 261831,
+    "join_seller": 3095,
+    "staging_rows": 1000163,
+    "join_customer": 99441,
+    "unmatched_seller": 7,
+    "outside_rectangle": 31,
+    "unmatched_customer": 278,
+    "multiple_coordinate_prefixes": 17781
+  },
+  "geo_thresholds": [
+    {
+      "threshold": 10,
+      "prefixes": 19015,
+      "usable": 18351,
+      "ufs_without_majority": 0,
+      "ambiguous_city": 40
+    },
+    {
+      "threshold": 25,
+      "prefixes": 19015,
+      "usable": 18749,
+      "ufs_without_majority": 0,
+      "ambiguous_city": 40
+    },
+    {
+      "threshold": 50,
+      "prefixes": 19015,
+      "usable": 18822,
+      "ufs_without_majority": 0,
+      "ambiguous_city": 40
+    }
+  ],
+  "geo_pilot": {
+    "pilot_prefixes": 25,
+    "same_representative": 20,
+    "max_shift_km": "1.241775"
+  },
+  "fanout": {
+    "common_orders": 98665,
+    "naive_join_rows": 118307,
+    "naive_items_brl": "16643587.84",
+    "naive_payments_brl": "20416842.54"
+  }
+}

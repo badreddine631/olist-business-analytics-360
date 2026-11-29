@@ -24,3 +24,7 @@ La evaluación del portafolio depende de su uso concreto. Solicitar permiso al t
 ## Aplicación prevista · v0.2
 
 Mantener ingestión, staging, texto, IDs y puntos exactos en el ámbito local restringido. Para agregados, umbral candidato de 10 contribuyentes distintos por celda, supresión complementaria y revisión de cortes, filtros, mapas y capturas. El umbral no acredita anonimato. No compartir CSV, bases derivadas, extractos ni credenciales. Evaluar finalidad, material incorporado, atribución y privacidad por informe, captura, kit BI y aplicación. Licencia del código y publicación pendientes del propietario. [Diseño de consumo](docs/phase02/STREAMLIT_DESIGN.md).
+
+## v0.3
+
+Procesamiento real local con credenciales separadas y dos vistas de consumo restringido. El ZIP contiene metodología y evidencias agregadas. Las etapas de consumo público, licencia del código y eventual publicación siguen bajo revisión del propietario. No se incluyeron CSV de origen, dumps ni secretos.

@@ -1,0 +1,14 @@
+object,logical_key,invalid_key_groups
+mart.order_fact,order_id,0
+mart.item,"order_id,order_item_id",0
+mart.payment,"order_id,payment_sequential",0
+mart.review,"review_id,order_id",0
+mart.seller_day,"seller_id,purchase_on",0
+mart.product_day,"product_id,purchase_on",0
+mart.buyer_day,"buyer_id,purchase_on",0
+mart.sales_day,"purchase_on,status",0
+mart.lead,mql_id,0
+mart.deal_followup,"mql_id,horizon_days",0
+mart.coverage_month,"series,month_start",0
+mart.geo_coverage,"source_side,state_display",0
+mart.data_quality,"run_id,source_table,rule_id",0

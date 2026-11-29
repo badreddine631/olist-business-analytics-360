@@ -1,0 +1,11 @@
+{
+  "baseline_sha256": "1c869e2bedc6858b7a12a719bd2dfe6d1aa2829aa5f458142dcb72e3aa6c6021",
+  "commit_comment": "bdcfa75e39a923302f89923bd2afe1c148bb3c0a",
+  "file_count": 98,
+  "manifest_entries": 97,
+  "crc": "PASS",
+  "manifest_hashes": "PASS",
+  "source_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+  "master_sha256": "8b46a0ddeb75b0bd3542fcb80cbb251cd80a3666357d9c58d9f1ec8d8731eecf",
+  "owner_windows_review": "12 historical unit tests, 19 non-graphic outputs, independent financial check reported by owner"
+}

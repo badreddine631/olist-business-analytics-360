@@ -700,3 +700,7 @@ El contrato mantiene los identificadores KPI-01 a KPI-09 y concreta su semántic
 - **Prueba.** TK-49. Título presente sin mensaje cuenta una reseña con texto.
 - **Límite y responsable lógico.** Presencia de texto no implica satisfacción. Experiencia.
 - **Preguntas.** M05-Q01,M05-Q03.
+
+## Estado de implementación · v0.3
+
+Preparadas y verificadas las vistas base de los contratos de fase 02. Las reconciliaciones, coberturas y casos límite son diagnósticos de integridad. El cálculo de los 49 KPIs, módulos y conclusiones permanece para las fases autorizadas posteriores. [Implementación](reports/phase03/technical_implementation.md)

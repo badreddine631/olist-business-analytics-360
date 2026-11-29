@@ -20,3 +20,12 @@ reports/phase01/** -text
 scripts/phase01/** -text
 tests/test_audit.py -text
 docs/phase02/PHASE01_SNAPSHOT_MANIFEST.sha256 -text
+
+# Phase 03 code and evidence; historical exceptions above remain unchanged.
+*.sql text eol=lf
+*.yaml text eol=lf
+Dockerfile text eol=lf
+.dockerignore text eol=lf
+.env.example text eol=lf
+docs/phase03/WORK_EXECUTION_03.md -text
+docs/phase03/PHASE02_VALIDATED_SNAPSHOT_MANIFEST.sha256 -text

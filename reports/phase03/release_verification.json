@@ -1,0 +1,158 @@
+{
+  "archive_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+  "document_differences": [],
+  "fingerprint": {
+    "core.buyer": "6b03aaa2d784e0872125d618efe2d8b6177a9859442fa9cd0607e792409600c1",
+    "core.calendar": "fd0af147269a819586e1838ce8c67481bf8c2c4322c8409cece24552fba47b9d",
+    "core.category": "f7c3b6b98eec33fb15627880bdc674c07bcaa0c33838bda1010746f8f1adb5fc",
+    "core.customer": "d08fff29bf1a937928218c119939023d8dfafcd1179102cfa42d21641510b3dc",
+    "core.deal": "74669308de844eb4c1f94ab6b791281a4cb93d71e8eeacef5902f7e37a1020d1",
+    "core.geo_prefix": "b421e189d629c14392ca81967a1ba97c6ec46c37b023ca91ae9d8130233f3d52",
+    "core.lead": "3193a18d9020536cda870d034a2127265bc9f53ec0a5823b27f0ff4c089af623",
+    "core.order_item": "f5d413816abecd697be861dfc5341867f12e90805e24ce15611093e925559b20",
+    "core.order_seller": "88c460f3d2ca1f01066d64128e26ed5837a657ba472bf2538493a133a806e881",
+    "core.orders": "18bb57b8bfc31d594ea606c345bb2fb5217e1045efad6cdea0242163cfc8c03b",
+    "core.payment": "049eb61fa2e648d6b6c5fa5b8d8163b3cc1614ad5c31dadbd264402eaaddb1ce",
+    "core.product": "9a129c6f55196a2b3d67fec862c82ed353065889c1e9b1ec0751c3fee5d7a13b",
+    "core.review": "c5e4274bca3567f40b5b4fcc7f619908197ec8f5fc0b25b70b63667a51f7601a",
+    "core.seller": "69d656071eb65cc170c457c9d006a96b0e6cbd257a0c8ece4e7255dd7d01adc7",
+    "mart.buyer_day": "305a677566abd75f7ddd1fb782cb54a8bb623b446f94179fade305d840487b14",
+    "mart.coverage_month": "b690a7af40b15231d1d22fc1dd37eaa49e947f9e1346b8cccefd86c6d3bba57f",
+    "mart.deal_followup": "79244f767f8a9d7af05af24327cea01cde902644849abc06ce87fb534a9ae5fb",
+    "mart.geo_coverage": "a6d44fd5e37c8ddd5874d19d0252e842939410d29cbaec9af5004829ece2e406",
+    "mart.item": "18108cf6a96b7c3d006ca3e33e92d762cded57c44045c81ace75e0ce819a4ac2",
+    "mart.lead": "728066a1dea0877daa57c8dbe743ecc1d6fef5931042ee0f6d6bf1ae5803c7a4",
+    "mart.order_fact": "da9977ab434942ce01fe860d2bbd884959ff203e62bab2c774c79352735d5dc5",
+    "mart.payment": "7879df50c40ecb41f2e98d6928f5831395edb50641b0f3c7926c991be3c88c67",
+    "mart.product_day": "0f0bb9efb64fff59e5fa510b5701c4e358fe60ef402bb71fdb7bf423a8067f67",
+    "mart.review": "dd2e741f9befa110f7cfb67dfd5d9e39808e4c54749b2f11daed403c601b4cbd",
+    "mart.sales_day": "ce28e3c843f2f7c4ca02f1c6bbd9a546f8aa0ac309702484facf7e5b8370790e",
+    "mart.seller_day": "bcaa413c2793eed0e350f2e90fadfacc9ff64e6ec0564407809ccfce9e47c50c",
+    "stg.category_translation": "88c51bf42216d8b0ee246f01f7b15bf8737e6503061bc640022c529f2e96d1a1",
+    "stg.closed_deals": "76977a7fb9cffb7d2fdba1c267ae54417d5ad6bd19a112d391e92e9eb37c60b0",
+    "stg.customers": "9da411e6d340ad40d879520f8fabd4267f16d1d515bcd6ecfcb5a8b91af45e83",
+    "stg.geolocation": "9ab136ed5dfaa63c224d0b18c2d34b5e11e3fe5efd0aba5e14395f2f4748f1ba",
+    "stg.leads": "8c889095a3f70758f3cdfaf9c5565a3eb082300736ad85b41258462668113224",
+    "stg.order_items": "c5604f6c07410bfcbfc474c5b26be2b8a002edf7432a6c824ec25bbe716106d6",
+    "stg.orders": "8cb7bfcb29382ebbc6c922bfa7795baf2205f32f2b71d44e38fa587eb6229c15",
+    "stg.payments": "27308dd9447637413d263a76d3266f99574b313bf2966ad4bd809f10aab19b40",
+    "stg.products": "fabdd40a4a6b4404f1a2f738b86ac2855005f0e94db6b81d271b7ca18038a156",
+    "stg.reviews": "cc531fea0d2d5548177a7596dc99704a6dbb63f4e08192c9acaddb891e41fa34",
+    "stg.sellers": "acdb08c9677be337a1781e0f0c524dc26453aad352e6057fd327cc9bc18c0fa5"
+  },
+  "money": {
+    "buckets": {
+      "exact": 98089,
+      "one_cent": 273,
+      "only_items": 1,
+      "only_payments": 775,
+      "outside_one_cent": 303
+    },
+    "item_brl": "15843409.78",
+    "orders": 98665,
+    "payment_brl": "15846280.17",
+    "period_state_partitions": 110
+  },
+  "objects": {
+    "core": 14,
+    "mart": 13,
+    "ops": 3,
+    "stg": 11
+  },
+  "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+  "rule_version": "03.1",
+  "run_id": 2,
+  "source_members": 15,
+  "state": "verified",
+  "tables": {
+    "category_translation": {
+      "decoded": 71,
+      "promoted": 0,
+      "quarantined": 0,
+      "source_sha256": "a81f0d1f27b27e7293f761bc79e3ce8f348ee39c4b3ed3e49bde38f478586278",
+      "staging": 71,
+      "staging_only": 71
+    },
+    "closed_deals": {
+      "decoded": 842,
+      "promoted": 842,
+      "quarantined": 0,
+      "source_sha256": "1433f402d8fff00ca167579de641d9525f6e846368958c166f699ef1b0c31f3d",
+      "staging": 842,
+      "staging_only": 0
+    },
+    "customers": {
+      "decoded": 99441,
+      "promoted": 99441,
+      "quarantined": 0,
+      "source_sha256": "983a422239e1712ded753b3bf9ecf47dc73f144d306029dcfa99e70a226883d2",
+      "staging": 99441,
+      "staging_only": 0
+    },
+    "geolocation": {
+      "decoded": 1000163,
+      "promoted": 0,
+      "quarantined": 0,
+      "source_sha256": "b514f6fc991b9566aeba02aa5d67e2c3630f034b60a0e05aa0d082a3b66d88d6",
+      "staging": 1000163,
+      "staging_only": 1000163
+    },
+    "leads": {
+      "decoded": 8000,
+      "promoted": 8000,
+      "quarantined": 0,
+      "source_sha256": "5537753b7549ce4068e52e2402c29f2773c5375fc0575520ae8f3f301f666573",
+      "staging": 8000,
+      "staging_only": 0
+    },
+    "order_items": {
+      "decoded": 112650,
+      "promoted": 112650,
+      "quarantined": 0,
+      "source_sha256": "0bc4d068c4fe38cbb01bd90e8746e3c613fe7b4baef75fab7b0e329701c3e279",
+      "staging": 112650,
+      "staging_only": 0
+    },
+    "orders": {
+      "decoded": 99441,
+      "promoted": 99441,
+      "quarantined": 0,
+      "source_sha256": "8df58ef3d2d7e9944010f7beecd9b75367f5588ec6e3c91cec19ae3345ef9ecf",
+      "staging": 99441,
+      "staging_only": 0
+    },
+    "payments": {
+      "decoded": 103886,
+      "promoted": 103886,
+      "quarantined": 0,
+      "source_sha256": "4f713964f2815dbbaa40b9488268c55aac3627bfce5aa96cf58d1f3616de3cc0",
+      "staging": 103886,
+      "staging_only": 0
+    },
+    "products": {
+      "decoded": 32951,
+      "promoted": 32951,
+      "quarantined": 0,
+      "source_sha256": "3e6569628a17fbc75fd206ee357b59e20364b9afa90f5b6cd5b4d624c58aa9cc",
+      "staging": 32951,
+      "staging_only": 0
+    },
+    "reviews": {
+      "decoded": 99224,
+      "promoted": 99224,
+      "quarantined": 0,
+      "source_sha256": "012b61c7593e34f51fa614efdf802b9c7056ce6aae5307ddb93236e7cfc797d7",
+      "staging": 99224,
+      "staging_only": 0
+    },
+    "sellers": {
+      "decoded": 3095,
+      "promoted": 3095,
+      "quarantined": 0,
+      "source_sha256": "1f643d2b950373b85735e7794b20986f528d7a000432e7c6f9bcbb44d0846a0e",
+      "staging": 3095,
+      "staging_only": 0
+    }
+  },
+  "version": "17.12 (Debian 17.12-0+deb13u1)"
+}

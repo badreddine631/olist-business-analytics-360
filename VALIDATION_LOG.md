@@ -37,3 +37,23 @@ El [informe de pruebas](reports/phase01/test_report.md) conserva comandos, resul
 | Independent financial crosscheck | PASSED |
 | PNG byte-for-byte reproduction | NOT_RUN |
 | PostgreSQL and Streamlit | NOT_RUN |
+
+## Fase 03 · 28/11/2026
+
+- Base v0.2_VALIDATED y fuente verificadas y preservadas. 19 outputs no gráficos iniciales y finales, crosscheck económico y PNG Linux reproducidos.
+- PostgreSQL 17.12: T03-01–13 y T03-15 PASS, T03-14 NOT_RUN. 21 unitarias totales. P03-06 parcial por Windows/Docker; la ruta nativa Linux pasó.
+- 110 particiones exactas, 37 huellas de restauración, 13 granos de mart y pruebas de rollback y privilegios. [Resultados](reports/phase03/test_report.md)
+
+
+## Independent Windows validation - 29/11/2026
+
+- Unit tests: PASS 21/21.
+- Operational tests: PASS 15/15 on the primary Docker route.
+- Logical fingerprints: PASS 37/37.
+- Historical evidence reproduction: PASS 19/19.
+- Audit invariants: PASS, covering 479 quality checks.
+- Independent financial crosscheck: PASS.
+- Backup, restore, rollback and concurrency: PASS.
+- Native Windows and PowerShell alternatives: NOT_RUN.
+
+Report: reports/phase03/windows_independent_validation.md

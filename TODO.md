@@ -9,7 +9,22 @@
 
 ## Después de v0.2
 
-- Auditar y aprobar diseño en el repo privado. Revisar CRLF real e integrar por inventario.
+- v0.2 fue auditada en Windows y aprobada por el propietario. Integrar la nueva candidata sobre la copia corregida.
 - Confirmar cortes, promesa, atribución multivendedor, ausencia de actividad, umbral geográfico y política de privacidad. Si falta información, mantener parámetros provisionales versionados.
-- Cuando se autorice fase 03, fijar versiones e implementar P03-01–06. Probar Windows, restauración, concurrencia y permisos.
+- Fase 03 implementada en Linux. Probar instalación, recuperación y permisos en Windows antes de aprobar la candidata.
 - Revisar publicación, licencia del código, huellas editoriales y semántica monetaria y CRM.
+
+## Después de la candidata v0.3
+
+- Ejecutar T03-14 en Windows con instalación Docker o nativa, revisar recuperación, permisos y rutas.
+- Auditar y aplicar el delta contra v0.2_VALIDATED, crear vuestro commit y tag.
+- Tras autorización expresa, abordar Fase 04. Mantener la semántica y trazabilidad de vistas y diagnosticar filtros antes de consolidar sus KPIs.
+
+
+## Remaining tasks after independent Phase 03 validation
+
+- Publish the validated v0.3 and export its snapshot.
+- Review local secret ACLs and Docker security-profile warning.
+- Retain native Windows and PowerShell routes as untested.
+- Review publication rights, privacy and analytical assumptions.
+- Begin Phase 04 only after explicit authorization.

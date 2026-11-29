@@ -1,6 +1,6 @@
 # Olist Business Analytics 360°
 
-An independent portfolio project on historical Brazilian e-commerce and B2B lead data published by Olist. Snapshot **v0.2** adds functional and technical design to the preserved Phase 01 audit and business research. [PROJECT_MASTER.md](PROJECT_MASTER.md) is the original specification. [PROJECT_STATUS.md](PROJECT_STATUS.md) records phase acceptance.
+An independent portfolio project on historical Brazilian e-commerce and B2B lead data published by Olist. Snapshot **v0.3** implements the local PostgreSQL preparation pipeline on top of the owner-validated v0.2 baseline. [PROJECT_MASTER.md](PROJECT_MASTER.md) is the original specification. [PROJECT_STATUS.md](PROJECT_STATUS.md) records phase acceptance.
 
 ## Run Phase 01 on Windows
 
@@ -64,3 +64,25 @@ py -3.12 scripts/phase02/validate_design.py
 ```
 
 On Linux or macOS use `python3.12` and slash paths. Add `--render-check` for a byte-for-byte comparison of the SVGs when Graphviz 2.42.4 is available. The design validator uses the standard library and can run without PostgreSQL. [Phase 03 gates](docs/phase02/PHASE03_ACCEPTANCE.md) cover future implementation.
+
+## Phase 03 · PostgreSQL preparation
+
+This release ships a working COPY-based ingestion pipeline, checksum-managed migrations, transactional publication, exact line-to-order reconciliation, restricted consumption, and recovery checks. The 41 contracted objects were verified on native PostgreSQL **17.12** with Python 3.12.14 on Linux. The previously validated Windows v0.2 audit is preserved. The Windows and Docker execution paths for v0.3 still need a local run.
+
+1. Read the [installation and recovery manual](docs/phase03/INSTALLATION.md). Keep the original ZIP and database secrets outside tracked files.
+2. Apply migrations with an administrative login on a dedicated database. Load and verify with the separate loader login.
+3. Review [test results](reports/phase03/test_report.md), [implementation](reports/phase03/technical_implementation.md) and [private checkout integration](docs/phase03/INTEGRATION.md).
+
+The CLI reads process environment variables OLIST_RAW_ZIP, OLIST_PG_HOST, OLIST_PG_PORT, OLIST_PG_DATABASE, OLIST_PG_USER and OLIST_PG_PASSWORD_FILE. The manual also covers work and log directories, rule versions, Compose, native PowerShell and Git Bash.
+
+```bash
+python -m pip install -r requirements-phase03.txt
+python -m scripts.phase03 migrate
+# Configure the loader login and set its password file before the commands below.
+python -m scripts.phase03 load --dry-run
+python -m scripts.phase03 load
+python -m scripts.phase03 verify --fingerprint
+python -m scripts.phase03.verify_snapshot ../Olist_Business_Analytics_360_v0.3.zip
+```
+
+Use the matching PostgreSQL client for dump and restore. Reuse a separate local database for verification before switching any configured connection. Data and backup files stay local. Analysis modules, Streamlit and Power BI follow the phase plan.

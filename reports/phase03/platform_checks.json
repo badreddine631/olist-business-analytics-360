@@ -1,0 +1,24 @@
+{
+  "windows_engine": "NOT_RUN",
+  "docker_compose_engine": "NOT_RUN",
+  "compose_yaml_parser": "PASS",
+  "image_manifest_head": {
+    "postgres:17.12-bookworm": "sha256:1eff563f6c868b9b433566e9f3cf6e5c79fbd3b95bf70ec7277d376cdbfc50d7",
+    "python:3.12.14-slim-bookworm": "sha256:392307d22300de8b5986851a12d9176dfc0fc073e65bf6523ebd7dcbeb23564e"
+  },
+  "native_client": {
+    "unix_socket": "Denied by environment, TCP loopback recovered",
+    "credential_file": "SCRAM, separate administrator and loader",
+    "work_path": "Passed, spaces and Unicode",
+    "invalid_port_exit": 2,
+    "view_grain_client_peak_rss_kib": 33156,
+    "view_grain_elapsed_seconds": 30.361
+  },
+  "linux_graphic_regression": {
+    "historical_sha256": "96e6f9edc9b1eea2410605520eb7b725dbab3adedc4addbd2c87fe5f3bc0a6f1",
+    "work_linux_sha256": "96e6f9edc9b1eea2410605520eb7b725dbab3adedc4addbd2c87fe5f3bc0a6f1",
+    "status": "PASS",
+    "windows": "Not compared by owner."
+  },
+  "post_recovery_verified": true
+}

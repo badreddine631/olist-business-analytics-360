@@ -37,3 +37,23 @@ La [matriz I01–I15](docs/phase02/ISSUE_TREATMENT.md) documenta evidencia, solu
 |---|---|---|---|
 | I19 | High | Windows ZIP path normalization bypassed original-name validation. | RESOLVED |
 | I20 | Medium | CRLF line endings prevented byte-for-byte JSON reproduction. | RESOLVED |
+
+## Incidencias durante Fase 03
+
+| ID | Problema | Resolución y estado |
+|---|---|---|
+| I21 | Compilación inicial sin bison y socket Unix bloqueado por entorno. | Cerrado para Work al instalar PostgreSQL 17.12 en carpeta privada e iniciar TCP loopback con SCRAM. D30. |
+| I22 | Docker y Windows no disponibles para ejecución operativa. | Pendiente T03-14. Manual, manifiestos OCI y YAML comprobados; no se atribuye al propietario un test de v0.3. |
+| I23 | Checkpoints frecuentes con WAL por defecto durante escrituras repetidas. | Constatado en entorno de ensayo, sin pérdida de filas ni céntimos. Medir en Windows antes de ajustar. |
+
+Implementación y riesgos residuales de I01–I15 en [ISSUE_IMPLEMENTATION.md](docs/phase03/ISSUE_IMPLEMENTATION.md).
+
+
+## Independent Windows review - Phase 03
+
+| ID | Issue | Status |
+|---|---|---|
+| I22 | Windows and Docker validation pending | RESOLVED for primary Docker route |
+| I24 | Ports 5432 and 5433 blocked | RESOLVED using port 15432 |
+| I25 | JSON strings versus Decimal in test invocation | RESOLVED |
+| I26 | Different PNG binary hashes | RGB pixels identical; encoding difference remains |
