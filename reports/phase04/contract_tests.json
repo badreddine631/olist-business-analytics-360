@@ -1,0 +1,235 @@
+{
+  "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+  "checks": [
+    {
+      "id": "T04-01",
+      "approved_expected": "Asociados DISTINCT, pagos/ticket N/D con filtro de ítem; meses no aptos N/D",
+      "actual": "Filtro por ítem bloquea pagos/ticket; asociados=2; agosto N/D; unión ingenua 6 filas/96 BRL",
+      "result": "PASS",
+      "tolerance": "0 dobles conteos",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-01",
+      "approved_expected": "Un ítem válido de valor 0 da 0; sin válido N/D",
+      "actual": "Cero válido separado de precio no observado",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-02",
+      "approved_expected": "Flete cero permanece en suma y cobertura",
+      "actual": "2 líneas de flete cero cubiertas",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-04",
+      "approved_expected": "Un pedido completo y otro sin ítems: D=1",
+      "actual": "Dos D en SP, una U de 32 BRL",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-06",
+      "approved_expected": "Dos customer_id con misma identidad cuentan un comprador",
+      "actual": "Dos customer_id, un comprador, dos pedidos D",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-10",
+      "approved_expected": "Dos ítems elegibles en un pedido cuentan un pedido",
+      "actual": "Dos ordinales del mismo producto; un pedido asociado",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-11",
+      "approved_expected": "Delivered sin fecha real cuenta para estado",
+      "actual": "3 estados delivered con fecha real nula",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-12",
+      "approved_expected": "Dos líneas de mismo producto suman 2; id repetido se detecta",
+      "actual": "Dos ordinales válidos, PK compuesta real",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-14",
+      "approved_expected": "Un mes limítrofe con dato no apto no produce variación",
+      "actual": "Agosto parcial y base no positiva N/D; extremos de junio excluidos",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-15",
+      "approved_expected": "Dos GMV empatados se ordenan por clave tras agrupar",
+      "actual": "Empate 2,00 BRL resuelto por clave ascendente",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-16",
+      "approved_expected": "Mismo comprador dos meses, total de ambos = 1 con DISTINCT",
+      "actual": "Un comprador persistente en junio y julio",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-17",
+      "approved_expected": "Dos compradores con F igual reciben mismo score F",
+      "actual": "Empate de frecuencia comparte score; distribución constante=3",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-18",
+      "approved_expected": "Cohorte sin mes k completo no recibe 0%",
+      "actual": "Julio 1/2, agosto no comparable censurado, sin imputación de cero",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-19",
+      "approved_expected": "Un comprador con dos pedidos completos suma ambos",
+      "actual": "32+9 BRL; se excluye pedido sin ítems",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-20",
+      "approved_expected": "Producto que cruza primer límite permanece en bloque previo; empate no se divide",
+      "actual": "76, 9 y 9 quedan en A; bloque no dividido",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-21",
+      "approved_expected": "A,A,B genera una coocurrencia A,B",
+      "actual": "A,A,B genera una coocurrencia; soporte 1/3",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-22",
+      "approved_expected": "A→B y B→A pueden diferir",
+      "actual": "Fixture real 1/2 en ambos sentidos; fixture asimétrico 1/2 frente a 1/3",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-23",
+      "approved_expected": "Independencia exacta da lift=1",
+      "actual": "1×4/(2×2)=1",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-44",
+      "approved_expected": "Cliente sin compra al corte no acredita abandono",
+      "actual": "N/D motivado aunque haya clientes sin recompra al corte",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "TK-48",
+      "approved_expected": "Una línea sin precio no baja la media artificialmente",
+      "actual": "4 líneas, 3 precios válidos, 30/3 BRL",
+      "result": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles",
+      "return_code": 0,
+      "runner": "scripts/phase04/test_contracts.py",
+      "environment": "PostgreSQL 170012; read-only VALUES and real catalog"
+    },
+    {
+      "id": "A04-METADATA",
+      "result": "PASS",
+      "return_code": 0
+    },
+    {
+      "id": "A04-PERMISSIONS",
+      "result": "PASS",
+      "return_code": 0
+    },
+    {
+      "id": "A04-SUPPRESSION",
+      "result": "PASS",
+      "return_code": 0
+    },
+    {
+      "id": "A04-PRIVACY-TOTALS",
+      "result": "PASS",
+      "return_code": 0
+    },
+    {
+      "id": "A04-EXACT",
+      "result": "PASS",
+      "return_code": 0
+    },
+    {
+      "id": "A04-PRIVATE-KEYS",
+      "result": "PASS",
+      "return_code": 0
+    }
+  ]
+}

@@ -28,3 +28,18 @@
 - Retain native Windows and PowerShell routes as untested.
 - Review publication rights, privacy and analytical assumptions.
 - Begin Phase 04 only after explicit authorization.
+
+## Tras la candidata v0.4
+
+1. Auditar el ZIP, contrastar en Docker Desktop/WSL 2 y aplicar la integración solo después de revisar los cambios privados.
+2. Registrar la reproducción Windows, resolver si se desea PowerShell y ACL locales, y realizar commit/etiqueta v0.4 en el repositorio del propietario.
+3. Conservar autorización expresa como condición de inicio de Fase 05. El análisis de logística, módulos restantes, Streamlit y Power BI quedan para sus fases designadas.
+
+
+## Remaining tasks after independent Phase 04 validation
+
+- Publish validated v0.4 and export its snapshot.
+- Review local secret ACLs and Docker security-profile warning.
+- Retain native Windows and PowerShell routes as untested.
+- Review privacy, publication rights and analytical assumptions.
+- Begin Phase 05 only after explicit authorization.

@@ -30,3 +30,27 @@ files passed. No implementation changes were required.
 Local PostgreSQL host port: 15432.
 Internal container port: 5432.
 Credentials and local configuration must remain outside Git.
+
+## Traspaso de la candidata v0.4
+
+El propietario confirmó la publicación de v0.3 y autorizó Fase 04. Se parte solo de v0.3_VALIDATED con hash, manifiesto y evidencia independiente preservados. M01–M03 se ejecutaron sobre la misma release. El informe de pruebas distingue los controles propios en Linux de la validación anterior Windows. La auditoría local del propietario, commit y etiqueta quedan pendientes. Conservar la copia original del ZIP fuente fuera del repositorio. La Fase 05 requiere autorización expresa. [Integración](docs/phase04/INTEGRATION.md) · [Ejecución](docs/phase04/LOCAL_RUN.md) · [Pruebas](reports/phase04/test_report.md) · [Aprendizaje](reports/phase04/learning_guide.md)
+
+
+## Owner validation - Phase 04
+
+Use the final approved v0.4_VALIDATED snapshot as the
+exclusive baseline for Phase 05.
+
+Preserve all historical evidence and previous corrections.
+The original file_changes.csv describes the Work delivery
+before the owner's independent validation documentation.
+
+Windows validation: 26 analytical controls, 21 historical
+unit tests, 43 analytical outputs, 37 database fingerprints
+and 19 historical evidence files passed.
+
+No implementation changes were required.
+
+PostgreSQL host port: 15432.
+Analytical login: olist_phase04.
+Credentials and local configuration remain outside Git.

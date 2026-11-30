@@ -1,0 +1,85 @@
+{
+  "analysis_window": {
+    "end_exclusive": "2018-09-01",
+    "start": "2017-02-01"
+  },
+  "configuration": {
+    "abc_cuts": [
+      [
+        "0.80",
+        "0.95"
+      ],
+      [
+        "0.70",
+        "0.90"
+      ],
+      [
+        "0.85",
+        "0.97"
+      ]
+    ],
+    "anomaly_score_limit": "3.5",
+    "basket_element_minimum": 30,
+    "basket_pair_minima": [
+      20,
+      30,
+      50
+    ],
+    "common_horizon": 6,
+    "coverage_variant": "0.95",
+    "early_cohort_months": 3,
+    "metric_version": "04.1",
+    "minimum_contributors": 10,
+    "price_interpretation_n": 100,
+    "principal_end": "2018-09-01",
+    "principal_start": "2017-02-01",
+    "rank_ks": [
+      5,
+      10,
+      20
+    ],
+    "rfm_3_start": "2018-06-01",
+    "rfm_6_start": "2018-03-01",
+    "rfm_reference": "2018-09-01",
+    "washout_days": 60
+  },
+  "diagnostic_window": {
+    "end_exclusive": "2018-11-01",
+    "start": "2016-09-01"
+  },
+  "emitted_rows": {
+    "basket_anonymous_diagnostics": 4,
+    "basket_distribution": 3,
+    "basket_summary": 3,
+    "category_concentration": 11,
+    "category_coverage": 3,
+    "cohort_curves": 21,
+    "cohorts": 361,
+    "concentration": 18,
+    "coverage_sensitivity": 3,
+    "customer_uf": 27,
+    "customer_windows": 3,
+    "decomposition": 2,
+    "decomposition_categories": 14,
+    "frequency": 3,
+    "price_comparisons": 24,
+    "price_trend": 114,
+    "product_abc": 9,
+    "product_dispersion": 4,
+    "product_pareto": 7,
+    "rfm_segments": 20,
+    "rfm_transitions": 16,
+    "sales_month": 26,
+    "sales_scopes": 3,
+    "sales_status": 123,
+    "spend_concentration": 1,
+    "spending": 3,
+    "territories": 27
+  },
+  "metric_version": "04.1",
+  "postgresql_version_num": 170012,
+  "query_sources_relative_to_repository": "sql/phase04",
+  "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+  "snapshot": "REPEATABLE READ READ ONLY",
+  "source_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057"
+}

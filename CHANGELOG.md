@@ -40,3 +40,21 @@
 - Reproduced 37 logical fingerprints and 19 historical evidence files.
 - Validated backup, restore, rollback, concurrency and persistence.
 - No implementation changes required.
+
+## v0.4 candidata · 29/11/2026
+
+- Incorporación de M01 Sales Analytics, M02 Customer Analytics y M03 Product Analytics sobre la v0.3_VALIDATED del propietario.
+- Capa semántica de 19 indicadores con SQL parametrizado, login de solo lectura, CLI, 27 tablas y 14 figuras.
+- Equivalencia antes/después de la release aprobada, contraste independiente del CSV original y reproducción exacta de evidencias analíticas.
+- Informes ejecutivo, técnico y de pruebas, guía de aprendizaje y validadores de instantánea e integración v0.4.
+- Se conserva la validación independiente Windows Docker/WSL 2 de v0.3. [Traspaso](HANDOFF.md)
+
+
+## v0.4 - Independent Windows validation
+
+- Validated M01, M02 and M03 on Windows Docker.
+- Passed 26 analytical controls and 21 historical unit tests.
+- Independent PostgreSQL/CSV comparison passed.
+- Reproduced 43 analytical outputs across repeated executions.
+- Verified 37 database fingerprints and 19 historical evidence files.
+- No implementation changes required.

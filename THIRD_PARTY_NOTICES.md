@@ -28,3 +28,7 @@ Mantener ingestión, staging, texto, IDs y puntos exactos en el ámbito local re
 ## v0.3
 
 Procesamiento real local con credenciales separadas y dos vistas de consumo restringido. El ZIP contiene metodología y evidencias agregadas. Las etapas de consumo público, licencia del código y eventual publicación siguen bajo revisión del propietario. No se incluyeron CSV de origen, dumps ni secretos.
+
+## Uso en Fase 04
+
+Las figuras se generan en Matplotlib y NumPy a partir del modelo local. Versiones y dependencias están fijadas en [requirements-phase04.txt](requirements-phase04.txt). El análisis utiliza el dataset público de Olist sin redistribuir los originales y conserva la atribución histórica CC BY-NC-SA 4.0. La entrega es privada. Antes de cualquier publicación, verificar licencias, atribución, datos derivados y privacidad. El trabajo es independiente de Olist.

@@ -30,3 +30,22 @@ The primary Docker route passed operational validation.
 Native PostgreSQL on Windows and PowerShell remain untested.
 Historical PNG binary identity differs, but RGB pixels match.
 Local secret ACLs and Docker security-profile review remain open.
+
+## Seguimiento Fase 04
+
+- Historia comercial corta, enero de 2017 incompleto y siete referencias YoY. Las banderas MAD no identifican causas.
+- Repetición y RFM dependen de duración, cobertura y truncamiento. Cohorte de primera compra observada no implica adquisición. Abandono permanente N/D.
+- ABC y precios de línea no disponen de panel emparejado, disponibilidad o margen. Afiliaciones de cesta escasas y correlacionales.
+- Los informes son agregados y calculados con finalidad privada. Las ACL locales, advertencia Docker, política de privacidad y licencia de una eventual publicación siguen pendientes. Los históricos pueden contener agregados publicados con reglas diferentes.
+- La candidata v0.4 se ejecutó en Linux. Ruta Windows Docker de v0.3 confirmada por el propietario. PowerShell, instalación nativa Windows y auditoría independiente de la candidata aún pendientes. [Informe técnico](reports/phase04/technical_analysis.md)
+
+
+## Independent Phase 04 validation update
+
+The primary Windows Docker route passed analytical validation.
+All 43 outputs were reproduced successfully.
+The 14 figures have identical RGBA pixels across platforms,
+although their binary hashes differ.
+Native Windows PostgreSQL and PowerShell remain untested.
+Local secret ACLs, Docker security-profile warning,
+privacy and public distribution review remain open.

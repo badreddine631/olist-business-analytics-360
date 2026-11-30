@@ -704,3 +704,7 @@ El contrato mantiene los identificadores KPI-01 a KPI-09 y concreta su semántic
 ## Estado de implementación · v0.3
 
 Preparadas y verificadas las vistas base de los contratos de fase 02. Las reconciliaciones, coberturas y casos límite son diagnósticos de integridad. El cálculo de los 49 KPIs, módulos y conclusiones permanece para las fases autorizadas posteriores. [Implementación](reports/phase03/technical_implementation.md)
+
+## Implementación Fase 04
+
+La versión semántica 04.1 implementa KPI-01, 02, 04, 06, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 44 y 48. El catálogo de 49 ID conserva los contratos. KPI-44 proporciona N/D motivado y KPI-12/48 conservan su carácter de proxy. KPI-03 queda como control de filtro incompatible en esta fase. [Detalle](docs/phase04/METRIC_IMPLEMENTATION.md) · [Resultados con metadatos](reports/phase04/metrics.json)

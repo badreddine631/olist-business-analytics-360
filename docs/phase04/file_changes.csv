@@ -1,0 +1,110 @@
+﻿status,path,baseline_sha256,new_sha256,reason
+MODIFIED,.gitattributes,b0620b830fc92d16934d6b0aa6b81499d35d1941bea26149529941bb2013c725,11cb82b501937a11a273cc7d5a97f1bbca35ab5bdb1489accc2491e5209f2830,Continuidad de Fase 04 y conservación de versiones anteriores
+MODIFIED,CHANGELOG.md,c9c03c8efc070fdf22272b457834588908f921edecf45fa9e7f65b676f9faa9b,7a0d5eca56d70e256b0f95040737cc9fc13baf2422fd7c4452a6b39a42791855,Continuidad de Fase 04 y conservación de versiones anteriores
+MODIFIED,DATA_DICTIONARY.md,2aedcdd9a8bec6e1276a8afeaf7af2d82e5eed10015f111d21c1f58ce57fca67,6be1fbda8825becd3ffcaa3d8ba116365e8d7c31bc283caf5e145014734a0dd7,Continuidad de Fase 04 y conservación de versiones anteriores
+MODIFIED,DECISION_LOG.md,ed06ac1e9999a1764a9436055b384e9a6f8acfa16e0df2bae732df424122ffa9,613c6d48ecf613ef2440049b1354b0cc4cbbb72eb7248facc7c383eb11c19964,Continuidad de Fase 04 y conservación de versiones anteriores
+MODIFIED,FINDINGS.md,45ef4928b103107fd3e668179ee67a3b13044073b9aa1edfef2c117c449d7958,9a0392dfd55d978168745eb2975caa00fa80f1e92f9e31bc6422443901aad8d7,Continuidad de Fase 04 y conservación de versiones anteriores
+MODIFIED,HANDOFF.md,8b426e1512fe822403ca885cebedb8e0d414c4234f2506d778b89b81ecd57507,bd809bbb41e42449f89495e7b6d953b155e5f781d0303a9f1d3e20fd943f0e91,Continuidad de Fase 04 y conservación de versiones anteriores
+MODIFIED,ISSUES_LOG.md,a9bc12da0ced5b9551d6057e3413f59d2ce46d25c6771374265e23969aca6361,21f3d2e53fdc111061b22ce00564d87b0720213e91a8ec36fce976f0a16c9abf,Continuidad de Fase 04 y conservación de versiones anteriores
+MODIFIED,KPI_CATALOG.md,c4a3ba5e55369ed2e69b45d65cad1a0c95da315b02816bdd2747ae123b140506,1e255a66afa3cac04dfa35e512d132390703b7c4ebbd8060dae68a600fd37b21,Continuidad de Fase 04 y conservación de versiones anteriores
+MODIFIED,LIMITATIONS.md,abdbe6e63ec35fb318838a8943a98505622426617a8aa6321e869f8151547acc,ac54b95832f14b92b04f4804d74a03dc8088a401b4fddc831dfb0035e5417f9a,Continuidad de Fase 04 y conservación de versiones anteriores
+MODIFIED,PROJECT_STATUS.md,ca057ff9cc240e1819415bc3bf746b5b395cc09deaf206e70d8164c5a371a5b4,4195f247c7d929a61afcfdefc2bbb89b0dd1d783e7d44491a90ded8f1dc33d20,Continuidad de Fase 04 y conservación de versiones anteriores
+MODIFIED,README.md,6b163101864f462b87cd1602ea8b09e92388bbc2836c879a27410562e58eb73b,7de8c4df62801baec49c194cdc064a0cce7a82c23a89cf13817965449d826fa1,Continuidad de Fase 04 y conservación de versiones anteriores
+MODIFIED,SNAPSHOT_MANIFEST.sha256,5e0f78bcf92e75d2684b7662b6ecc914b1c21a6162763522d783af0cafba56b2,see_verified_archive,Manifiesto v0.4; manifiesto v0.3_VALIDATED archivado
+MODIFIED,THIRD_PARTY_NOTICES.md,11c4f5a0a96040b76540d942ba2f7294e8ec315b5337f28f758eef2749b17e4f,bfb9f3434ce9cad9092160c1219897e7b0665130b9e4c0d50d2becfbb2c540ae,Continuidad de Fase 04 y conservación de versiones anteriores
+MODIFIED,TODO.md,de4b6a4e424c136daeabb24cef9fb025f5b4642aca8bd3d1e46092944c5f5263,5da46e9e1a14175d41c761ca20b8ad5d4e6ab415bb72bc809c260ae74d46755e,Continuidad de Fase 04 y conservación de versiones anteriores
+MODIFIED,VALIDATION_LOG.md,cd945ccbd748f213ac23d9395265bd3c5cc7f787fbd55c702969158c268db889,3a5ffb3f5789f6667649d4d9a07ad032af19149fd2fdc5a50628ed1f996e984a,Continuidad de Fase 04 y conservación de versiones anteriores
+NEW,config/phase04.json,,0a56fde488c57c985ff10b3246b0b94b93c716f8fccafb8a7268e9fe880fd81f,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,docs/phase04/INTEGRATION.md,,3b67a55cc5ab51a181e61f0ad9f7ec024a372fc212fb318e64d5ade6fcc80563,"Instrucciones, semántica, reproducibilidad o trazabilidad"
+NEW,docs/phase04/LOCAL_RUN.md,,5bb0519caccd907791ae5d2783c64d3a074094665e0327b71f2450c9bc640a35,"Instrucciones, semántica, reproducibilidad o trazabilidad"
+NEW,docs/phase04/METHODOLOGY.md,,16b562c86fe165ee20a592a3fe29f93fed17de343563db48e09ac1bfebc62332,"Instrucciones, semántica, reproducibilidad o trazabilidad"
+NEW,docs/phase04/METRIC_IMPLEMENTATION.md,,db6817d779374f8d824458d54270fc7689cec2cc3df8a5ef25827266c7494f69,"Instrucciones, semántica, reproducibilidad o trazabilidad"
+NEW,docs/phase04/PHASE03_VALIDATED_SNAPSHOT_MANIFEST.sha256,,5e0f78bcf92e75d2684b7662b6ecc914b1c21a6162763522d783af0cafba56b2,"Instrucciones, semántica, reproducibilidad o trazabilidad"
+NEW,docs/phase04/TRACEABILITY.md,,c206e2a3d127f004bcd64c3d217758cdc941cbd5cb3fa546c3f1b6ed5614c730,"Instrucciones, semántica, reproducibilidad o trazabilidad"
+NEW,docs/phase04/WORK_EXECUTION_04.md,,9888850aff27709be8d89d628a2deeedd468c65dd4623ed17503aac6a95c8650,"Instrucciones, semántica, reproducibilidad o trazabilidad"
+NEW,docs/phase04/file_changes.csv,,see_verified_archive,Delta reproducible frente a v0.3_VALIDATED
+NEW,reports/phase04/contract_tests.json,,5ca77512eed5d129e47e905f071b2b2221d26fbe8abcd7152f6a6e428a13df6a,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/crosscheck.json,,ce206faaef6eefe3d02a107addf5b4e61cb203b1ff202a8e78ae0ef5e6a3c06c,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/executive_report.md,,2d4c5c77bafa05f89636007788a238d08f3c71a792c9691936acaa99f9f20cfd,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/figures/m01_concentration.png,,e1ae5a64ccf232a6ceb7db90ea4e70a36a7702b8fa59e50a1c3a1b739a77dc90,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/figures/m01_decomposition_mom.png,,d6add1dbc8c14cef07a7be6fc7361d080ce95a8b65364b6c38841ba87a298340,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/figures/m01_decomposition_yoy.png,,100880954d63217e8f22b8e79f764c79b96ec1b139c6f02a1c54a146b3af7269,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/figures/m01_gmv.png,,fcfe7f3d5b5e6cbd1662443ffb906939445aad958449197c1a42e90eea50bb47,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/figures/m01_orders.png,,6da91a608d7a1e23c9768d530d39e5b01513c70b26085cf8ae30bc719c91c9e0,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/figures/m01_uf.png,,37d3ff60672ddb5486d93bbe0934069d1b02b4a5742347bf50bd8639582112ca,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/figures/m02_cohort_curves.png,,05a1168bdf38d80b0cf3c16bb9e908ec5d1c4bfc39377ab56fc50eb41d25eabe,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/figures/m02_cohorts.png,,20e62247b89c6c273c6b7c5f98e2e278753646abd8670f62350649f60e3ef1ac,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/figures/m02_rfm.png,,cc917e4b2ec9fb8cc8e0adef8f043fb6f3ca97827fd7261edad5697f6a895441,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/figures/m02_spend.png,,3cab6d38dec07d710b8490cf96d1a4b92c45b422f5de629e32aecae0470ee4db,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/figures/m03_baskets.png,,10465cb41438cb74a4e994ebef4a09fda2af976de043e143a784319c2ad5829e,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/figures/m03_pareto.png,,2ef83a3c9a2ce1ef177db8fec2f32f0e1496cb35f3ddd79090a002377e518274,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/figures/m03_prices.png,,8c5676440850374ec9d4e2721be71adac51116f5d86f6a1c992f7e0b78dd8611,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/figures/m03_volume_value.png,,37b70fa56ee591b22ebc6e83985a034343c1d25e0cde0267cf8f604ca17df704,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/findings.csv,,fab04af0689b3485883934c25c093ab3c8c5b2072c584e7483a246d1158ff820,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/historical_regression.txt,,4158a577b0e7d79198320b76ca19d0a02ef90a13f3ac7586410520e4139a6097,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/integration_checks.txt,,6c2e5b388d870b7d51e2dc64881bfb9eba319cf3d3ae4803322c2ff61e1d9ddb,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/learning_guide.md,,8c760af025e88ee6c100e34eeac1e58034042033e2b145304d20342aabae49c1,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/metrics.json,,dedb8ea66246cf271b356c59161cadaf1ec92042f7003c6b9906c1c994d76b93,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/performance.json,,c2ab2fb465fdca440f02da8b827ac69a604e44b46d5fcca3a616629527de79d9,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/release_invariance.json,,49e5afc2374c65846721ae5d628fe837451bb4fb83118fc90c1091e5e5c635e6,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/reproducibility.json,,eeff45256be24817d49ae58328f140ec0e8b0da9cfaa3b4a89cbe6de8150cf07,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/run_context.json,,b46ef164140e22971135c3845e3ba71fc19e88d3d46fe490f95ec88040edf842,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/basket_anonymous_diagnostics.csv,,33b8c508cd914dd3664afe1da98b1cc3a874507a5d4a8b02e235745d2a5604aa,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/basket_distribution.csv,,b44e14c78e69cd30f4911925133baa54b2e0736b4eedeed430b155c38f29f7bc,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/basket_summary.csv,,0731397c548cc6f2afe661b0f6c41acd5030ed79ae99e6c487a289e75f484694,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/category_concentration.csv,,4189cc1cebb866f8e2ecfb54776dd22d86a3b76418b172286a52ad4ac9bcf323,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/category_coverage.csv,,924495a80493d0369bd2fd4becab6122e74779305e0b884047bc5c41556200ff,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/cohort_curves.csv,,00e055aea2dfa67c94a6838a58e996fc3912648e553a1036bdfcd72b3eeda36d,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/cohorts.csv,,d6cfa728920508249f09211bcff186547c89434cc95dc4543108f5b484563d1a,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/concentration.csv,,29bee21408496dffa995506a7a7916cde08fcb3cd5af2f419ce9d45e0312e4a2,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/coverage_sensitivity.csv,,aca41b062cce4b6ed49bb58397d49b7c75f25a51636af5fb6e2001710829105d,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/customer_uf.csv,,ad5c1404a664d30ed12b48a56551264aaa91f619e8b5b2fc86641b549cb9f1f2,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/customer_windows.csv,,dcaf13dba4ba2a0e2e69ab9c78e32dd154bb3d76282540bed6549d83a6da9957,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/decomposition.csv,,74bacd21559e6a1d15e687a0b7656d34c3d9198991b4cc1dd0521079d3752d37,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/decomposition_categories.csv,,e00138fe5f278d23400ae5efd5f46e989f3f2f84b7934a17da454460a2ec2829,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/frequency.csv,,382e5994b7bd1de0f8d8a9114028cc5cebafef1c21542094eb0b08c28a8b79f9,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/price_comparisons.csv,,3840020ebd43bed51431d670b55baea802cd7f1182f85e466f1200405fee9b83,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/price_trend.csv,,3f1eaaed763f61ad003490a6c77ebdf749cfd948b62654ffcb69d2f8b93190a9,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/product_abc.csv,,957cdf2c71e67a466318682bd6ea2dbbe5a4dc9fac34cbd334d9dc00c677fa12,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/product_dispersion.csv,,cdf0500a933786bd862ed7be48993401db6764f3800c5d5f82ea024c88bfa01f,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/product_pareto.csv,,ef2c7529fb39608719064576b1cb2c1afdfa6ca612e91bd1f476ed0f45ceee65,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/rfm_segments.csv,,fb2d4f6bee000e39823f9976cad3b93a99393b2bd9f2a790d9e70a21c3d9664d,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/rfm_transitions.csv,,b7ea79d374a58e9895a7bb7e06ae4ee42775358b2c7ac3be55bdb4921a5c53ae,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/sales_month.csv,,ea1103c3e875a1e056ee4a2523b895a35307fcbfe36e08e7f002c49e9453cf13,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/sales_scopes.csv,,99f528486976b8c37995566824a7ba8d4eb0efeaf58ffc7eafa1ed5584d4307e,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/sales_status.csv,,4dca9cdddb6c343bada443bf521471a5fbd9420c0fa1fc9b0fe65736b008ecf3,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/spend_concentration.csv,,aefb6a540f0cd2e21a8a05234ae6ee72cc68d8345809df42f2da7a1c1deb8524,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/spending.csv,,37d11c5fd31f58ee68cc71c6c005fcadc63c64175b9cb05212ca2ba0ce4afed3,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/tables/territories.csv,,0b0a8b7abede1454cf17c304cdc76317c54d7874c244431040494984e9986175,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/technical_analysis.md,,d80291a94b9cf7bfd675b8b93072514e0a9a48e62b275120588283718ed7b81b,Evidencia agregada o informe de la ejecución
+NEW,reports/phase04/test_report.md,,ddd5323a6b9fc432760e1bd21172db86f3f0ac83319c39bfb51dad48392ca207,Evidencia agregada o informe de la ejecución
+NEW,requirements-phase04.txt,,972cf25d44149597dcbfc83519e0d70109b370fc76a5f03a0849c4540ed60f28,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,scripts/phase04/__init__.py,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,scripts/phase04/__main__.py,,5d46846153d3f3beb3f0ed697c046b6a35f37ca54d2e3d37fb00cdf812c0267d,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,scripts/phase04/crosscheck.py,,2118ba105de54c7442029c38f3f577bdefcfae916ed25f4a609cb2a4ac8805a5,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,scripts/phase04/csv_oracle.py,,fa2070fa19ed461af9e938f0dbb70d2e669ca050c7ef3a013f30dff53d45630c,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,scripts/phase04/integrate_snapshot.py,,2cc1e038fb3f938d8697b45c2d6df30e1baa90c8523e91003b7b7dd407e47398,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,scripts/phase04/reproduce.py,,8c6639c33f01744f9161a4721371c7c36f64cde55fe0d6b2dc3b7c09ef6f92ab,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,scripts/phase04/test_contracts.py,,dafa72026ce6d268044deaf19845507f2e1c7e8cdf817faa0ebc05b2225b2837,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,scripts/phase04/verify_snapshot.py,,df34f475dfd0f21baad79890a6178addad20bea76c3a47703c61d1ce3e8219d9,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,sql/phase04/basket_sizes.sql,,845ddc62aa90c78536a7f706a8121823959fee7d191acf60689f2153eeb63667,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,sql/phase04/buyers.sql,,b3e0d5cf206be909338fa4fa79ab136b7944945aabc9cd667914fd7437ffd607,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,sql/phase04/buyers_uf.sql,,cc0519d4ae4306e1c7bac60444338872bc9d2df5e2046e4fdfa346bfd70c3b48,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,sql/phase04/category_coverage.sql,,8c6b6ca974cf01c00eba1429c778ad7ee104eb8ba50680a3d04ded07ce874ce8,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,sql/phase04/category_month.sql,,62dc1ce82c48889d04da870abbc02c9f16679a828e2706f1fa17951be47eb146,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,sql/phase04/cohorts.sql,,181a2714a000c863c98c74b0939cd190d23d6c120697d580f3cbe1ea32d33a68,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,sql/phase04/concentration.sql,,129bc36ee83d45af1d251428bbf0de4309d790b1123733d59d1144e03c3c1a09,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,sql/phase04/grains.sql,,5739b0d4e9f7453d662334a0511478ec0559c5ad79f1a27312e2a6a65ef15214,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,sql/phase04/item_series.sql,,487cfeec3fdb369815acce2eccc15aee6128adaaa460a41ace2d0442cd57de57,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,sql/phase04/order_series.sql,,40f82d967a8c50f41d3bcb4a94c93c36e8031dd058cac0e17ffd5703d314944e,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,sql/phase04/order_states.sql,,f5855897f3b984f8d79e98ef0eecbb5067b64a2d4a296950e9bfaad657f3bfd6,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,sql/phase04/pairs.sql,,e7f07c2c28036e159dea3ab4303c70d89cc8c63697d4e99b88fbe980bfbafea2,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,sql/phase04/product_disclosure.sql,,43a972ff3d1fc11f19ab3504982d3291974c06e7e5c3d7eaf2130bcfa9b31429,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,sql/phase04/products.sql,,c5a916e740811b3f6a40696a288325706089e8d1ad9ddbd3e2d6cd2c45cd5773,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,src/analytics/__init__.py,,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,src/analytics/calculations.py,,2d9711a82db1364198cb61629e4df3cdea5cf9be8e742851ef92dd8d43549ce5,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,src/analytics/contracts.py,,4420f8332bc1335c28c5add652403cdcb412da294c16d3b557dc853e3dabca9c,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,src/analytics/figures.py,,6c36b563e4e02ea07d541a24d983e16623fab04617969808a90c5e7276b3d8ec,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,src/analytics/report_data.py,,bd43b6829b487f92ca4dc293fcdcac0dec41825946e902fd5f3484716f141e71,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,src/analytics/service.py,,710f665f0fc2d7e74736dc56b5126df0ee9ac1ce4228b4be516ef9fa49488ffc,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"
+NEW,src/analytics/store.py,,d299b7694abac0d8506d7bf31d5b623d673e9e7466d17f47035c6495d86cbe39,"Capa analítica M01–M03, pruebas, empaquetado o entorno fijado"

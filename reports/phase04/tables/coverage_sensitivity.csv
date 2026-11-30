@@ -1,0 +1,4 @@
+variant,eligible_months,eligible_mom,eligible_yoy,comparable,reference,observed_days,calendar_days,reference_gmv,february_headline,january_2018_headline
+CO-01,19,18,7,True,,,,,,
+>=95% within CO-01,19,18,7,True,,,,,,
+January 2017 weak base,,,,False,2017-01-01,27,31,111798.36,1.095052199334587734560685863,7.270649050665859499191222483

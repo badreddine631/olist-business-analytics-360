@@ -1,6 +1,6 @@
-# Estado del proyecto · v0.3
+# Estado del proyecto · candidata v0.4
 
-Las fases 01 y 02 fueron revisadas por el propietario. v0.2_VALIDATED incorpora 12 unitarias Windows, 19 artefactos no gráficos reproducidos y el cálculo económico independiente, y corresponde al commit privado comunicado. La Fase 03 se implementó y probó en PostgreSQL 17.12 nativo sobre Linux. Candidata v0.3 pendiente de auditoría independiente y de ejecución operativa Windows.
+Las fases 01 y 02 fueron revisadas por el propietario. v0.2_VALIDATED incorpora 12 unitarias Windows, 19 artefactos no gráficos reproducidos y el cálculo económico independiente, y corresponde al commit privado comunicado. La Fase 03 se implementó y probó en PostgreSQL 17.12 nativo sobre Linux. La revisión independiente cerró la ruta principal Windows Docker de la v0.3 y confirmó su publicación privada. La Fase 04 ejecutó M01–M03 sobre esa base. La candidata v0.4 queda pendiente de revisión independiente.
 
 | ID | Estado | Evidencia |
 |---|---|---|
@@ -75,5 +75,35 @@ Native installation and PowerShell remain untested.
 Local secret ACL and Docker security-profile review remain open.
 Technical validation completed. Git publication pending.
 Phase 04 requires explicit authorization.
+
+This section supersedes earlier pending Windows validation states.
+
+## Fase 04 · ejecución de la candidata v0.4
+
+La validación independiente de v0.3 y su publicación privada sustituyen los estados pendientes anteriores. Se autorizaron M01–M03. La Fase 05 requiere nueva autorización.
+
+| ID | Estado local | Evidencia |
+|---|---|---|
+| P04-01 | PASS | Base v0.3_VALIDATED exacta, regresión, PostgreSQL 17.12 y 37 huellas antes/después. |
+| P04-02 | PASS | 19 KPI, versión 04.1 y filtros de grano comprobados. |
+| P04-03 | PASS | Ventas. CO-01, estados, ticket, concentración, dos puentes con residual cero. |
+| P04-04 | PASS | Clientes. Comprador persistente, RFM 3/6 y cohortes censuradas. |
+| P04-05 | PASS | Productos. ABC sensible a cortes, precios y mínimos de soporte de cesta. |
+| P04-06 | PASS | 20 pruebas contractuales y controles adicionales, CSV independiente, privacidad y determinismo. |
+| P04-07 | PASS | Nueve preguntas respondidas, 27 tablas, 14 figuras con evidencia y recomendaciones. |
+| P04-08 | PASS | Informes, guía, integración probada y snapshot completo. Validación Windows de la candidata pendiente. |
+
+Avance global actualizado respecto de la tabla histórica. A03 conserva el estado parcial con M01–M03 implementados de doce. A04 cuenta con contratos aprobados y 19 indicadores ejecutados de 49. A05 suma PostgreSQL validado por el propietario y CLI analítica reproducida en Linux. A06 añade hallazgos de M01–M03 con evidencia. A09 añade 20 controles y contraste independiente. A10 suma los informes y guía de Fase 04. A11 cuenta con Windows Docker validado de v0.3 e integración local v0.4, con auditoría independiente de ésta pendiente. A01, A02, A07, A08 y A12 conservan su alcance y dependencias. [Trazabilidad](docs/phase04/TRACEABILITY.md) · [Validación](reports/phase04/test_report.md)
+
+
+## Independent Phase 04 validation
+
+P04-01 through P04-08: PASS on the primary Windows Docker route.
+M01, M02 and M03 independently reproduced.
+19 KPIs and 9 business questions validated.
+No detected changes to verified database content.
+No implementation corrections required.
+Technical validation completed. Git publication pending.
+Phase 05 requires explicit authorization.
 
 This section supersedes earlier pending Windows validation states.

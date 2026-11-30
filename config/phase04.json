@@ -1,0 +1,19 @@
+{
+  "metric_version": "04.1",
+  "principal_start": "2017-02-01",
+  "principal_end": "2018-09-01",
+  "rfm_6_start": "2018-03-01",
+  "rfm_3_start": "2018-06-01",
+  "rfm_reference": "2018-09-01",
+  "coverage_variant": "0.95",
+  "early_cohort_months": 3,
+  "washout_days": 60,
+  "common_horizon": 6,
+  "minimum_contributors": 10,
+  "price_interpretation_n": 100,
+  "abc_cuts": [["0.80","0.95"],["0.70","0.90"],["0.85","0.97"]],
+  "basket_element_minimum": 30,
+  "basket_pair_minima": [20,30,50],
+  "rank_ks": [5,10,20],
+  "anomaly_score_limit": "3.5"
+}

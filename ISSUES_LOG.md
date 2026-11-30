@@ -57,3 +57,19 @@ Implementación y riesgos residuales de I01–I15 en [ISSUE_IMPLEMENTATION.md](d
 | I24 | Ports 5432 and 5433 blocked | RESOLVED using port 15432 |
 | I25 | JSON strings versus Decimal in test invocation | RESOLVED |
 | I26 | Different PNG binary hashes | RGB pixels identical; encoding difference remains |
+
+## Incidencias y riesgos Fase 04
+
+| ID | Problema observado | Resolución, comprobación y residuo |
+|---|---|---|
+| I27 | El login analítico inicial no podía leer la release activa con privilegios heredados. | Se concedió USAGE y SELECT exclusivo de consume.release_status. Se probó la vista, la denegación de acceso a stg/ops y escritura y el snapshot. Sin nueva migración. |
+| I28 | El fixture de TK-17 esperaba score 2 para un empate cuyo rango medio exige 3. | Se corrigió la expectativa del fixture derivándola del catálogo. Se reejecutaron las pruebas y el lector independiente confirma ambos cortes. |
+| I29 | Los subtotales y meses diagnósticos podían reconstruir un tramo raro fuera de CO-01. | Complemento por bloque anterior/posterior y omisión cruzada del desglose de esos meses. Se añadió A04-PRIVACY-TOTALS. El histórico se conserva y la auditoría de publicación pública sigue pendiente. |
+| I30 | Observación demasiado dispersa por SKU para promocionar pares de forma general. | Soporte 0,0304–0,0356% y sensibilidad de 2/1/0 pares, sin cambiar umbrales. Hallazgo, seguimiento futuro en fuentes adicionales. |
+
+
+## Independent Windows review - Phase 04
+
+| ID | Issue | Status |
+|---|---|---|
+| I31 | Different PNG binary hashes between Windows and Linux | All 14 figures have identical RGBA pixels; exact encoding cause unverified |

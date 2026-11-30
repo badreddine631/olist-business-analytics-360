@@ -1,0 +1,4 @@
+baskets,unit_baskets,combinations,lines,element_minimum,pair_minimum,unique_pairs,element_eligible_pairs,eligible_pairs,max_cooccurrence,max_cooccurrence_among_exposed
+95461,92301,4366,108967,30,20,3952,91,2,34,34
+95461,92301,4366,108967,30,30,3952,91,1,34,34
+95461,92301,4366,108967,30,50,3952,91,0,34,34

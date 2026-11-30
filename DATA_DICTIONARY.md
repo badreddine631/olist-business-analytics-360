@@ -158,3 +158,18 @@ El perfil histórico permanece arriba. Las [70 reglas originales](docs/phase02/c
 ## Contratos en PostgreSQL · v0.3
 
 La [inspección del catálogo real](reports/phase03/database_columns.csv) verifica los 70 campos de origen y los objetos core/mart previstos. Los campos staging conservan número de registro, SHA de miembro y estado. El maestro y los perfiles previos se preservan. [Inventario y filas](reports/phase03/object_inventory.csv) · [Reglas ejecutadas](docs/phase03/ISSUE_IMPLEMENTATION.md)
+
+## Campos derivados de Fase 04
+
+| Campo | Grano | Definición |
+|---|---|---|
+| purchase_on | Pedido | Fecha civil de compra en PostgreSQL. Intervalos semiabiertos. |
+| buyer_id | Identidad persistente | customer_unique_id en core.customer. Clave privada sin exportación analítica. |
+| complete_orders, complete_amount | Pedido U o agregado declarado | Cestas completas D, count y sum price+freight de todas sus líneas válidas. |
+| distinct_products, combinations | Cesta BASK agregada | Tamaño tras deduplicar productos y total de pares dentro de pedido. |
+| cohort_size, month_age, observed | Cohorte y edad | Denominador fijo, mes relativo y B distintos activos. Según elegibilidad y supresión. |
+| priced_units | Línea D o agregado | Ordinales con price válido. Denominador de media, cuantiles y descomposición. |
+| privacy_state, state | Salida compartible | Etiqueta de disponibilidad, cobertura, censura o supresión. |
+| metric_version, release_key | Evidencia | Semántica 04.1 e identidad de la base aprobada. |
+
+[Metodología](docs/phase04/METHODOLOGY.md) · [Mapa KPI](docs/phase04/METRIC_IMPLEMENTATION.md)

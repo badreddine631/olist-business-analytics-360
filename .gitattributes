@@ -29,3 +29,7 @@ Dockerfile text eol=lf
 .env.example text eol=lf
 docs/phase03/WORK_EXECUTION_03.md -text
 docs/phase03/PHASE02_VALIDATED_SNAPSHOT_MANIFEST.sha256 -text
+
+# Preserve the owner supplied Phase 04 instructions and archived Phase 03 manifest.
+docs/phase04/WORK_EXECUTION_04.md -text
+docs/phase04/PHASE03_VALIDATED_SNAPSHOT_MANIFEST.sha256 -text

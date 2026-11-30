@@ -1,0 +1,17 @@
+target,from_segment,to_segment,buyers,privacy_state
+rfm3,higher_observed_spend,more_distant,1310,reported
+rfm3,intermediate,more_distant,1765,reported
+rfm3,recent_frequent,higher_observed_spend,63,reported
+rfm3,recent_frequent,intermediate,28,reported
+rfm3,recent_frequent,more_distant,66,reported
+rfm3,recent_frequent,recent_frequent,104,reported
+rfm3,recent_frequent,recent_one,34,reported
+rfm3,recent_one,higher_observed_spend,1466,reported
+rfm3,recent_one,intermediate,2071,reported
+rfm3,recent_one,more_distant,4196,reported
+rfm3,recent_one,recent_one,7287,reported
+rfm6_complete,higher_observed_spend,higher_observed_spend,3204,reported
+rfm6_complete,intermediate,intermediate,4676,reported
+rfm6_complete,more_distant,more_distant,15292,reported
+rfm6_complete,recent_frequent,recent_frequent,295,reported
+rfm6_complete,recent_one,recent_one,15020,reported

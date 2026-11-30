@@ -27,3 +27,7 @@
 - F03-04: ninguna concesión PUBLIC sobre datos del proyecto. Dos vistas de consumo limitadas y prueba de 11 denegaciones.
 
 [Evidencia](reports/phase03/test_report.md)
+
+## Hallazgos Fase 04
+
+Nueve preguntas respondidas para M01–M03. En agosto de 2018 los pedidos crecieron frente a julio mientras GMV bajó. En CO-01, repetición observada 2.741/92.416 y dos pares de producto superan mínimos con soporte inferior a 0,036%. El análisis conserva denominadores, sensibilidades y límites de inferencia. [Registro de hallazgos](reports/phase04/findings.csv) · [Informe ejecutivo](reports/phase04/executive_report.md)

@@ -1,6 +1,16 @@
 # Olist Business Analytics 360°
 
-An independent portfolio project on historical Brazilian e-commerce and B2B lead data published by Olist. Snapshot **v0.3** implements the local PostgreSQL preparation pipeline on top of the owner-validated v0.2 baseline. [PROJECT_MASTER.md](PROJECT_MASTER.md) is the original specification. [PROJECT_STATUS.md](PROJECT_STATUS.md) records phase acceptance.
+An independent portfolio project on historical Brazilian e-commerce and B2B lead data published by Olist. Candidate **v0.4** adds sales, customer and product analytics on the owner-validated v0.3 PostgreSQL snapshot. The historical phase instructions and Windows Docker verification remain part of the repository. [PROJECT_MASTER.md](PROJECT_MASTER.md) is the original specification. [PROJECT_STATUS.md](PROJECT_STATUS.md) records phase acceptance.
+
+## Phase 04 analytics
+
+The three implemented modules share one read-only PostgreSQL snapshot. The fixed report produces comparable monthly sales, an exact volume–mix–price bridge, recurring customer and RFM analysis with censored cohorts, and product ABC, price and basket evidence. Results describe the 2017–2018 sample.
+
+- [Set up the read-only login and reproduce locally](docs/phase04/LOCAL_RUN.md)
+- [Integrate the candidate over v0.3_VALIDATED](docs/phase04/INTEGRATION.md)
+- [Read the executive findings and evidence](reports/phase04/executive_report.md)
+- [Review methodology and validation](docs/phase04/METHODOLOGY.md) · [Test report](reports/phase04/test_report.md)
+- [Work through the learning guide](reports/phase04/learning_guide.md)
 
 ## Run Phase 01 on Windows
 

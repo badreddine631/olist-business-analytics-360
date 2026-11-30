@@ -59,3 +59,20 @@
 - D37: Use host port 15432 without changing the source code.
 - D38: Execute operational mutation tests on a separate database.
 - D39: Preserve the historical PNG despite binary encoding differences.
+
+## Decisiones Fase 04
+
+| ID | Decisión | Alternativa, evidencia y efecto residual |
+|---|---|---|
+| D40 | Leer líneas y cabeceras de core con CTE de grano fijo y calendario aprobado. | El mart de conciliación preagrega una población común y no sustituye GMV D. El contraste CSV comprueba poblaciones y céntimos. El uso de CTE y filtros sobre core tiene coste medido. |
+| D41 | Conceder únicamente schema consume y vista release_status al login dedicado, con olist_analyst. Fijar snapshot REPEATABLE READ READ ONLY. | Leer ops o usar el loader amplía acceso. La sesión analítica comprueba rol efectivo y permisos. Progresa sin migración ni cambios en release. ACL local pendiente. |
+| D42 | Fijar último mes íntegro y referencias por calendario. Usar decimales y fracciones en puente precio/mezcla/volumen. | El promedio simple de variaciones no conserva importes. Shapley o panel de SKU responden preguntas distintas. El orden contractual sigue dependiendo de la base. |
+| D43 | Fijar RFM a 01/09/2018, igualar empates, reportar cambios de 3/6 meses y curvas a k=6 común. | Ventanas móviles o cohortes sin censura mezclan oportunidades de compra. El historial izquierdo limita origen. Contraste inspeccionó puntuaciones y denominadores. |
+| D44 | Proteger salidas estáticas con mínimo de 10 compradores, complementos y exportación de rangos anónimos de cesta. | Conteos estáticos con filtros arbitrarios o filas de par posibilitan reconstrucción. Cuadros, código de privacidad y pruebas verifican las particiones de esta entrega. Publicación externa requiere otra revisión. |
+| D45 | Mantener 80/95, 70/90 y 85/97 ABC con bloques empatados y cortes de cesta 20/30/50, exposiciones ≥30. | Cortes a posteriori, ABC por unidad y afinidad por lift aislado cambian interpretación. Dos pares superan el corte principal y ninguno el de 50. |
+| D46 | Anclar integración a hash del manifiesto v0.3_VALIDATED y delta por bytes verificado. | Una sobreescritura ciega podría perder cambios locales. Se ensaya conflicto, reintento e índice con autocrlf. Aplicación explícita y atómica por archivo. |
+
+
+## Independent Phase 04 decisions
+
+- D47: Accept exact pixel equivalence for graphical cross-platform reproduction. Maintain strict byte-for-byte comparison for non-graphical outputs and preserve original historical artifacts.

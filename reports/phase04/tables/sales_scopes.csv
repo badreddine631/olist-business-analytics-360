@@ -1,0 +1,4 @@
+scope,start,end_exclusive,orders,delivered,contributors,gmv,freight,units,ticket,complete_orders,privacy_state
+principal,2017-02-01,2018-09-01,98292,95461,95042,13069228.77,2176408.87,108967,159.7054047202522496097882905,95461,reported
+pre_boundary,2016-09-01,2017-02-01,1129,1017,1090,152269.34,21866.77,1230,171.2252802359882005899705015,1017,reported
+post_boundary,2018-09-01,2018-11-01,20,0,17,,,0,,0,reported

@@ -57,3 +57,25 @@ El [informe de pruebas](reports/phase01/test_report.md) conserva comandos, resul
 - Native Windows and PowerShell alternatives: NOT_RUN.
 
 Report: reports/phase03/windows_independent_validation.md
+
+## Validación de candidata v0.4 en Linux
+
+- PostgreSQL 17.12 y Python 3.12.14, ZIP v0.3_VALIDATED verificado y release idéntica antes/después, 37 huellas.
+- 21 pruebas históricas y 20 contractuales de Fase 04, adicionales de permisos, privacidad y exactitud, contraste independiente con CSV originales y 43 salidas analíticas byte a byte.
+- Snapshot restaurado y overlay comprobado en copia Git temporal, con conflicto, reintento y autocrlf=true.
+- Validación local Windows de Fase 04 pendiente. La revisión Windows de Fase 03 se conserva íntegra. [Pruebas](reports/phase04/test_report.md)
+
+
+## Independent Windows validation - 30/11/2026
+
+- Analytical controls: PASS 26/26.
+- Historical unit tests: PASS 21/21.
+- Independent PostgreSQL/CSV comparison: PASS.
+- Windows repeated execution: PASS 43/43 byte-identical.
+- Windows/Linux: 29 byte-identical outputs and 14 pixel-identical figures.
+- PostgreSQL logical fingerprints: PASS 37/37.
+- Historical evidence reproduction: PASS 19/19.
+- Phase 02 design validator: PASS.
+- Historical financial crosscheck: PASS.
+
+Report: reports/phase04/windows_independent_validation.md

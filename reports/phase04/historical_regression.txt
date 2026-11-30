@@ -1,0 +1,34 @@
+test_case_collision_is_rejected (test_audit.AuditTests.test_case_collision_is_rejected) ... ok
+test_city_normalization_is_for_diagnostics_and_preserves_source (test_audit.AuditTests.test_city_normalization_is_for_diagnostics_and_preserves_source) ... ok
+test_csv_retains_empty_spaces_leading_zeros_and_multiline (test_audit.AuditTests.test_csv_retains_empty_spaces_leading_zeros_and_multiline) ... ok
+test_extraction_preserves_bytes (test_audit.AuditTests.test_extraction_preserves_bytes) ... ok
+test_key_counts_exclude_incomplete_keys (test_audit.AuditTests.test_key_counts_exclude_incomplete_keys) ... ok
+test_money_conversion_uses_exact_cents_and_keeps_invalids_missing (test_audit.AuditTests.test_money_conversion_uses_exact_cents_and_keeps_invalids_missing) ... ok
+test_money_rollup_preserves_observed_population_and_missing_values (test_audit.AuditTests.test_money_rollup_preserves_observed_population_and_missing_values) ... ok
+test_unsafe_paths_are_rejected (test_audit.AuditTests.test_unsafe_paths_are_rejected) ... ok
+test_width_errors_report_physical_line (test_audit.AuditTests.test_width_errors_report_physical_line) ... ok
+test_baseline_rejects_original_backslash (test_phase02_zip.Phase02ZipTests.test_baseline_rejects_original_backslash) ... ok
+test_snapshot_rejects_original_backslash (test_phase02_zip.Phase02ZipTests.test_snapshot_rejects_original_backslash) ... ok
+test_source_rejects_original_backslash (test_phase02_zip.Phase02ZipTests.test_source_rejects_original_backslash) ... ok
+test_ancestor_and_case_collisions (test_phase03_source.SourceSafetyTests.test_ancestor_and_case_collisions) ... ok
+test_crc_detects_corruption (test_phase03_source.SourceSafetyTests.test_crc_detects_corruption) ... ok
+test_document_change_needs_approval_but_csv_changes_are_blocked (test_phase03_source.SourceSafetyTests.test_document_change_needs_approval_but_csv_changes_are_blocked) ... ok
+test_header_csv_width_and_logical_multiline_ordinals (test_phase03_source.SourceSafetyTests.test_header_csv_width_and_logical_multiline_ordinals) ... ok
+test_original_path_names (test_phase03_source.SourceSafetyTests.test_original_path_names) ... ok
+test_symlink_and_resource_limit (test_phase03_source.SourceSafetyTests.test_symlink_and_resource_limit) ... ok
+test_exact_types (test_phase03_source.TypingTests.test_exact_types) ... ok
+test_flags_keep_zero_and_distinguish_absence (test_phase03_source.TypingTests.test_flags_keep_zero_and_distinguish_absence) ... ok
+test_invalid_scale_offsets_and_domains (test_phase03_source.TypingTests.test_invalid_scale_offsets_and_domains) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.035s
+
+OK
+PASS schema: 11 source tables, 70 original columns, 41 objects, 171 mapped derived fields
+PASS references: 49 KPIs, 32 questions, 15 issues, 16 pages, 73 plan rows
+PASS diagrams: 6 source/SVG pairs
+PASS evidence and fixtures: 19 calendar candidates; 11 controlled checks; historical sums and buckets exact
+Independent CSV/Decimal: PASSED (reconciliation, fan-out totals and 99441 purchase and promise records)
+{"archive_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057", "crc": "VALIDATED", "tables": 11, "rows": 1559764, "columns": 70, "expected_rows": 1559764, "expected_columns": 70, "manifest_records": 16, "checks": 479, "relationships": 13, "required_tables_missing": [], "detected_checks": 118}
+Evidence invariants PASSED (11 tables, 70 columns, 479 checks)
+Byte-for-byte reproduction PASSED (19 evidence files)
