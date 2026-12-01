@@ -1,0 +1,20 @@
+{
+  "count_tolerance": 0,
+  "distance_max_error_km": 5.826450433232822e-13,
+  "distance_tolerance_km": 1e-07,
+  "geo_item_sample": 256,
+  "geo_sample_distances_valid": 255,
+  "geo_sample_references": 422,
+  "lines": 108967,
+  "money_tolerance_cent": 0,
+  "month_state_cells": 117,
+  "orders": 98292,
+  "privacy": "Only presence booleans from comment fields",
+  "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+  "review_mean_tolerance_points": "1e-12",
+  "reviews": 98082,
+  "scorecard_scenarios": 9,
+  "sellers": 2925,
+  "source_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+  "status": "PASS"
+}

@@ -49,3 +49,24 @@ although their binary hashes differ.
 Native Windows PostgreSQL and PowerShell remain untested.
 Local secret ACLs, Docker security-profile warning,
 privacy and public distribution review remain open.
+
+## Fase 05
+
+La hora de promesa y zona son desconocidas. Preparación es proxy, distancia geodésica y flete de transacción no permiten inferir ruta o coste. No respuesta, composición y dependencia impiden causalidad. Scorecard depende de mínimos y pesos, y resultados multi se conservan a nivel pedido. Falta revisión humana de comentarios. Windows de la candidata y autorización de difusión siguen pendientes. [Informe técnico](reports/phase05/technical_analysis.md)
+
+
+## Independent Phase 05 validation update
+
+The primary Windows Docker route passed technical validation.
+All 26 Phase 05 analytical outputs were reproduced.
+Seven figures have identical RGBA pixels across platforms,
+although their binary hashes differ.
+
+M05-Q03 real thematic analysis remains NOT_RUN.
+Human review, applied Cohen's Kappa and publication
+approval remain BLOCKED.
+
+P05-04 and P05-07 remain partial.
+Native Windows PostgreSQL and PowerShell remain untested.
+Local secret ACLs, Docker security-profile warning,
+privacy and public distribution review remain open.

@@ -1,0 +1,56 @@
+{
+  "status": "PARCIAL",
+  "criteria": [
+    {
+      "id": "P05-01",
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "id": "P05-02",
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "id": "P05-03",
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "id": "P05-04",
+      "status": "PARCIAL",
+      "reason": "M05-Q03: dos revisores, Kappa aplicado y permisos de difusión pendientes"
+    },
+    {
+      "id": "P05-05",
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "id": "P05-06",
+      "status": "PASS",
+      "reason": null
+    },
+    {
+      "id": "P05-07",
+      "status": "PARCIAL",
+      "reason": "M05-Q03: dos revisores, Kappa aplicado y permisos de difusión pendientes"
+    },
+    {
+      "id": "P05-08",
+      "status": "PASS",
+      "reason": null
+    }
+  ],
+  "intermediate_gate": "GO with sole protocol exception once this snapshot is verified and frozen",
+  "exception": "M05-Q03 only; no real thematic treatment, human review or export",
+  "critical_checks": [
+    "release_invariance.json",
+    "contract_tests.json",
+    "crosscheck.json",
+    "reproducibility.json",
+    "phase04_regression.json",
+    "historical_regression.txt",
+    "integration_checks.txt"
+  ]
+}

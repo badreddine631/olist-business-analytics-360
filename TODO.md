@@ -43,3 +43,19 @@
 - Retain native Windows and PowerShell routes as untested.
 - Review privacy, publication rights and analytical assumptions.
 - Begin Phase 05 only after explicit authorization.
+
+## Tras candidata v0.5
+
+Auditar ruta Windows y registrar aprobación por separado. Revisar ACL y privacidad. Si el propietario autoriza tematización, designar dos revisores y conservar muestras solo en sala privada local. La Fase 06 parte de v0.5 congelada tras pasar la puerta del protocolo, y su integración posterior requiere reconciliar las correcciones reales de v0.5_VALIDATED. Fase 07 pendiente de nueva autorización.
+
+
+## Remaining tasks after independent Phase 05 validation
+
+- Publish validated v0.5 and export its snapshot.
+- Reconcile v0.6 using the three-way integration procedure.
+- Perform restricted thematic analysis when authorized.
+- Complete review by two human reviewers and applied Kappa.
+- Review publication approval, privacy and licensing.
+- Review local secret ACLs and Docker security-profile warning.
+- Retain native Windows and PowerShell routes as untested.
+- Do not begin Phase 07 without explicit authorization.

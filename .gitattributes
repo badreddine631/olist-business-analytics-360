@@ -33,3 +33,8 @@ docs/phase03/PHASE02_VALIDATED_SNAPSHOT_MANIFEST.sha256 -text
 # Preserve the owner supplied Phase 04 instructions and archived Phase 03 manifest.
 docs/phase04/WORK_EXECUTION_04.md -text
 docs/phase04/PHASE03_VALIDATED_SNAPSHOT_MANIFEST.sha256 -text
+
+# Preserve the Phase 05 instructions and validated baseline by exact bytes.
+docs/phase05/WORK_EXECUTION_05.md -text
+docs/phase05/WORK_EXECUTION_05_06.md -text
+docs/phase05/PHASE04_VALIDATED_SNAPSHOT_MANIFEST.sha256 -text

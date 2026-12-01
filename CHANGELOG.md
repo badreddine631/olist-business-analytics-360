@@ -58,3 +58,21 @@
 - Reproduced 43 analytical outputs across repeated executions.
 - Verified 37 database fingerprints and 19 historical evidence files.
 - No implementation changes required.
+
+## v0.5 candidata · 30/11/2026
+
+- M04–M06 sobre la v0.4_VALIDATED y su validación independiente íntegra. 13 extensiones de KPI y cinco KPI reutilizados.
+- Capa SQL/Python para tiempos, promesa, distancia/flete, cobertura de reseñas y scorecard monovendedor. 17 tablas y 7 figuras.
+- Helpers privados sin IO y protocolo de revisión humana. Tematización real no ejecutada.
+- Contraste CSV, pruebas, documentación separada y snapshot reproducible. [Informe](reports/phase05/technical_analysis.md)
+
+
+## v0.5 - Independent Windows validation
+
+- Validated M04, M05 quantitative analysis and M06.
+- Passed 26 analytical controls and 21 historical unit tests.
+- Independent PostgreSQL/CSV comparison passed.
+- Reproduced 26 Phase 05 and 43 Phase 04 analytical outputs.
+- Verified 37 database fingerprints and 19 historical evidence files.
+- No implementation changes required.
+- M05-Q03 remains pending under the approved exception.

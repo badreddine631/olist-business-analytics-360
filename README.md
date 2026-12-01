@@ -2,6 +2,14 @@
 
 An independent portfolio project on historical Brazilian e-commerce and B2B lead data published by Olist. Candidate **v0.4** adds sales, customer and product analytics on the owner-validated v0.3 PostgreSQL snapshot. The historical phase instructions and Windows Docker verification remain part of the repository. [PROJECT_MASTER.md](PROJECT_MASTER.md) is the original specification. [PROJECT_STATUS.md](PROJECT_STATUS.md) records phase acceptance.
 
+## Phase 05 analytics
+
+Candidate **v0.5** builds logistics, customer experience and seller performance on the owner-validated v0.4 snapshot. One read-only PostgreSQL release supports separate order, item and review grains. The report includes comparable promise rates, delivery stages, distance coverage, review response and an explainable monovendor scorecard. Comment topic review is pending owner authorization and two human reviewers.
+
+- [Executive findings](reports/phase05/executive_report.md)
+- [Local reproduction](docs/phase05/LOCAL_RUN.md) · [Integration](docs/phase05/INTEGRATION.md)
+- [Tests and gate evidence](reports/phase05/test_report.md) · [Learning guide](reports/phase05/learning_guide.md)
+
 ## Phase 04 analytics
 
 The three implemented modules share one read-only PostgreSQL snapshot. The fixed report produces comparable monthly sales, an exact volume–mix–price bridge, recurring customer and RFM analysis with censored cohorts, and product ABC, price and basket evidence. Results describe the 2017–2018 sample.

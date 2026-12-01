@@ -79,3 +79,25 @@ Report: reports/phase03/windows_independent_validation.md
 - Historical financial crosscheck: PASS.
 
 Report: reports/phase04/windows_independent_validation.md
+
+## Fase 05
+
+Verificación de 255 archivos v0.4_VALIDATED, release histórica en PostgreSQL 17.12, reejecución de Fase 04 y regresión 01–03. 26 controles en esta fase, contraste completo por cabecera/reseña/línea/vendedor y muestra geográfica, 26 salidas reproducibles. Temas, dos revisores y Kappa de comentarios continúan pendientes. [Pruebas](reports/phase05/test_report.md)
+
+
+## Independent Windows validation - 01/12/2026
+
+- Analytical controls: PASS 26/26.
+- Historical unit tests: PASS 21/21.
+- Independent PostgreSQL/CSV comparison: PASS.
+- Windows repeated execution: PASS 26/26 byte-identical.
+- Windows/Linux: 19 byte-identical outputs and 7 pixel-identical figures.
+- Phase 04 regression: PASS 43/43.
+- PostgreSQL logical fingerprints: PASS 37/37.
+- Historical evidence reproduction: PASS 19/19.
+- Phase 02 design validator: PASS.
+- Historical financial crosscheck: PASS.
+- M05-Q03 real thematic analysis: NOT_RUN.
+- Human review, applied Kappa and publication approval: BLOCKED.
+
+Report: reports/phase05/windows_independent_validation.md

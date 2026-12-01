@@ -1,0 +1,263 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "path": "figures/m01_concentration.png",
+      "first_sha256": "e1ae5a64ccf232a6ceb7db90ea4e70a36a7702b8fa59e50a1c3a1b739a77dc90",
+      "second_sha256": "e1ae5a64ccf232a6ceb7db90ea4e70a36a7702b8fa59e50a1c3a1b739a77dc90",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m01_decomposition_mom.png",
+      "first_sha256": "d6add1dbc8c14cef07a7be6fc7361d080ce95a8b65364b6c38841ba87a298340",
+      "second_sha256": "d6add1dbc8c14cef07a7be6fc7361d080ce95a8b65364b6c38841ba87a298340",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m01_decomposition_yoy.png",
+      "first_sha256": "100880954d63217e8f22b8e79f764c79b96ec1b139c6f02a1c54a146b3af7269",
+      "second_sha256": "100880954d63217e8f22b8e79f764c79b96ec1b139c6f02a1c54a146b3af7269",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m01_gmv.png",
+      "first_sha256": "fcfe7f3d5b5e6cbd1662443ffb906939445aad958449197c1a42e90eea50bb47",
+      "second_sha256": "fcfe7f3d5b5e6cbd1662443ffb906939445aad958449197c1a42e90eea50bb47",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m01_orders.png",
+      "first_sha256": "6da91a608d7a1e23c9768d530d39e5b01513c70b26085cf8ae30bc719c91c9e0",
+      "second_sha256": "6da91a608d7a1e23c9768d530d39e5b01513c70b26085cf8ae30bc719c91c9e0",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m01_uf.png",
+      "first_sha256": "37d3ff60672ddb5486d93bbe0934069d1b02b4a5742347bf50bd8639582112ca",
+      "second_sha256": "37d3ff60672ddb5486d93bbe0934069d1b02b4a5742347bf50bd8639582112ca",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m02_cohort_curves.png",
+      "first_sha256": "05a1168bdf38d80b0cf3c16bb9e908ec5d1c4bfc39377ab56fc50eb41d25eabe",
+      "second_sha256": "05a1168bdf38d80b0cf3c16bb9e908ec5d1c4bfc39377ab56fc50eb41d25eabe",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m02_cohorts.png",
+      "first_sha256": "20e62247b89c6c273c6b7c5f98e2e278753646abd8670f62350649f60e3ef1ac",
+      "second_sha256": "20e62247b89c6c273c6b7c5f98e2e278753646abd8670f62350649f60e3ef1ac",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m02_rfm.png",
+      "first_sha256": "cc917e4b2ec9fb8cc8e0adef8f043fb6f3ca97827fd7261edad5697f6a895441",
+      "second_sha256": "cc917e4b2ec9fb8cc8e0adef8f043fb6f3ca97827fd7261edad5697f6a895441",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m02_spend.png",
+      "first_sha256": "3cab6d38dec07d710b8490cf96d1a4b92c45b422f5de629e32aecae0470ee4db",
+      "second_sha256": "3cab6d38dec07d710b8490cf96d1a4b92c45b422f5de629e32aecae0470ee4db",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m03_baskets.png",
+      "first_sha256": "10465cb41438cb74a4e994ebef4a09fda2af976de043e143a784319c2ad5829e",
+      "second_sha256": "10465cb41438cb74a4e994ebef4a09fda2af976de043e143a784319c2ad5829e",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m03_pareto.png",
+      "first_sha256": "2ef83a3c9a2ce1ef177db8fec2f32f0e1496cb35f3ddd79090a002377e518274",
+      "second_sha256": "2ef83a3c9a2ce1ef177db8fec2f32f0e1496cb35f3ddd79090a002377e518274",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m03_prices.png",
+      "first_sha256": "8c5676440850374ec9d4e2721be71adac51116f5d86f6a1c992f7e0b78dd8611",
+      "second_sha256": "8c5676440850374ec9d4e2721be71adac51116f5d86f6a1c992f7e0b78dd8611",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m03_volume_value.png",
+      "first_sha256": "37b70fa56ee591b22ebc6e83985a034343c1d25e0cde0267cf8f604ca17df704",
+      "second_sha256": "37b70fa56ee591b22ebc6e83985a034343c1d25e0cde0267cf8f604ca17df704",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "metrics.json",
+      "first_sha256": "dedb8ea66246cf271b356c59161cadaf1ec92042f7003c6b9906c1c994d76b93",
+      "second_sha256": "dedb8ea66246cf271b356c59161cadaf1ec92042f7003c6b9906c1c994d76b93",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "run_context.json",
+      "first_sha256": "b46ef164140e22971135c3845e3ba71fc19e88d3d46fe490f95ec88040edf842",
+      "second_sha256": "b46ef164140e22971135c3845e3ba71fc19e88d3d46fe490f95ec88040edf842",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/basket_anonymous_diagnostics.csv",
+      "first_sha256": "33b8c508cd914dd3664afe1da98b1cc3a874507a5d4a8b02e235745d2a5604aa",
+      "second_sha256": "33b8c508cd914dd3664afe1da98b1cc3a874507a5d4a8b02e235745d2a5604aa",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/basket_distribution.csv",
+      "first_sha256": "b44e14c78e69cd30f4911925133baa54b2e0736b4eedeed430b155c38f29f7bc",
+      "second_sha256": "b44e14c78e69cd30f4911925133baa54b2e0736b4eedeed430b155c38f29f7bc",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/basket_summary.csv",
+      "first_sha256": "0731397c548cc6f2afe661b0f6c41acd5030ed79ae99e6c487a289e75f484694",
+      "second_sha256": "0731397c548cc6f2afe661b0f6c41acd5030ed79ae99e6c487a289e75f484694",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/category_concentration.csv",
+      "first_sha256": "4189cc1cebb866f8e2ecfb54776dd22d86a3b76418b172286a52ad4ac9bcf323",
+      "second_sha256": "4189cc1cebb866f8e2ecfb54776dd22d86a3b76418b172286a52ad4ac9bcf323",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/category_coverage.csv",
+      "first_sha256": "924495a80493d0369bd2fd4becab6122e74779305e0b884047bc5c41556200ff",
+      "second_sha256": "924495a80493d0369bd2fd4becab6122e74779305e0b884047bc5c41556200ff",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/cohort_curves.csv",
+      "first_sha256": "00e055aea2dfa67c94a6838a58e996fc3912648e553a1036bdfcd72b3eeda36d",
+      "second_sha256": "00e055aea2dfa67c94a6838a58e996fc3912648e553a1036bdfcd72b3eeda36d",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/cohorts.csv",
+      "first_sha256": "d6cfa728920508249f09211bcff186547c89434cc95dc4543108f5b484563d1a",
+      "second_sha256": "d6cfa728920508249f09211bcff186547c89434cc95dc4543108f5b484563d1a",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/concentration.csv",
+      "first_sha256": "29bee21408496dffa995506a7a7916cde08fcb3cd5af2f419ce9d45e0312e4a2",
+      "second_sha256": "29bee21408496dffa995506a7a7916cde08fcb3cd5af2f419ce9d45e0312e4a2",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/coverage_sensitivity.csv",
+      "first_sha256": "aca41b062cce4b6ed49bb58397d49b7c75f25a51636af5fb6e2001710829105d",
+      "second_sha256": "aca41b062cce4b6ed49bb58397d49b7c75f25a51636af5fb6e2001710829105d",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/customer_uf.csv",
+      "first_sha256": "ad5c1404a664d30ed12b48a56551264aaa91f619e8b5b2fc86641b549cb9f1f2",
+      "second_sha256": "ad5c1404a664d30ed12b48a56551264aaa91f619e8b5b2fc86641b549cb9f1f2",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/customer_windows.csv",
+      "first_sha256": "dcaf13dba4ba2a0e2e69ab9c78e32dd154bb3d76282540bed6549d83a6da9957",
+      "second_sha256": "dcaf13dba4ba2a0e2e69ab9c78e32dd154bb3d76282540bed6549d83a6da9957",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/decomposition.csv",
+      "first_sha256": "74bacd21559e6a1d15e687a0b7656d34c3d9198991b4cc1dd0521079d3752d37",
+      "second_sha256": "74bacd21559e6a1d15e687a0b7656d34c3d9198991b4cc1dd0521079d3752d37",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/decomposition_categories.csv",
+      "first_sha256": "e00138fe5f278d23400ae5efd5f46e989f3f2f84b7934a17da454460a2ec2829",
+      "second_sha256": "e00138fe5f278d23400ae5efd5f46e989f3f2f84b7934a17da454460a2ec2829",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/frequency.csv",
+      "first_sha256": "382e5994b7bd1de0f8d8a9114028cc5cebafef1c21542094eb0b08c28a8b79f9",
+      "second_sha256": "382e5994b7bd1de0f8d8a9114028cc5cebafef1c21542094eb0b08c28a8b79f9",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/price_comparisons.csv",
+      "first_sha256": "3840020ebd43bed51431d670b55baea802cd7f1182f85e466f1200405fee9b83",
+      "second_sha256": "3840020ebd43bed51431d670b55baea802cd7f1182f85e466f1200405fee9b83",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/price_trend.csv",
+      "first_sha256": "3f1eaaed763f61ad003490a6c77ebdf749cfd948b62654ffcb69d2f8b93190a9",
+      "second_sha256": "3f1eaaed763f61ad003490a6c77ebdf749cfd948b62654ffcb69d2f8b93190a9",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/product_abc.csv",
+      "first_sha256": "957cdf2c71e67a466318682bd6ea2dbbe5a4dc9fac34cbd334d9dc00c677fa12",
+      "second_sha256": "957cdf2c71e67a466318682bd6ea2dbbe5a4dc9fac34cbd334d9dc00c677fa12",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/product_dispersion.csv",
+      "first_sha256": "cdf0500a933786bd862ed7be48993401db6764f3800c5d5f82ea024c88bfa01f",
+      "second_sha256": "cdf0500a933786bd862ed7be48993401db6764f3800c5d5f82ea024c88bfa01f",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/product_pareto.csv",
+      "first_sha256": "ef2c7529fb39608719064576b1cb2c1afdfa6ca612e91bd1f476ed0f45ceee65",
+      "second_sha256": "ef2c7529fb39608719064576b1cb2c1afdfa6ca612e91bd1f476ed0f45ceee65",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/rfm_segments.csv",
+      "first_sha256": "fb2d4f6bee000e39823f9976cad3b93a99393b2bd9f2a790d9e70a21c3d9664d",
+      "second_sha256": "fb2d4f6bee000e39823f9976cad3b93a99393b2bd9f2a790d9e70a21c3d9664d",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/rfm_transitions.csv",
+      "first_sha256": "b7ea79d374a58e9895a7bb7e06ae4ee42775358b2c7ac3be55bdb4921a5c53ae",
+      "second_sha256": "b7ea79d374a58e9895a7bb7e06ae4ee42775358b2c7ac3be55bdb4921a5c53ae",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/sales_month.csv",
+      "first_sha256": "ea1103c3e875a1e056ee4a2523b895a35307fcbfe36e08e7f002c49e9453cf13",
+      "second_sha256": "ea1103c3e875a1e056ee4a2523b895a35307fcbfe36e08e7f002c49e9453cf13",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/sales_scopes.csv",
+      "first_sha256": "99f528486976b8c37995566824a7ba8d4eb0efeaf58ffc7eafa1ed5584d4307e",
+      "second_sha256": "99f528486976b8c37995566824a7ba8d4eb0efeaf58ffc7eafa1ed5584d4307e",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/sales_status.csv",
+      "first_sha256": "4dca9cdddb6c343bada443bf521471a5fbd9420c0fa1fc9b0fe65736b008ecf3",
+      "second_sha256": "4dca9cdddb6c343bada443bf521471a5fbd9420c0fa1fc9b0fe65736b008ecf3",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/spend_concentration.csv",
+      "first_sha256": "aefb6a540f0cd2e21a8a05234ae6ee72cc68d8345809df42f2da7a1c1deb8524",
+      "second_sha256": "aefb6a540f0cd2e21a8a05234ae6ee72cc68d8345809df42f2da7a1c1deb8524",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/spending.csv",
+      "first_sha256": "37d11c5fd31f58ee68cc71c6c005fcadc63c64175b9cb05212ca2ba0ce4afed3",
+      "second_sha256": "37d11c5fd31f58ee68cc71c6c005fcadc63c64175b9cb05212ca2ba0ce4afed3",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/territories.csv",
+      "first_sha256": "0b0a8b7abede1454cf17c304cdc76317c54d7874c244431040494984e9986175",
+      "second_sha256": "0b0a8b7abede1454cf17c304cdc76317c54d7874c244431040494984e9986175",
+      "result": "bytes_identical"
+    }
+  ]
+}

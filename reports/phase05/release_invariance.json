@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "baseline_sha256": "99dbf7862c984bcd4c9d58d1d41be54c9de068427e9179db97ee581959ce0702",
+  "baseline_count": 255,
+  "historical_fingerprints": 37,
+  "exact_before_after_baseline_sha256": "4a5957d2723ca7e36ff9487cbdf1bb2c81a15b9f65435528de3720b5368378ad",
+  "source_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+  "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+  "objects": {
+    "core": 14,
+    "mart": 13,
+    "ops": 3,
+    "stg": 11
+  },
+  "money": {
+    "buckets": {
+      "exact": 98089,
+      "one_cent": 273,
+      "only_items": 1,
+      "only_payments": 775,
+      "outside_one_cent": 303
+    },
+    "item_brl": "15843409.78",
+    "orders": 98665,
+    "payment_brl": "15846280.17",
+    "period_state_partitions": 110
+  },
+  "source_members": 15,
+  "document_differences": []
+}

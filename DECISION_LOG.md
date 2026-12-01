@@ -76,3 +76,23 @@
 ## Independent Phase 04 decisions
 
 - D47: Accept exact pixel equivalence for graphical cross-platform reproduction. Maintain strict byte-for-byte comparison for non-graphical outputs and preserve original historical artifacts.
+
+## Fase 05
+
+| ID | Decisión | Justificación y alternativa |
+|---|---|---|
+| D48 | Proyectar mart.order_fact, mart.item, mart.review y mart.geo_coverage en una transacción. | El mart ya implementa TR-09 y TR-11 por grano. Un join crudo multiplicaría pagos y reseñas. Se controla cobertura por fase y ninguna reescritura productiva. |
+| D49 | Usar civil por defecto, timestamp solo sobre intersección, y no sumar medianas. | La promesa en medianoche altera 1.290 clasificaciones observadas. No se conoce el reloj real de promesa. |
+| D50 | Franjas de distancia fijas con desconocido y cero separados, y tiempo solo mono. | Imputar CEP o duplicar días de pedidos multi escondería selección y variaría denominadores. Sensibilidad de franjas en tablas. |
+| D51 | Usar dos mínimos propios y nueve escenarios de scorecard. | Un mínimo por ítems o reconocer la reseña a todos los vendedores diluye el contrato. Las bandas son descriptivas y no ranking público. |
+| D52 | Aislar el protocolo de reseñas, publicar solo booleanos y usar excepción de continuidad. | Dos revisores y privacidad no están validados. No se normalizaron ni tokenizaron comentarios reales para análisis temático. |
+
+
+## Independent Phase 05 decisions
+
+- Reuse D47 for exact graphical pixel equivalence.
+- Preserve all original analytical evidence.
+- Accept the approved M05-Q03 exception without declaring
+  human review or thematic analysis completed.
+- Preserve the frozen v0.5 candidate for three-way integration.
+- Keep v0.5 and v0.6 commits and tags separate.

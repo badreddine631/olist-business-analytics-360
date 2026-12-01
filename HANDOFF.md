@@ -54,3 +54,30 @@ No implementation changes were required.
 PostgreSQL host port: 15432.
 Analytical login: olist_phase04.
 Credentials and local configuration remain outside Git.
+
+## Traspaso de Fase 05
+
+Entrada v0.4_VALIDATED commit `2283e38d0920616a421803bcf3c305ec29780031`. Estado del propietario de v0.4 confirmado y conservado. M04–M06 completos en cálculo numérico y contraste; M05-Q03 queda con protocolo, marcas y revisión humana pendiente. La puerta intermedia está descrita en el [protocolo común](docs/phase05/WORK_EXECUTION_05_06.md). Tras congelar bytes y SHA de v0.5, Fase 06 puede continuar bajo la excepción específica. [Integración](docs/phase05/INTEGRATION.md) · [Windows](docs/phase05/LOCAL_RUN.md) · [Informe](reports/phase05/test_report.md)
+
+
+## Owner validation - Phase 05
+
+Preserve the exact frozen Work v0.5 candidate ZIP.
+Use the owner's v0.5_VALIDATED as the accepted local baseline.
+
+Phase 06 must be integrated using the three-way procedure:
+frozen v0.5, owner v0.5_VALIDATED and candidate v0.6.
+
+Preserve all independent audit documentation and evidence.
+Do not overwrite owner contributions.
+
+Windows validation: 26 analytical controls, 21 historical
+unit tests, 69 analytical outputs across Phases 04 and 05,
+37 database fingerprints and 19 historical evidence files.
+
+No implementation changes were required.
+M05-Q03 remains pending under the approved exception.
+
+PostgreSQL host port: 15432.
+Analytical login: olist_phase04.
+Credentials and local configuration remain outside Git.

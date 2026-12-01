@@ -1,0 +1,73 @@
+{
+  "configuration": {
+    "distance_edges_km": [
+      0,
+      50,
+      200,
+      500,
+      1000,
+      2000
+    ],
+    "distance_sensitivity_edges_km": [
+      0,
+      100,
+      300,
+      750,
+      1500,
+      3000
+    ],
+    "late_weights_percent": [
+      30,
+      50,
+      70
+    ],
+    "main_minimum": 30,
+    "main_weight_percent": 50,
+    "metric_version": "05.1",
+    "min_contributors": 10,
+    "min_stat_per_arm": 30,
+    "scorecard_minima": [
+      20,
+      30,
+      50
+    ],
+    "seller_unit_sensitivity": [
+      20,
+      200
+    ],
+    "seller_unit_thresholds": [
+      10,
+      100
+    ]
+  },
+  "database_snapshot": "REPEATABLE READ READ ONLY",
+  "emitted_rows": {
+    "distance": 89,
+    "distance_mono_delivery": 8,
+    "geo_coverage": 52,
+    "logistics": 232,
+    "promise": 58,
+    "review_gap": 79,
+    "review_orders": 50,
+    "review_rows": 47,
+    "review_states": 8,
+    "scorecard": 9,
+    "scorecard_bands": 9,
+    "seller_concentration": 8,
+    "seller_header_diagnostic": 3,
+    "seller_scale": 6,
+    "seller_segments": 115,
+    "seller_summary": 1,
+    "seller_type": 3
+  },
+  "historical_phase04_api": "preserved",
+  "human_review": "BLOCKED",
+  "postgresql_version_num": 170012,
+  "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+  "restricted_comment_work": "NOT_RUN",
+  "source_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+  "window": {
+    "end_exclusive": "2018-09-01",
+    "start": "2017-02-01"
+  }
+}

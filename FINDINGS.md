@@ -31,3 +31,7 @@
 ## Hallazgos Fase 04
 
 Nueve preguntas respondidas para M01–M03. En agosto de 2018 los pedidos crecieron frente a julio mientras GMV bajó. En CO-01, repetición observada 2.741/92.416 y dos pares de producto superan mínimos con soporte inferior a 0,036%. El análisis conserva denominadores, sensibilidades y límites de inferencia. [Registro de hallazgos](reports/phase04/findings.csv) · [Informe ejecutivo](reports/phase04/executive_report.md)
+
+## Fase 05
+
+Tránsito p90 454,30 h; retraso civil 6,82% y hora 8,17% en el mismo D. Brecha de reseñas −2,02 puntos entre respondentes. 609 vendedores alcanzan ambos mínimos del scorecard base. Temas N/D por privacidad/revisión humana. [Hallazgos](reports/phase05/findings.csv)

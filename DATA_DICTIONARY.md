@@ -173,3 +173,7 @@ La [inspección del catálogo real](reports/phase03/database_columns.csv) verifi
 | metric_version, release_key | Evidencia | Semántica 04.1 e identidad de la base aprobada. |
 
 [Metodología](docs/phase04/METHODOLOGY.md) · [Mapa KPI](docs/phase04/METRIC_IMPLEMENTATION.md)
+
+## Métricas derivadas de Fase 05
+
+`candidate`, `valid`, `missing`, `inverted`, `zero` describen estado por tramo. Los campos `joint`, `joint_late_day`, `joint_late_hour` representan denominador común y dos numeradores. `review_rows` cuenta hechos reseña, `with_review` cabeceras D con al menos uno y `score_valid` depende del grano. `associated_orders` es un total DISTINCT en el filtro activo. `mono`, `review_n`, `promised_n` son medidas privadas de perfil individual y sus distribuciones públicas requieren umbral. `distance_quality` distingue concordancia y disponibilidad. [Metodología](docs/phase05/METHODOLOGY.md)

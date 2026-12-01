@@ -708,3 +708,7 @@ Preparadas y verificadas las vistas base de los contratos de fase 02. Las reconc
 ## Implementación Fase 04
 
 La versión semántica 04.1 implementa KPI-01, 02, 04, 06, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 44 y 48. El catálogo de 49 ID conserva los contratos. KPI-44 proporciona N/D motivado y KPI-12/48 conservan su carácter de proxy. KPI-03 queda como control de filtro incompatible en esta fase. [Detalle](docs/phase04/METRIC_IMPLEMENTATION.md) · [Resultados con metadatos](reports/phase04/metrics.json)
+
+## Implementación de logística, experiencia y vendedores
+
+Versión 05.1 añade KPI-05, 08, 24, 25, 26, 27, 28, 31, 32, 35, 36, 47, 49. Cinco KPI históricos se reutilizan. Se preserva la acepción de retraso en KPI-47 y el carácter proxy. [Contratos](docs/phase05/METRIC_IMPLEMENTATION.md)

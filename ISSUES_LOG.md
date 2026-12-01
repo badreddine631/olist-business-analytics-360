@@ -73,3 +73,22 @@ Implementación y riesgos residuales de I01–I15 en [ISSUE_IMPLEMENTATION.md](d
 | ID | Issue | Status |
 |---|---|---|
 | I31 | Different PNG binary hashes between Windows and Linux | All 14 figures have identical RGBA pixels; exact encoding cause unverified |
+
+## Fase 05
+
+| ID | Incidencia | Estado y evidencia |
+|---|---|---|
+| I32 | Dos adjuntos aportaron el mismo documento 05. | Cerrado por hashes idénticos y recuperación de WORK_EXECUTION_06.md de su referencia de origen. Se contrastó encabezado y protocolo. |
+| I33 | El runtime restaurado requiere puerto 55439, loopback y base aislada olist_phase03. | Cerrado en Linux corrigiendo argv y nombre de base. El puerto local Windows sigue 15432. |
+| I34 | Alias de fixture de contrato SQL colisionó en la sustitución inicial. | Cerrado con alias explícitos y reejecución de 26 controles. |
+| I35 | Revisión temática humana y aprobación de difusión ausentes. | BLOCKED, excepción de continuidad prevista. Helpers puros, protocolo y hoja vacía. [Protocolo](docs/phase05/COMMENTS_PROTOCOL.md) |
+
+
+## Independent Windows review - Phase 05
+
+- No new implementation defects detected.
+- Seven Phase 05 PNG files differ in binary encoding
+  across platforms but have identical RGBA pixels.
+- Exact encoding cause remains unverified.
+- Existing M05-Q03 review and publication restrictions remain open.
+- Local secret ACL and Docker security-profile review remain pending.

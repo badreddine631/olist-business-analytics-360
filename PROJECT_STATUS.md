@@ -78,7 +78,7 @@ Phase 04 requires explicit authorization.
 
 This section supersedes earlier pending Windows validation states.
 
-## Fase 04 · ejecución de la candidata v0.4
+## Fase 04 · ejecución histórica de la candidata v0.4
 
 La validación independiente de v0.3 y su publicación privada sustituyen los estados pendientes anteriores. Se autorizaron M01–M03. La Fase 05 requiere nueva autorización.
 
@@ -107,3 +107,20 @@ Technical validation completed. Git publication pending.
 Phase 05 requires explicit authorization.
 
 This section supersedes earlier pending Windows validation states.
+
+## Fase 05 · candidata v0.5
+
+El propietario publicó v0.4 tras su validación de Windows Docker/WSL 2. La Fase 05 utiliza solo esa base y certifica localmente M04, M05 no textual y M06. P05-01/02/03/05/06/08 PASS, P05-04 y P05-07 PARCIAL por M05-Q03. La autorización conjunta está condicionada a la puerta intermedia y a una v0.5 congelada. El propietario conserva aprobación, commit y etiqueta de cada versión. [Aceptación](reports/phase05/acceptance.json)
+
+
+## Independent Phase 05 validation
+
+P05-01/02/03/05/06/08: PASS.
+P05-04 and P05-07: PARCIAL due to M05-Q03.
+M04, M05 quantitative analysis and M06 reproduced.
+No detected changes to verified database content.
+No implementation corrections required.
+Windows Docker technical validation completed.
+Git publication and validated snapshot export pending.
+Phase 06 may proceed under the approved joint protocol
+after independent v0.5 publication and reconciliation.

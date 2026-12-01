@@ -1,0 +1,13 @@
+{
+  "metric_version": "05.1",
+  "distance_edges_km": [0, 50, 200, 500, 1000, 2000],
+  "distance_sensitivity_edges_km": [0, 100, 300, 750, 1500, 3000],
+  "scorecard_minima": [20, 30, 50],
+  "late_weights_percent": [30, 50, 70],
+  "main_weight_percent": 50,
+  "main_minimum": 30,
+  "min_contributors": 10,
+  "min_stat_per_arm": 30,
+  "seller_unit_thresholds": [10, 100],
+  "seller_unit_sensitivity": [20, 200]
+}

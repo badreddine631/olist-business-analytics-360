@@ -1,0 +1,7 @@
+scope,label,contributors,sellers,items,gmv,active_months_p50,active_months_p90,privacy_state
+primary,large,233,233,68073,7000332.05,16.0,19.0,reported
+primary,medium,1100,1100,35273,5029061.53,7.0,14.0,reported
+primary,small,1592,1592,5621,1039835.19,2.0,4.0,reported
+sensitivity,large,98,98,49018,5050238.37,17.0,19.0,reported
+sensitivity,medium,775,775,48119,5890602.81,11.0,17.0,reported
+sensitivity,small,2052,2052,11830,2128387.59,2.0,6.0,reported

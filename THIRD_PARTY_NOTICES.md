@@ -32,3 +32,7 @@ Procesamiento real local con credenciales separadas y dos vistas de consumo rest
 ## Uso en Fase 04
 
 Las figuras se generan en Matplotlib y NumPy a partir del modelo local. Versiones y dependencias están fijadas en [requirements-phase04.txt](requirements-phase04.txt). El análisis utiliza el dataset público de Olist sin redistribuir los originales y conserva la atribución histórica CC BY-NC-SA 4.0. La entrega es privada. Antes de cualquier publicación, verificar licencias, atribución, datos derivados y privacidad. El trabajo es independiente de Olist.
+
+## Fase 05
+
+Mismas fuentes Olist y licencia CC BY-NC-SA 4.0, runtime fijado y dependencias de visualización heredadas. Se conserva el acceso privado, con exclusión de texto y coordenadas de la entrega. Stopwords portugués constituyen una lista corta definida para el proyecto. Una publicación requiere revisión de datos derivados, derechos, privacidad y propósito.
