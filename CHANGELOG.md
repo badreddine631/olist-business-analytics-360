@@ -76,3 +76,27 @@
 - Verified 37 database fingerprints and 19 historical evidence files.
 - No implementation changes required.
 - M05-Q03 remains pending under the approved exception.
+
+## v0.6 candidata · 30/11/2026
+
+- M07–M09 sobre v0.5 congelada. Conversión observada por horizonte y perfil de contacto, seguimiento postacuerdo, censura y actividad territorial por lado.
+- Capa de 14 KPI asociados, ocho nuevos y seis reutilizados; tres N/D de fuente externa. Reconstrucción de referencias CEP en memoria, sensibilidad de ciudad/UF, umbral, mediana y piloto de medoide.
+- 12 tablas, ocho figuras con tres mapas administrativos, contraste CSV, tres vías para futuras correcciones del propietario y documentación independiente. [Informe](reports/phase06/technical_analysis.md)
+
+
+## Phase 06 - Independent owner validation (2026-12-02)
+
+- Completed three-way reconciliation against v0.5_VALIDATED.
+- Preserved the independent Phase 05 validation report.
+- Executed M07, M08 and M09 successfully on Windows.
+- Passed 22 Phase 06 analytical checks and 21 historical unit tests.
+- Passed the independent CSV/PostgreSQL crosscheck.
+- Reproduced all 22 outputs byte for byte on Windows.
+- Preserved all 37 PostgreSQL logical fingerprints.
+- Preserved all 19 historical non-graphical evidence files.
+- Registered I40 and D59 for residual cross-platform precision.
+- Owner approved the limited numerical exception.
+- Added the independent validation report and three supporting
+  evidence files under reports/phase06/.
+- No source code corrections were required.
+- Final Git publication and validated export remain pending.

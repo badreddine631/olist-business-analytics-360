@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "historical_fingerprints": 37,
+  "exact_logical_sha256": "4a5957d2723ca7e36ff9487cbdf1bb2c81a15b9f65435528de3720b5368378ad",
+  "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+  "rules": "03.1",
+  "money": {
+    "buckets": {
+      "exact": 98089,
+      "one_cent": 273,
+      "only_items": 1,
+      "only_payments": 775,
+      "outside_one_cent": 303
+    },
+    "item_brl": "15843409.78",
+    "orders": 98665,
+    "payment_brl": "15846280.17",
+    "period_state_partitions": 110
+  },
+  "objects": {
+    "core": 14,
+    "mart": 13,
+    "ops": 3,
+    "stg": 11
+  },
+  "source_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+  "phase05_frozen_sha256": "cf7027c62b1f46a69434bcc8951fbc82b645bc9357397b6808886431254e27ec",
+  "source_members": 15,
+  "document_differences": []
+}

@@ -1,0 +1,22 @@
+{
+  "cent_tolerance": 0,
+  "count_tolerance": 0,
+  "deals": 842,
+  "followup_agreement_windows": 10104,
+  "geographic_coverage_cells": 50,
+  "geographic_distance_tolerance_km": 1e-07,
+  "geographic_item_sample": 512,
+  "geographic_max_error_km": 9.094947017729282e-13,
+  "geographic_records": 102536,
+  "geographic_reference_prefixes": 19015,
+  "geographic_sample_valid": 507,
+  "independent_medoid_sample": 49,
+  "lead_records": 8000,
+  "lead_scope_tests": 1620,
+  "link_present": 380,
+  "offset_absolute_days_tolerance": "1e-13",
+  "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+  "source_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+  "status": "PASS",
+  "territorial_cells": 50
+}

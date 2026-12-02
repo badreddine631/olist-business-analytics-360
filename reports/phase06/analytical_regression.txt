@@ -1,0 +1,8 @@
+Phase 04 generated 27 aggregate tables in 27.905s
+PASS 20 contractual + 6 additional assertions
+Independent PostgreSQL/CSV comparison PASS in 23.509s
+PASS 43
+Phase 05: 17 aggregate tables in 26.970s
+PASS 18 contractual checks including shared + 8 additional
+PASS independent Phase 05 CSV/PostgreSQL in 16.716s
+PASS 26

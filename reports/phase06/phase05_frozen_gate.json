@@ -1,0 +1,21 @@
+{
+  "decision": "GO",
+  "criteria": {
+    "P05_01": "PASS",
+    "P05_02": "PASS",
+    "P05_03": "PASS",
+    "P05_04": "PARCIAL",
+    "P05_05": "PASS",
+    "P05_06": "PASS",
+    "P05_07": "PARCIAL",
+    "P05_08": "PASS"
+  },
+  "candidate": "Olist_Business_Analytics_360_v0.5.zip",
+  "candidate_sha256": "cf7027c62b1f46a69434bcc8951fbc82b645bc9357397b6808886431254e27ec",
+  "members": 322,
+  "manifest_sha256": "6e4efe5680a78e8b660fdf0e9420508ead5245963a03f062e2bfd6cdaccf8fb6",
+  "sole_allowed_exception": "M05-Q03: real textual analysis NOT_RUN, human review/Kappa/dissemination BLOCKED",
+  "contents_frozen": true,
+  "restore_and_preflight": "PASS",
+  "owner_independent_approval": "pending"
+}

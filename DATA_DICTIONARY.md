@@ -177,3 +177,7 @@ La [inspección del catálogo real](reports/phase03/database_columns.csv) verifi
 ## Métricas derivadas de Fase 05
 
 `candidate`, `valid`, `missing`, `inverted`, `zero` describen estado por tramo. Los campos `joint`, `joint_late_day`, `joint_late_hour` representan denominador común y dos numeradores. `review_rows` cuenta hechos reseña, `with_review` cabeceras D con al menos uno y `score_valid` depende del grano. `associated_orders` es un total DISTINCT en el filtro activo. `mono`, `review_n`, `promised_n` son medidas privadas de perfil individual y sus distribuciones públicas requieren umbral. `distance_quality` distingue concordancia y disponibilidad. [Metodología](docs/phase05/METHODOLOGY.md)
+
+## Campos Fase 06
+
+`eligible`, `converted`, `censored` separan madurez de outcome en H. `mature_linked`, `active`, `without_activity` corresponden a F por acuerdo. `agreement_order_pairs`, `distinct_seller_order_pairs` y `order_ids_distinct` miden granos diferentes. `window_state` distingue salidas temporalmente elegibles, censura, inválidos y antes de CO-01. `common_delta_p50` mide cambio de distancia sobre intersección. `confirmed_uf` distingue concordancia de UF usable. El CEP se manipula como cadena de cinco caracteres en un entorno local, sin publicación de filas. [Metodología](docs/phase06/METHODOLOGY.md)

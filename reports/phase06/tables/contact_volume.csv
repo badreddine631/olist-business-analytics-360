@@ -1,0 +1,37 @@
+scope,label,contributors,leads,observed_agreements,privacy_state,agreement_privacy
+all,full,8000,8000,842,reported,
+all,CO-02,7996,7996,842,reported,
+all,principal,5998,5998,781,reported,
+origin,direct_traffic,499,499,56,reported,
+origin,display,117,117,,reported,suppressed
+origin,email,492,492,15,reported,
+origin,organic_search,2296,2296,271,reported,
+origin,other,150,150,,reported,suppressed
+origin,other_publicities,65,65,,reported,suppressed
+origin,paid_search,1586,1586,195,reported,
+origin,referral,284,284,24,reported,
+origin,social,1350,1350,75,reported,
+origin,unknown,1157,1157,193,reported,
+landing_group,Página 1,912,912,171,reported,
+landing_group,Página 10,115,115,,reported,suppressed
+landing_group,Página 2,883,883,174,reported,
+landing_group,Página 3,495,495,27,reported,
+landing_group,Página 4,445,445,31,reported,
+landing_group,Página 5,394,394,59,reported,
+landing_group,Página 6,330,330,67,reported,
+landing_group,Página 7,310,310,21,reported,
+landing_group,Página 8,291,291,,reported,suppressed
+landing_group,Página 9,156,156,18,reported,
+landing_group,Resto,3665,3665,260,reported,
+contact_month,2017-06-01,,,,suppressed,
+contact_month,2017-07-01,239,239,,reported,suppressed
+contact_month,2017-08-01,386,386,,reported,suppressed
+contact_month,2017-09-01,312,312,,reported,suppressed
+contact_month,2017-10-01,416,416,14,reported,
+contact_month,2017-11-01,445,445,18,reported,
+contact_month,2017-12-01,,,,suppressed,
+contact_month,2018-01-01,1141,1141,152,reported,
+contact_month,2018-02-01,1028,1028,149,reported,
+contact_month,2018-03-01,1174,1174,167,reported,
+contact_month,2018-04-01,1352,1352,183,reported,
+contact_month,2018-05-01,1303,1303,130,reported,

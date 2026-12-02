@@ -712,3 +712,7 @@ La versión semántica 04.1 implementa KPI-01, 02, 04, 06, 10, 11, 12, 14, 15, 1
 ## Implementación de logística, experiencia y vendedores
 
 Versión 05.1 añade KPI-05, 08, 24, 25, 26, 27, 28, 31, 32, 35, 36, 47, 49. Cinco KPI históricos se reutilizan. Se preserva la acepción de retraso en KPI-47 y el carácter proxy. [Contratos](docs/phase05/METRIC_IMPLEMENTATION.md)
+
+## Versión semántica 06.1
+
+Implementa KPI-07, 09, 29, 30 y 46 y aplica N/D contractual a KPI-38/40/43. Reutiliza KPI-02/16/24/28/31/32 sin cambiar su fórmula. Los ejes de compra, adquisición, acuerdo y GEO son independientes. [Contratos](docs/phase06/METRIC_IMPLEMENTATION.md)

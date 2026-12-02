@@ -70,3 +70,55 @@ P05-04 and P05-07 remain partial.
 Native Windows PostgreSQL and PowerShell remain untested.
 Local secret ACLs, Docker security-profile warning,
 privacy and public distribution review remain open.
+
+## Fase 06
+
+CRM muestreado sin observación completa, posible truncamiento inicial y cobertura de vínculos incompleta. Actividad posterior no demuestra efecto causal. Sin mercado, atribución ni gasto observables, ROI, CAC, ROAS y cuota quedan N/D. Referencia CEP aproximada, sensibilidad muestral de medoide y límites administrativos cuyo año exacto no se confirma. No aplicar inferencia o monetización. Continúan pendientes revisiones Windows, ACL y licencias/publicación. [Informe](reports/phase06/technical_analysis.md)
+
+
+## Owner clarification - Phase 06
+
+Phase 05 has passed independent validation on the
+primary Windows Docker route.
+
+Phase 06 Windows validation remains pending.
+
+M05-Q03, human review, applied Cohen's Kappa,
+publication approval, local secret ACLs and Docker
+security-profile review remain unresolved.
+
+
+## Phase 06 - Approved numerical reproducibility limitation
+
+The original strict Windows/Linux comparison returned FAIL
+for tables/geo_sensitivity.csv.
+
+Only 19 of 11312 cells differ. The maximum absolute
+difference is 3e-13 km.
+
+Decision D59 permits an absolute tolerance of 1e-10 km
+exclusively for the following columns in this file:
+
+- common_delta_p50
+- common_delta_p90
+- distance_p50
+- distance_p90
+
+Every other field must remain exactly identical.
+
+The difference is consistent with residual floating-point
+precision effects. Its exact mathematical origin has not
+been independently isolated.
+
+This exception does not authorize changes to source code,
+original evidence or the strict comparator. It does not
+automatically extend to other files, modules or phases.
+
+CAC, ROAS and market share remain unavailable.
+
+The Phase 05 M05-Q03 exception, human review, applied
+Cohen's Kappa and dissemination approval remain pending.
+
+Local secret ACLs, Docker security-profile review,
+privacy, licensing and public dissemination restrictions
+remain documented and unresolved.

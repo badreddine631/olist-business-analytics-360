@@ -35,3 +35,7 @@ Nueve preguntas respondidas para M01–M03. En agosto de 2018 los pedidos crecie
 ## Fase 05
 
 Tránsito p90 454,30 h; retraso civil 6,82% y hora 8,17% en el mismo D. Brecha de reseñas −2,02 puntos entre respondentes. 609 vendedores alcanzan ambos mínimos del scorecard base. Temas N/D por privacidad/revisión humana. [Hallazgos](reports/phase05/findings.csv)
+
+## Fase 06
+
+677/5.997 leads maduros con acuerdo válido observado antes de 90 días. 288/345 acuerdos enlazados maduros con una compra entregada en h90. Conversión y seguimiento usan ejes diferentes. Distancia usable en 107.191/108.967 líneas bajo regla primaria y 105.392 al exigir ciudad. [Hallazgos](reports/phase06/findings.csv)

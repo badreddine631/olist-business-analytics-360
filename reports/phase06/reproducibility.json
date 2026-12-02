@@ -1,0 +1,137 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "path": "figures/m07_contactos.png",
+      "first_sha256": "279ff52e21a9f813ff0b5b4adde4409155f15e33db58f05a5b771818f03afa22",
+      "second_sha256": "279ff52e21a9f813ff0b5b4adde4409155f15e33db58f05a5b771818f03afa22",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m07_conversion.png",
+      "first_sha256": "08c9f4f1f4ec8ccab7de0f60b6caa6a785839d9b3847e0d28093546dedb99d4a",
+      "second_sha256": "08c9f4f1f4ec8ccab7de0f60b6caa6a785839d9b3847e0d28093546dedb99d4a",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m08_actividad.png",
+      "first_sha256": "603815fdf5049e38b12e35b342ffd471b90cada40b22efea357d9bf3d89815e0",
+      "second_sha256": "603815fdf5049e38b12e35b342ffd471b90cada40b22efea357d9bf3d89815e0",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m08_ciclo.png",
+      "first_sha256": "bf5dfc9e4734a48b8a526d9c444b0721889c99e9f055de7fb4bc03f8e55ac188",
+      "second_sha256": "bf5dfc9e4734a48b8a526d9c444b0721889c99e9f055de7fb4bc03f8e55ac188",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m09_cobertura_uf.png",
+      "first_sha256": "563d97cd00963d5da9320f8c93cff2acfd28c1b55b48447b598ef47763ee315b",
+      "second_sha256": "563d97cd00963d5da9320f8c93cff2acfd28c1b55b48447b598ef47763ee315b",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m09_compradores_uf.png",
+      "first_sha256": "b91ecccb443dabab293b8fb3b43e470997273c9ad055f3ba9896ea5aa4bc67de",
+      "second_sha256": "b91ecccb443dabab293b8fb3b43e470997273c9ad055f3ba9896ea5aa4bc67de",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m09_gmv_uf.png",
+      "first_sha256": "8b2e47997f0065a52446b792cc93366e799a4e3379fdeb4d4185eaa983da0c75",
+      "second_sha256": "8b2e47997f0065a52446b792cc93366e799a4e3379fdeb4d4185eaa983da0c75",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "figures/m09_sensibilidad.png",
+      "first_sha256": "ce0768e14c158102515712bcdc6f4ce45e8793a3f40bb76b8450c5ac29c109ee",
+      "second_sha256": "ce0768e14c158102515712bcdc6f4ce45e8793a3f40bb76b8450c5ac29c109ee",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "metrics.json",
+      "first_sha256": "8eafee6961f9f7f824b8c0970a5ec57e2a2704a9eb4377abc2fdfc9d0666f194",
+      "second_sha256": "8eafee6961f9f7f824b8c0970a5ec57e2a2704a9eb4377abc2fdfc9d0666f194",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "run_context.json",
+      "first_sha256": "bb87d14186a40d580b3f754a85326e7d782638f35a58675fdd5b1835cfe5079c",
+      "second_sha256": "bb87d14186a40d580b3f754a85326e7d782638f35a58675fdd5b1835cfe5079c",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/contact_volume.csv",
+      "first_sha256": "75321d02a8dd1131cb8ea377fcb683858b4df1e24a2c73a76546313cf59c9df0",
+      "second_sha256": "75321d02a8dd1131cb8ea377fcb683858b4df1e24a2c73a76546313cf59c9df0",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/conversion_horizons.csv",
+      "first_sha256": "b96ad764a711e239b09831ddaa4f63f51e2d86b40cdb29c25c7bf15e2585cdb6",
+      "second_sha256": "b96ad764a711e239b09831ddaa4f63f51e2d86b40cdb29c25c7bf15e2585cdb6",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/conversion_strata.csv",
+      "first_sha256": "4c99affb24055ef2b2b3d493b867abacdf1b369ace9f3c019ea8f609f0cf2b50",
+      "second_sha256": "4c99affb24055ef2b2b3d493b867abacdf1b369ace9f3c019ea8f609f0cf2b50",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/followup_scenarios.csv",
+      "first_sha256": "be3be85b8a88a375e32b50c4db42dd029dbaed27c5ad45eeef4d665ddfa0b166",
+      "second_sha256": "be3be85b8a88a375e32b50c4db42dd029dbaed27c5ad45eeef4d665ddfa0b166",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/followup_strata.csv",
+      "first_sha256": "a1262ac22d59dbc2b5d0434c5ae27820a1791e431d61927fba13abc164b02156",
+      "second_sha256": "a1262ac22d59dbc2b5d0434c5ae27820a1791e431d61927fba13abc164b02156",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/geo_medoid_sample.csv",
+      "first_sha256": "4b6e3934e7ba5f0e3379c6a2ddd41533052108bf64e517853412e8efbe1ab14e",
+      "second_sha256": "4b6e3934e7ba5f0e3379c6a2ddd41533052108bf64e517853412e8efbe1ab14e",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/geo_population.csv",
+      "first_sha256": "1168a80599df9bce1c21c879b84d13b1be53a87d34bfb3d31fb818bfffdca6dd",
+      "second_sha256": "1168a80599df9bce1c21c879b84d13b1be53a87d34bfb3d31fb818bfffdca6dd",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/geo_sensitivity.csv",
+      "first_sha256": "e403fba8012aa29d26fc44121ce65d8b7da4dce486da3cd7093676362b4618df",
+      "second_sha256": "e403fba8012aa29d26fc44121ce65d8b7da4dce486da3cd7093676362b4618df",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/observational_calendar.csv",
+      "first_sha256": "8efd849eb6f2afe2183f5b6cce26029ebc0a5e0e821fe9660b7fc4bebba6e4f3",
+      "second_sha256": "8efd849eb6f2afe2183f5b6cce26029ebc0a5e0e821fe9660b7fc4bebba6e4f3",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/role_coverage.csv",
+      "first_sha256": "6057441bb7d473308bb39318b96fd276357f1715f9e33b4e6b754e257628f66c",
+      "second_sha256": "6057441bb7d473308bb39318b96fd276357f1715f9e33b4e6b754e257628f66c",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/sales_cycle.csv",
+      "first_sha256": "4303b7775640b56367fac947ba61e1dad6e13f4cdf6ebd36c558a535e0ff9feb",
+      "second_sha256": "4303b7775640b56367fac947ba61e1dad6e13f4cdf6ebd36c558a535e0ff9feb",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/territory.csv",
+      "first_sha256": "70a81d55b2feb107284ccf06b099184cd2149120e446904d9907bcf3402c6932",
+      "second_sha256": "70a81d55b2feb107284ccf06b099184cd2149120e446904d9907bcf3402c6932",
+      "result": "bytes_identical"
+    }
+  ]
+}

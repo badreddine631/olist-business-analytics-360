@@ -59,3 +59,47 @@ Auditar ruta Windows y registrar aprobación por separado. Revisar ACL y privaci
 - Review local secret ACLs and Docker security-profile warning.
 - Retain native Windows and PowerShell routes as untested.
 - Do not begin Phase 07 without explicit authorization.
+
+## Después de ambas candidatas
+
+1. Auditar v0.5 Windows Docker/WSL 2, actualizar documentación preservando fuentes y registrar tag v0.5.
+2. Reconciliar v0.6 con la futura v0.5_VALIDATED usando preflight de tres vías. Aplicar únicamente cambios revisados y ejecutar regresión y auditoría Windows antes de tag separado.
+3. Mantener comentarios temáticos pendientes de validación humana/privacidad y ACL/advertencia Docker pendientes. Fase 07, aplicaciones y publicación pública requieren nueva autorización.
+
+
+## Current tasks after Phase 05 publication
+
+- Phase 05 Windows validation: completed.
+- Phase 05 Git publication and snapshot export: completed.
+- Complete reviewed Phase 06 reconciliation.
+- Execute independent Phase 06 Windows validation.
+- Publish and export v0.6 only after acceptance.
+- Preserve the approved M05-Q03 exception.
+- Do not begin Phase 07 without explicit authorization.
+
+
+## Current owner tasks - Phase 06 closure
+
+This section supersedes earlier pending validation tasks.
+
+- [x] Complete three-way reconciliation.
+- [x] Execute M07, M08 and M09 on Windows.
+- [x] Pass 22 analytical checks.
+- [x] Complete independent CSV/PostgreSQL crosscheck.
+- [x] Reproduce 22 outputs on Windows.
+- [x] Diagnose the cross-platform numerical difference.
+- [x] Obtain explicit owner approval of D59.
+- [x] Complete historical analytical regression.
+- [x] Verify 37 PostgreSQL logical fingerprints.
+- [x] Pass 21 historical unit tests.
+- [x] Reproduce 19 historical evidence files.
+- [x] Create independent validation report and evidence.
+- [ ] Regenerate the reconciled integration delta.
+- [ ] Regenerate the final SHA-256 manifest.
+- [ ] Verify and stage the final snapshot.
+- [ ] Commit, merge and publish v0.6.
+- [ ] Export and verify v0.6_VALIDATED.
+- [ ] Obtain explicit authorization for Phase 07.
+
+The Phase 05 M05-Q03 exception and previously documented
+security, privacy and publication limitations remain open.

@@ -96,3 +96,27 @@
   human review or thematic analysis completed.
 - Preserve the frozen v0.5 candidate for three-way integration.
 - Keep v0.5 and v0.6 commits and tags separate.
+
+## Fase 06
+
+| ID | Decisión | Alternativa y límite |
+|---|---|---|
+| D53 | Ejecutar 06 solo tras verificar y congelar v0.5 con GO. | Reutilizar el árbol de trabajo en lugar del ZIP permitiría mezcla de fases. La excepción M05-Q03 queda documentada. |
+| D54 | Comparar H y F con base fija a 90 días, conservar variantes dinámicas, corte y cohortes. | Dividir todo acuerdo por todo contacto o seguir ventanas inmaduras sesga denominadores. 2017 tiene cobertura de CRM incierta. |
+| D55 | Usar preagregado vendedor-pedido, rango timestamp semiabierto y grupos para cada acuerdo. | El join por acuerdo con hechos crudos duplica líneas y oculta vínculos. Los recuentos distintos se muestran junto al resultado por ventana. |
+| D56 | Comparar umbrales 10/25/50 con representante observado, ciudad estricta y mediana. Piloto de medoide exacto en muestra estratificada. | Un medoide global completo no era necesario para un piloto y sería cuadrático en el tamaño de cada CEP. Se conserva regla de referencia, con máximo de 500 candidatos solo en piloto. |
+| D57 | Fijar cartografía br-geojson CC0 originada en IBGE, 27 UF y hash exacto. | Descarga dinámica dificulta reproducibilidad. Se usa soporte visual a escala nacional, sin inferir fronteras de la época ni ubicar individuos. |
+| D58 | Revisar tres árboles, conservar correcciones unilaterales y exigir resolución explícita de continuidad. | El delta exacto de v0.5 podría sobreescribir la auditoría v0.5_VALIDATED. Se probó conflicto bloqueado y staging nuevo. |
+
+
+## Phase 06 - Owner validation decision
+
+| ID | Decision | Rationale |
+|---|---|---|
+| D59 | Approve absolute tolerance of 1e-10 km exclusively for common_delta_p50, common_delta_p90, distance_p50 and distance_p90 in tables/geo_sensitivity.csv. | Only 19 cells differ, with maximum difference 3e-13 km. All other fields are identical. Windows reproduction is byte-identical. Preserve original code, evidence, comparator and strict FAIL. No automatic extension to other files or phases. |
+
+Explicit owner approval is recorded in
+reports/phase06/windows_owner_exception_approval.json.
+
+The numerical diagnosis and strict comparison are retained
+as separate evidence files.

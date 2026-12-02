@@ -1,0 +1,62 @@
+{
+  "asset_admin_boundaries_sha256": "735c0454841c3ea69e4e6bc3259cd4daeb98cd3baa9348ca0e717ea9ae1b7e84",
+  "configuration": {
+    "contact_comparable_start": "2018-01-01",
+    "contact_early_border": "2017-06-01",
+    "contact_end": "2018-06-01",
+    "contact_start": "2017-07-01",
+    "deal_observation_end": "2018-11-01",
+    "geo_medoid_max_candidates": 500,
+    "geo_medoid_per_stratum": 3,
+    "geo_medoid_seed": "olist-geo-06-fixed-1",
+    "geo_thresholds_km": [
+      10,
+      25,
+      50
+    ],
+    "horizons": [
+      30,
+      60,
+      90
+    ],
+    "metric_version": "06.1",
+    "min_contributors": 10,
+    "prudent_purchase_end": "2018-08-01",
+    "purchase_end": "2018-09-01",
+    "purchase_start": "2017-02-01",
+    "sensitivity_early_end": "2018-07-01"
+  },
+  "emitted_rows": {
+    "contact_volume": 36,
+    "conversion_horizons": 30,
+    "conversion_strata": 78,
+    "followup_scenarios": 24,
+    "followup_strata": 78,
+    "geo_medoid_sample": 6,
+    "geo_population": 52,
+    "geo_sensitivity": 404,
+    "observational_calendar": 34,
+    "role_coverage": 2,
+    "sales_cycle": 92,
+    "territory": 50
+  },
+  "geo_reference_verification": {
+    "dispersion_max_error_km": 1.8189894035458565e-12,
+    "dispersion_tolerance_km": 1e-08,
+    "near_tie_choices": 1,
+    "references": 19015,
+    "retained_anchor": "PostgreSQL-approved observed point"
+  },
+  "medoid_scope": {
+    "candidate_pair_operations": 1138977,
+    "candidate_prefixes": 17777,
+    "outside_max": 17,
+    "sample": 461,
+    "strata": 155
+  },
+  "original_phase05_candidate": "exact archive verified; see phase05_frozen_gate.json",
+  "postgresql_version_num": 170012,
+  "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+  "snapshot": "REPEATABLE READ READ ONLY",
+  "source_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057"
+}

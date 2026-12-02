@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "scope": "Local Linux/PostgreSQL validation; owner approval pending",
+  "criteria": [
+    {
+      "id": "P06-01",
+      "status": "PASS",
+      "evidence": "Exact v0.5 and release, historical checks"
+    },
+    {
+      "id": "P06-02",
+      "status": "PASS",
+      "evidence": "14 associated KPIs and restricted filters; three external N/D"
+    },
+    {
+      "id": "P06-03",
+      "status": "PASS",
+      "evidence": "Observed lead funnel and horizon sensitivities"
+    },
+    {
+      "id": "P06-04",
+      "status": "PASS",
+      "evidence": "Cycle, link states and matured follow-up"
+    },
+    {
+      "id": "P06-05",
+      "status": "PASS",
+      "evidence": "Territory, 3 maps and CEP variants with sampled medoid"
+    },
+    {
+      "id": "P06-06",
+      "status": "PASS",
+      "evidence": "8 own TK + 6 shared + 8 additional; digest reproduction and CSV"
+    },
+    {
+      "id": "P06-07",
+      "status": "PASS",
+      "evidence": "Six evidence-based business answers"
+    },
+    {
+      "id": "P06-08",
+      "status": "PASS",
+      "evidence": "Complete snapshot, instructions, restoration and three-way staging"
+    }
+  ],
+  "inherited_exception": "M05-Q03 retains human review BLOCKED under protocol",
+  "windows_independent": "NOT_RUN"
+}

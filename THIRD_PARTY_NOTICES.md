@@ -36,3 +36,7 @@ Las figuras se generan en Matplotlib y NumPy a partir del modelo local. Versione
 ## Fase 05
 
 Mismas fuentes Olist y licencia CC BY-NC-SA 4.0, runtime fijado y dependencias de visualización heredadas. Se conserva el acceso privado, con exclusión de texto y coordenadas de la entrega. Stopwords portugués constituyen una lista corta definida para el proyecto. Una publicación requiere revisión de datos derivados, derechos, privacidad y propósito.
+
+## Fase 06
+
+Límites administrativos grano UF: br-geojson, Henrique Malvar, basado en IBGE, CC0 1.0 según el distribuidor. Blob, SHA-256, fecha de acceso y CRS en [Cartografía](docs/phase06/CARTOGRAPHY.md). El recurso no se usa como fuente comercial ni para validar frontera histórica. El mapa no exporta puntos Olist. Licencia de datos Olist y revisión privada/pública mantienen su estado independiente.

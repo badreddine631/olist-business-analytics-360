@@ -81,3 +81,43 @@ M05-Q03 remains pending under the approved exception.
 PostgreSQL host port: 15432.
 Analytical login: olist_phase04.
 Credentials and local configuration remain outside Git.
+
+## Traspaso conjunto y Fase 06
+
+La v0.5 congelada tiene SHA externo `cf7027c62b1f46a69434bcc8951fbc82b645bc9357397b6808886431254e27ec`. Se aplicó puerta GO con excepción M05-Q03, con preservación del ZIP exacto. La v0.6 parte de esa base y conserva los resultados de v0.5. Su integración sobre la futura v0.5_VALIDATED se revisa a tres vías y exige resolución explícita de continuidad. Propietario audita/etiqueta de forma independiente. [Puerta](reports/phase06/phase05_frozen_gate.json) · [Integración](docs/phase06/INTEGRATION.md) · [Windows](docs/phase06/LOCAL_RUN.md) · [Guía](reports/phase06/learning_guide.md)
+
+
+## Owner reconciliation - Phase 06
+
+The approved owner baseline is v0.5_VALIDATED,
+commit 575b78889679b670c9b28118a13b54b52e23fd74.
+
+Preserve the independent Phase 05 validation report
+and all historical analytical evidence.
+
+Phase 06 requires independent Windows validation
+before publication and tagging.
+
+
+## Owner handoff - Phase 06 validation
+
+Phase 06 independent Windows validation has completed
+with the explicitly approved exception I40/D59.
+
+Read:
+- reports/phase06/windows_independent_validation.md
+- reports/phase06/windows_cross_platform_reproducibility.json
+- reports/phase06/windows_numerical_equivalence.json
+- reports/phase06/windows_owner_exception_approval.json
+
+Preserve the strict FAIL and the exact scope of D59.
+Do not replace original Linux analytical outputs.
+
+Preserve all historical evidence, the Phase 05 owner report,
+the 37 PostgreSQL fingerprints and monetary reconciliation.
+
+Phase 06 publication and validated export remain pending.
+The published owner-validated v0.6 snapshot must become
+the baseline for Phase 07 after its release.
+
+Do not begin Phase 07 without explicit owner authorization.

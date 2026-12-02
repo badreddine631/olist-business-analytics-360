@@ -1,0 +1,248 @@
+{
+  "checks": [
+    {
+      "actual": "D=3, mismo día cuenta, día 30 excluido, sin acuerdo conservado, un inmaduro, dos inválidos",
+      "environment": "PostgreSQL 170012",
+      "expected": "Acuerdo exactamente en día h excluido de N; lead sin acuerdo válido permanece D",
+      "id": "TK-07",
+      "population": "KPI-07",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles"
+    },
+    {
+      "actual": "Compra previa y al cierre excluidas; offset N/D para sin actividad",
+      "environment": "PostgreSQL 170012",
+      "expected": "Actividad exactamente al cierre no entra; contrato compara h fijo",
+      "id": "TK-09",
+      "population": "KPI-09",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles"
+    },
+    {
+      "actual": "Acuerdo misma fecha tiene 0 días",
+      "environment": "PostgreSQL 170012",
+      "expected": "Contacto mismo día que acuerdo cuenta cero días",
+      "id": "TK-29",
+      "population": "KPI-29",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles"
+    },
+    {
+      "actual": "Enlazado sin observación incluido en D, censurado/no enlace excluidos",
+      "environment": "PostgreSQL 170012",
+      "expected": "Enlazado elegible con conteo cero queda en D, no N",
+      "id": "TK-30",
+      "population": "KPI-30",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles"
+    },
+    {
+      "actual": "N/D sin coste atribuible",
+      "environment": "PostgreSQL 170012",
+      "expected": "Sin inversión observable → N/D",
+      "id": "TK-38",
+      "population": "KPI-38",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles"
+    },
+    {
+      "actual": "N/D sin gasto ni atribución",
+      "environment": "PostgreSQL 170012",
+      "expected": "Coincidencia seller_id sola no habilita numerador",
+      "id": "TK-40",
+      "population": "KPI-40",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles"
+    },
+    {
+      "actual": "N/D sin mercado comparable",
+      "environment": "PostgreSQL 170012",
+      "expected": "Datos nacionales con unidad distinta no sirven como D",
+      "id": "TK-43",
+      "population": "KPI-43",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles"
+    },
+    {
+      "actual": "Se cuentan contactos sin acuerdo y origen desconocido",
+      "environment": "PostgreSQL 170012",
+      "expected": "Lead sin acuerdo igualmente se cuenta",
+      "id": "TK-46",
+      "population": "KPI-46",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles"
+    },
+    {
+      "actual": "2.176.408,87 BRL exactos en línea",
+      "environment": "PostgreSQL 170012",
+      "expected": "Flete cero permanece en suma y cobertura",
+      "id": "TK-02",
+      "population": "KPI-02",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles"
+    },
+    {
+      "actual": "92.416 compradores persistentes total DISTINCT",
+      "environment": "PostgreSQL 170012",
+      "expected": "Mismo comprador dos meses, total de ambos = 1 con DISTINCT",
+      "id": "TK-16",
+      "population": "KPI-16",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles"
+    },
+    {
+      "actual": "95.453 pares de fechas compra–entrega válidos",
+      "environment": "PostgreSQL 170012",
+      "expected": "Transportista anterior a aprobación invalida preparación, entrega total puede seguir elegible",
+      "id": "TK-24",
+      "population": "KPI-24",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles"
+    },
+    {
+      "actual": "13.069.228,77 BRL sin duplicaciones de atribución",
+      "environment": "PostgreSQL 170012",
+      "expected": "Dos vendedores del mismo pedido: uno asociado a cada uno, total 1",
+      "id": "TK-28",
+      "population": "KPI-28",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles"
+    },
+    {
+      "actual": "3.047/3.095 registros vendedor usables",
+      "environment": "PostgreSQL 170012",
+      "expected": "CEP cubierto sin calidad aporta a N1, no N2",
+      "id": "TK-31",
+      "population": "KPI-31",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles"
+    },
+    {
+      "actual": "Todas las líneas conservadas incluso CEP no enlazado o discordante",
+      "environment": "PostgreSQL 170012",
+      "expected": "CEP sin referencia mantiene ítem e importe, sin distancia",
+      "id": "TK-32",
+      "population": "KPI-32",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Enteros/BRL exactos y margen numérico documentado solo para flotantes o percentiles"
+    },
+    {
+      "actual": "Snapshot de solo lectura; no ops/stg ni escrituras",
+      "environment": "PostgreSQL 170012",
+      "expected": "Control adicional Fase 06",
+      "id": "P06-PERMISSIONS",
+      "population": "fixture y release exacta",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Exacta"
+    },
+    {
+      "actual": "Ejes comercio, contacto, acuerdo y GEO separados",
+      "environment": "PostgreSQL 170012",
+      "expected": "Control adicional Fase 06",
+      "id": "P06-FILTERS",
+      "population": "fixture y release exacta",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Exacta"
+    },
+    {
+      "actual": "contact+h=corte maduro; evento=cierre excluido y frontera inicial inclusiva",
+      "environment": "PostgreSQL 170012",
+      "expected": "Control adicional Fase 06",
+      "id": "P06-EXACT-CUTOFF",
+      "population": "fixture y release exacta",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Exacta"
+    },
+    {
+      "actual": "Dos acuerdos con un mismo vendedor: total único reconciliado",
+      "environment": "PostgreSQL 170012",
+      "expected": "Control adicional Fase 06",
+      "id": "P06-MULTIAGREEMENT",
+      "population": "fixture y release exacta",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Exacta"
+    },
+    {
+      "actual": "Mayoría estricta, empate sin UF, medioide determinista, conservación de ceros",
+      "environment": "PostgreSQL 170012",
+      "expected": "Control adicional Fase 06",
+      "id": "P06-GEO-VOTES",
+      "population": "fixture y release exacta",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Exacta"
+    },
+    {
+      "actual": "842 acuerdos en las 12 combinaciones; conserva 462 sin vínculo",
+      "environment": "PostgreSQL 170012",
+      "expected": "Control adicional Fase 06",
+      "id": "P06-LINKS",
+      "population": "fixture y release exacta",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Exacta"
+    },
+    {
+      "actual": "27 UF y código idéntico a cada grupo de compradores",
+      "environment": "PostgreSQL 170012",
+      "expected": "Control adicional Fase 06",
+      "id": "P06-GEOMETRY",
+      "population": "fixture y release exacta",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Exacta"
+    },
+    {
+      "actual": "CSV sin claves individuales, CEP ni coordenadas de transacciones",
+      "environment": "PostgreSQL 170012",
+      "expected": "Control adicional Fase 06",
+      "id": "P06-DISCLOSURE",
+      "population": "fixture y release exacta",
+      "return_code": 0,
+      "runner": "scripts/phase06/test_contracts.py",
+      "status": "PASS",
+      "tolerance": "Exacta"
+    }
+  ],
+  "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+  "status": "PASS"
+}

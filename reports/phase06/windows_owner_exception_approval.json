@@ -1,0 +1,25 @@
+{
+  "phase": "06",
+  "module": "M09",
+  "owner_exception_approval": "APPROVED",
+  "approval_recorded_at": "2026-12-02T01:17:44.366213+01:00",
+  "approval_source": "Explicit project owner approval in audit conversation",
+  "file": "tables/geo_sensitivity.csv",
+  "allowed_columns": [
+    "common_delta_p50",
+    "common_delta_p90",
+    "distance_p50",
+    "distance_p90"
+  ],
+  "tolerance_km": "1E-10",
+  "maximum_difference_km": "3.0E-13",
+  "different_cells": 19,
+  "strict_binary_comparison": "FAIL",
+  "numerical_equivalence": "PASS",
+  "source_code_changes": false,
+  "original_evidence_changes": false,
+  "comparator_changes": false,
+  "scope": "Phase 06 geo_sensitivity.csv only",
+  "diagnostic_sha256": "4ed1c886a4936496802b5a3e8e09a9d492ca6518da214fc6d0bbe857cf722117",
+  "owner_approval_text": "Apruebo expresamente la excepción metodológica de reproducibilidad numérica de la Fase 06, limitada a geo_sensitivity.csv, las cuatro columnas identificadas y una tolerancia absoluta de 10^-10 km. Conservamos el código, las evidencias originales y el FAIL binario."
+}

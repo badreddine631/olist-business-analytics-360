@@ -101,3 +101,37 @@ Verificación de 255 archivos v0.4_VALIDATED, release histórica en PostgreSQL 1
 - Human review, applied Kappa and publication approval: BLOCKED.
 
 Report: reports/phase05/windows_independent_validation.md
+
+## Fase 06
+
+Puerta GO de Fase 05 con v0.5 exacta. 8 TK propios, 6 reutilizados y 8 adicionales. 12 CSV, 8 gráficos y 2 JSON byte a byte. Contraste CSV independiente y regresión Fase 04/05. Regresión de 21 históricas, diseño, 19 evidencias y release de 37 huellas. Ensayo de restauración sobre v0.5 y reconciliación de tres vías controlada. Queda auditoría Windows del propietario. [Pruebas](reports/phase06/test_report.md)
+
+
+## Phase 06 - Independent Windows validation (2026-12-02)
+
+| Check | Result |
+|---|---|
+| Three-way reconciliation | PASS |
+| M07, M08 and M09 execution | PASS |
+| Contractual checks | 14/14 PASS |
+| Additional checks | 8/8 PASS |
+| Independent CSV/PostgreSQL crosscheck | PASS |
+| Windows/Windows reproduction | 22/22 byte-identical |
+| Windows/Linux strict comparison | FAIL: 13 byte-identical, 8 pixel-identical, 1 different |
+| Numerical equivalence I40/D59 | PASS WITH OWNER-APPROVED EXCEPTION |
+| Phase 04 regression | 43/43 PASS |
+| Phase 05 regression | 26/26 PASS |
+| PostgreSQL logical fingerprints | 37/37 identical |
+| Monetary reconciliation and release key | Unchanged |
+| Historical unit tests | 21/21 PASS |
+| Phase 02 design validation | PASS |
+| Phase 01 audit | 479 checks evaluated |
+| Historical evidence | 19/19 byte-identical |
+| Independent historical CSV/Decimal validation | PASS |
+| Python dependency consistency | PASS |
+
+Overall independent validation:
+PASS WITH APPROVED EXCEPTION.
+
+The original cross-platform strict FAIL remains preserved.
+See reports/phase06/windows_independent_validation.md.

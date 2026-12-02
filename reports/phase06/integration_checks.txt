@@ -1,0 +1,17 @@
+Preflight passed for 84 versioned file changes
+Applied 84 versioned file changes
+Preflight passed for 0 versioned file changes
+.....................
+----------------------------------------------------------------------
+Ran 21 tests in 0.032s
+
+OK
+PASS schema: 11 source tables, 70 original columns, 41 objects, 171 mapped derived fields
+PASS references: 49 KPIs, 32 questions, 15 issues, 16 pages, 73 plan rows
+PASS diagrams: 6 source/SVG pairs
+PASS evidence and fixtures: 19 calendar candidates; 11 controlled checks; historical sums and buckets exact
+PASS read-only preflight
+PASS restored exact tree, preflight conflict, retry, preserved local file and .git (391 files)
+PASS Git index autocrlf=true, exact SHA-256 by file
+PASS three-way fixture: read-only preflight, reviewed continuity, owner audit and code retained,
+     regenerated hashes, overlapping code and divergent evidence blocked before staging

@@ -1,0 +1,163 @@
+{
+  "status": "PASS_NUMERICAL_EQUIVALENCE",
+  "strict_binary_comparison": "FAIL",
+  "owner_exception_approval": "PENDING",
+  "file": "tables/geo_sensitivity.csv",
+  "rows": 404,
+  "columns": 28,
+  "total_cells": 11312,
+  "identical_cells": 11293,
+  "different_cells": 19,
+  "allowed_columns": [
+    "common_delta_p50",
+    "common_delta_p90",
+    "distance_p50",
+    "distance_p90"
+  ],
+  "tolerance_km": "1E-10",
+  "maximum_difference_km": "3.0E-13",
+  "linux_sha256": "e403fba8012aa29d26fc44121ce65d8b7da4dce486da3cd7093676362b4618df",
+  "windows_sha256": "92b3c9d6a4f64bfa93ad6ed1a3ec1f7408416311fbce7e626c2c8653e6986342",
+  "windows_repeat_sha256": "92b3c9d6a4f64bfa93ad6ed1a3ec1f7408416311fbce7e626c2c8653e6986342",
+  "differences_by_column": {
+    "distance_p50": 4,
+    "distance_p90": 4,
+    "common_delta_p90": 9,
+    "common_delta_p50": 2
+  },
+  "differences": [
+    {
+      "row": 3,
+      "column": "distance_p50",
+      "linux": "2708.25540008301370",
+      "windows": "2708.2554000830140",
+      "absolute_difference_km": "3.0E-13"
+    },
+    {
+      "row": 3,
+      "column": "distance_p90",
+      "linux": "2785.6192224728536",
+      "windows": "2785.61922247285350",
+      "absolute_difference_km": "1.0E-13"
+    },
+    {
+      "row": 4,
+      "column": "common_delta_p90",
+      "linux": "0.000000000000051159076974727218",
+      "windows": "0.000000000000227373675443232060",
+      "absolute_difference_km": "1.76214598468504842E-13"
+    },
+    {
+      "row": 18,
+      "column": "common_delta_p90",
+      "linux": "0.000000000000113686837721616030",
+      "windows": "0.000000000000227373675443232060",
+      "absolute_difference_km": "1.13686837721616030E-13"
+    },
+    {
+      "row": 42,
+      "column": "common_delta_p90",
+      "linux": "0.000000000000163424829224823040",
+      "windows": "0.000000000000164845914696343240",
+      "absolute_difference_km": "1.421085471520200E-15"
+    },
+    {
+      "row": 54,
+      "column": "common_delta_p90",
+      "linux": "0.000000000000211741735256509859",
+      "windows": "0.000000000000227373675443232060",
+      "absolute_difference_km": "1.5631940186722201E-14"
+    },
+    {
+      "row": 139,
+      "column": "distance_p50",
+      "linux": "2708.25540008301370",
+      "windows": "2708.2554000830140",
+      "absolute_difference_km": "3.0E-13"
+    },
+    {
+      "row": 140,
+      "column": "common_delta_p90",
+      "linux": "0.000000000000028421709430404010",
+      "windows": "0.000000000000227373675443232060",
+      "absolute_difference_km": "1.98951966012828050E-13"
+    },
+    {
+      "row": 158,
+      "column": "common_delta_p90",
+      "linux": "0.000000000000170530256582424045",
+      "windows": "0.000000000000227373675443232060",
+      "absolute_difference_km": "5.6843418860808015E-14"
+    },
+    {
+      "row": 161,
+      "column": "distance_p90",
+      "linux": "1176.45530695256081",
+      "windows": "1176.4553069525606",
+      "absolute_difference_km": "2.1E-13"
+    },
+    {
+      "row": 232,
+      "column": "distance_p90",
+      "linux": "527.49177932589480",
+      "windows": "527.49177932589460",
+      "absolute_difference_km": "2.0E-13"
+    },
+    {
+      "row": 275,
+      "column": "distance_p50",
+      "linux": "2708.25540008301370",
+      "windows": "2708.2554000830140",
+      "absolute_difference_km": "3.0E-13"
+    },
+    {
+      "row": 275,
+      "column": "distance_p90",
+      "linux": "2785.6192224728536",
+      "windows": "2785.61922247285350",
+      "absolute_difference_km": "1.0E-13"
+    },
+    {
+      "row": 276,
+      "column": "common_delta_p90",
+      "linux": "0.000000000000045474735088646416",
+      "windows": "0.000000000000227373675443232060",
+      "absolute_difference_km": "1.81898940354585644E-13"
+    },
+    {
+      "row": 294,
+      "column": "common_delta_p90",
+      "linux": "0.000000000000060396132539608518",
+      "windows": "0.000000000000227373675443232060",
+      "absolute_difference_km": "1.66977542903623542E-13"
+    },
+    {
+      "row": 335,
+      "column": "common_delta_p50",
+      "linux": "-0.00000000000000044408920985006260",
+      "windows": "-0.000000000000000388578058618804780",
+      "absolute_difference_km": "5.5511151231257820E-17"
+    },
+    {
+      "row": 343,
+      "column": "common_delta_p90",
+      "linux": "0.00",
+      "windows": "0.00000000000009094947017729282",
+      "absolute_difference_km": "9.094947017729282E-14"
+    },
+    {
+      "row": 356,
+      "column": "common_delta_p50",
+      "linux": "0.00000000000022737367544323205",
+      "windows": "0.00000000000045474735088646410",
+      "absolute_difference_km": "2.2737367544323205E-13"
+    },
+    {
+      "row": 362,
+      "column": "distance_p50",
+      "linux": "2292.75742439889630",
+      "windows": "2292.7574243988965",
+      "absolute_difference_km": "2.0E-13"
+    }
+  ]
+}

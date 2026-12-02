@@ -124,3 +124,49 @@ Windows Docker technical validation completed.
 Git publication and validated snapshot export pending.
 Phase 06 may proceed under the approved joint protocol
 after independent v0.5 publication and reconciliation.
+
+## Fase 06 · candidata v0.6
+
+Puerta entre fases GO, con excepción protocolizada para M05-Q03. Entrada exclusiva desde v0.5 congelada; la validación de v0.4 y los artefactos de v0.5 se preservan. M07–M09 ejecutados localmente. P06-01 a P06-08 PASS local, con fuentes ausentes N/D y limitaciones muestrales documentadas. Quedan auditorías independientes de ambas candidatas y publicación privada por separado. A03 llega a nueve módulos de doce y A04 agrega ocho ID nuevos a los 32 implementados anteriormente; tres son N/D de fuente externa. A05, A06, A09, A10 y A11 avanzan con ejecución SQL, mapas, regresiones y dos guías. Continúan pendientes Finanzas, métodos inferenciales, estrategia, Streamlit, Power BI y revisión pública. [Matriz](reports/phase06/acceptance.json) · [Traspaso](HANDOFF.md)
+
+
+## Current owner status - Phase 06 reconciliation
+
+Phase 05 independent Windows validation, Git publication
+and validated snapshot export are complete.
+
+P05-04 and P05-07 remain partial under the approved
+M05-Q03 exception.
+
+Phase 06 is a candidate pending independent Windows
+validation, Git publication and final snapshot export.
+
+This section supersedes earlier pending Phase 05 states.
+
+
+## Current owner status - Phase 06 (2026-12-02)
+
+This section supersedes earlier pending Windows validation states.
+
+Phase 05:
+- Independently validated and published as v0.5.
+- P05-04 and P05-07 remain partial under M05-Q03.
+
+Phase 06:
+- Independent technical validation completed.
+- Numerical exception I40/D59 explicitly approved.
+- Source code and original analytical evidence preserved.
+- Final manifest, Git publication and validated export pending.
+
+Accumulated analytical coverage:
+- 9 of 12 modules.
+- 40 of 49 KPIs, including documented unavailable metrics.
+- 24 of 32 business questions.
+- 74 of 74 analytical checks passed.
+- 91 analytical outputs equivalent under the documented
+  acceptance rules: 61 byte-identical, 29 pixel-identical
+  and 1 numerically equivalent under D59.
+
+Stable published version remains v0.5 until v0.6 publication.
+
+Phase 07 has not been started.

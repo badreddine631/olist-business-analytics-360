@@ -1,0 +1,18 @@
+{
+  "metric_version": "06.1",
+  "contact_start": "2017-07-01",
+  "contact_comparable_start": "2018-01-01",
+  "contact_end": "2018-06-01",
+  "contact_early_border": "2017-06-01",
+  "deal_observation_end": "2018-11-01",
+  "sensitivity_early_end": "2018-07-01",
+  "purchase_start": "2017-02-01",
+  "purchase_end": "2018-09-01",
+  "prudent_purchase_end": "2018-08-01",
+  "horizons": [30, 60, 90],
+  "min_contributors": 10,
+  "geo_thresholds_km": [10, 25, 50],
+  "geo_medoid_seed": "olist-geo-06-fixed-1",
+  "geo_medoid_per_stratum": 3,
+  "geo_medoid_max_candidates": 500
+}

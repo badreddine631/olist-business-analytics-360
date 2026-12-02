@@ -92,3 +92,19 @@ Implementación y riesgos residuales de I01–I15 en [ISSUE_IMPLEMENTATION.md](d
 - Exact encoding cause remains unverified.
 - Existing M05-Q03 review and publication restrictions remain open.
 - Local secret ACL and Docker security-profile review remain pending.
+
+## Fase 06
+
+| ID | Incidencia | Estado |
+|---|---|---|
+| I36 | Sesión aislada se reinició durante desarrollo. | PostgreSQL recuperó su WAL al reiniciar privado. Release, saldo y 37 huellas exactos. Evidencias repetidas con misma fuente. |
+| I37 | Una barra del gráfico recibió nulo suprimido, y revisión de contenido confundió un decimal largo con posible ID. | Cerrado. Se omiten barras protegidas y el control de clave usa la celda completa. Regresión histórica y repetición final iguales. |
+| I38 | Una elección de representante CEP está en empate numérico de distancia a mediana. | Se mantuvo el punto aprobado PostgreSQL y se registraron tolerancias. El cálculo de 25 km coincide con la cobertura original. |
+| I39 | Formato y distribución del recurso administrativo. | Se obtuvo el blob íntegro de br-geojson, con SHA-256 y 27 códigos. Año de límites no individualizado. Cartografía separada de coordenadas de transacción. |
+
+
+## Phase 06 - Independent Windows audit
+
+| ID | Issue | Resolution |
+|---|---|---|
+| I40 | Residual cross-platform numerical differences in geo_sensitivity.csv: 19 of 11312 cells, maximum absolute difference 3e-13 km. | Accepted under owner-approved decision D59. Strict binary comparison remains FAIL. Numerical equivalence passed. Original code and evidence preserved. Exact mathematical origin not isolated. |

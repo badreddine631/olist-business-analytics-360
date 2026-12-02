@@ -38,3 +38,8 @@ docs/phase04/PHASE03_VALIDATED_SNAPSHOT_MANIFEST.sha256 -text
 docs/phase05/WORK_EXECUTION_05.md -text
 docs/phase05/WORK_EXECUTION_05_06.md -text
 docs/phase05/PHASE04_VALIDATED_SNAPSHOT_MANIFEST.sha256 -text
+
+# Frozen Phase 06 instructions, reference manifest and original boundary bytes.
+docs/phase06/WORK_EXECUTION_06.md -text
+docs/phase06/PHASE05_FROZEN_SNAPSHOT_MANIFEST.sha256 -text
+docs/phase06/brazil_states.geojson -text
