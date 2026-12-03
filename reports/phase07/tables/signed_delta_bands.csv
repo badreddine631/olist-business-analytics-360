@@ -1,0 +1,9 @@
+band,orders
+above_100,2
+above_1_to_100,222
+exact,97003
+minus_100_to_minus_1,15
+minus_1_to_minus_cent,20
+minus_cent,168
+plus_cent,102
+plus_cent_to_1,32

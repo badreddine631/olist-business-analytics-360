@@ -1,0 +1,6 @@
+scenario,n,factor,observed_freight_brl,simulated_freight_brl,change_brl,simulated_basket_brl,assumptions
+conservative,95461,0.98,2176408.87,2132880.69,-43528.18,15202109.46,owner_approved_for_simulation
+central,95461,0.95,2176408.87,2067588.43,-108820.44,15136817.20,owner_approved_for_simulation
+favorable,95461,0.90,2176408.87,1958767.98,-217640.89,15027996.75,owner_approved_for_simulation
+base,95461,1.00,2176408.87,2176408.87,0.00,15245637.64,arithmetic_control
+upside_freight,95461,1.05,2176408.87,2285229.31,108820.44,15354458.08,illustrative_sensitivity

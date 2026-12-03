@@ -108,3 +108,28 @@ Implementación y riesgos residuales de I01–I15 en [ISSUE_IMPLEMENTATION.md](d
 | ID | Issue | Resolution |
 |---|---|---|
 | I40 | Residual cross-platform numerical differences in geo_sensitivity.csv: 19 of 11312 cells, maximum absolute difference 3e-13 km. | Accepted under owner-approved decision D59. Strict binary comparison remains FAIL. Numerical equivalence passed. Original code and evidence preserved. Exact mathematical origin not isolated. |
+
+## Fase 07
+
+| ID | Incidencia | Estado y resolución |
+|---|---|---|
+| I41 | PostgreSQL 17.12 no estaba instalado en el ejecutor. | Cerrada. Se usaron binarios nativos exactos extraídos de paquetes Debian en clúster local, con 37 huellas y saldos históricos. |
+| I42 | M10-Q03 requería selección expresa de hipótesis. | Cerrada. El propietario aprobó −2 %, −5 % y −10 %. Se versionó la respuesta sin alterar el plan previo. |
+| I43 | La exportación Git añade entradas de directorio y las herramientas Windows pueden introducir BOM o CRLF. | Resuelta y probada en Git con core.autocrlf=true sobre Linux. Validación nativa Windows pendiente. |
+| I44 | La evaluación por timestamp altera materialmente la magnitud de la brecha. | Documentada. La regla civil contractual permanece principal y el análisis por timestamp se publica como sensibilidad. |
+
+
+## Phase 07 - Independent owner audit
+
+- I42: Owner-approved freight assumptions verified.
+  The original pre-approval plan remains unchanged.
+- I43: Git export, ZIP entry limits and BOM/CRLF handling
+  passed the independent Windows Git Bash integration tests.
+  PowerShell-specific execution remains untested.
+- I44: Civil-day definition remains the primary rule;
+  timestamp sensitivity remains documented.
+- I40: Historical D59 difference reproduced without changes
+  to its approved scope.
+
+No new analytical implementation incident was identified
+during the independent Phase 07 audit.

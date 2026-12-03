@@ -39,3 +39,7 @@ Tránsito p90 454,30 h; retraso civil 6,82% y hora 8,17% en el mismo D. Brecha d
 ## Fase 06
 
 677/5.997 leads maduros con acuerdo válido observado antes de 90 días. 288/345 acuerdos enlazados maduros con una compra entregada en h90. Conversión y seguimiento usan ejes diferentes. Distancia usable en 107.191/108.967 líneas bajo regla primaria y 105.392 al exigir ciudad. [Hallazgos](reports/phase06/findings.csv)
+
+## Phase 07
+
+Across 97,564 comparable orders in CO-01, 291 are more than one cent apart and the signed difference is BRL +2,731.04. Credit card lines account for 78.35% of the recorded amount on the broader P grain. The observed late score gap is −2.019710 points and the adjusted single-seller association is −2.001058. See the [Phase 07 findings](reports/phase07/findings.csv) for populations, evidence and interpretation limits.

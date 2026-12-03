@@ -1,0 +1,26 @@
+{
+  "version": "v0.7 candidate",
+  "scope": ["M10", "M11"],
+  "baseline": {
+    "version": "v0.6_VALIDATED",
+    "commit": "294b8e3b65a3243efd4d5efc3418e05541666358",
+    "external_sha256": "7c8088c61033899f1629fb728f265a7140c24c4f25e6e55b4ac609766f0259c0"
+  },
+  "release_state": "CANDIDATE_PENDING_OWNER_AUDIT",
+  "criteria": [
+    {"id": "P07-01", "state": "PASS", "requirement": "Línea base exacta, fuente, PostgreSQL 17.12 y permisos efectivos", "evidence": ["release_invariance.json", "contract_tests.json", "integration_checks.txt"]},
+    {"id": "P07-02", "state": "PASS", "requirement": "M10-Q01: conciliación sin fan-out por poblaciones, periodo y estado", "evidence": ["financial_analysis.md", "tables/reconciliation_summary.csv", "tables/reconciliation_month.csv", "crosscheck.json"]},
+    {"id": "P07-03", "state": "PASS", "requirement": "M10-Q02: importe, línea, pedido, cuotas y concentración", "evidence": ["tables/payment_methods.csv", "tables/payment_installments.csv", "tables/payment_concentration.csv", "figures/m10_cuotas.png", "crosscheck.json"]},
+    {"id": "P07-04", "state": "PASS", "requirement": "M10-Q03: supuestos aprobados, sensibilidad e identidad reproducible", "evidence": ["../../config/phase07_scenarios.json", "tables/freight_scenarios.csv", "contract_tests.json"]},
+    {"id": "P07-05", "state": "PASS", "requirement": "M11-Q01: plan previo, IC agrupado, tamaño de efecto, Holm y cobertura", "evidence": ["../../docs/phase07/STATISTICAL_PLAN.md", "tables/stat_confirmatory.csv", "tables/response_coverage.csv", "crosscheck.json"]},
+    {"id": "P07-06", "state": "PASS", "requirement": "M11-Q02: ajuste monovendedor, sensibilidad de varianza, diagnósticos y contraste alternativo", "evidence": ["tables/model_coefficients.csv", "tables/model_diagnostics.csv", "tables/model_support.csv", "tables/model_sensitivity.csv", "crosscheck.json"]},
+    {"id": "P07-07", "state": "PASS", "requirement": "M11-Q03: alternativas de selección, fechas, no respuesta y FDR separado", "evidence": ["tables/stat_exploration.csv", "tables/nonresponse_bounds.csv", "statistical_analysis.md"]},
+    {"id": "P07-08", "state": "PASS", "requirement": "Regresión fases 01 a 06, conservación de I40/D59, dos ejecuciones y contraste con CSV", "evidence": ["historical_reproduction.json", "historical_execution.txt", "release_invariance.json", "crosscheck.json", "reproducibility.json"]},
+    {"id": "P07-09", "state": "PASS", "requirement": "ZIP, manifiesto, delta, preflight, índice, exportación Git y protecciones", "evidence": ["integration_checks.txt", "../../docs/phase07/INTEGRATION.md", "../../docs/phase07/file_changes.csv", "../../SNAPSHOT_MANIFEST.sha256"]},
+    {"id": "P07-10", "state": "PASS", "requirement": "Trazabilidad, informes, ejecución, continuidad y guía de aprendizaje", "evidence": ["../../docs/phase07/TRACEABILITY.md", "../../docs/phase07/LOCAL_RUN.md", "executive_report.md", "financial_analysis.md", "statistical_analysis.md", "learning_guide.md", "test_report.md"]},
+    {"id": "P07-WINDOWS", "state": "NOT_RUN", "requirement": "Integración, rutas nativas Git Bash y PowerShell, Docker/WSL 2 y comparación Windows/Linux de la candidata", "evidence": ["../../docs/phase07/LOCAL_RUN.md", "../../docs/phase07/INTEGRATION.md"]},
+    {"id": "P05-04", "state": "PARTIAL", "requirement": "Revisión humana autorizada de comentarios", "evidence": ["../phase05/acceptance.json"]},
+    {"id": "P05-07", "state": "PARTIAL", "requirement": "M05-Q03: Kappa, revisión y autorización de difusión", "evidence": ["../phase05/acceptance.json"]},
+    {"id": "D59-STRICT-OWNER", "state": "FAIL", "requirement": "Comparación binaria histórica conservada bajo excepción D59 aprobada", "evidence": ["../phase06/windows_cross_platform_reproducibility.json", "../phase06/windows_owner_exception_approval.json"]}
+  ]
+}

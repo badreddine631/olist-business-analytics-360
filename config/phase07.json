@@ -1,0 +1,18 @@
+{
+  "version": "07.1",
+  "window": ["2017-02-01", "2018-09-01"],
+  "seed": 170307,
+  "bootstrap_replicates": 2200,
+  "alpha": 0.05,
+  "interest_score_points": 0.25,
+  "interest_low_score_pp": 5,
+  "min_per_arm": 30,
+  "min_clusters_per_arm": 30,
+  "min_reporting_cell": 10,
+  "statistic_decimals": 6,
+  "seller_history_cut": "2018-01-01",
+  "seller_group_breaks": [10, 100],
+  "sensitivity_winsor_quantile": 0.99,
+  "freight_multipliers": ["0.98", "0.95", "0.90", "1.00", "1.05"],
+  "scenario_assumptions_approved": false
+}

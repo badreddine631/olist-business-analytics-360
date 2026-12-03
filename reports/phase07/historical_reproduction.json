@@ -1,0 +1,40 @@
+{
+  "controls_passed": 74,
+  "owner_historical_strict_D59": "FAIL",
+  "reproduced": {
+    "bytes_identical": 91
+  },
+  "runs": [
+    {
+      "controls_passed": 26,
+      "controls_total": 26,
+      "different": [],
+      "outputs": {
+        "bytes_identical": 43
+      },
+      "phase": "04",
+      "strict_current": "PASS"
+    },
+    {
+      "controls_passed": 26,
+      "controls_total": 26,
+      "different": [],
+      "outputs": {
+        "bytes_identical": 26
+      },
+      "phase": "05",
+      "strict_current": "PASS"
+    },
+    {
+      "controls_passed": 22,
+      "controls_total": 22,
+      "different": [],
+      "outputs": {
+        "bytes_identical": 22
+      },
+      "phase": "06",
+      "strict_current": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

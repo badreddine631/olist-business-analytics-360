@@ -120,3 +120,31 @@ reports/phase06/windows_owner_exception_approval.json.
 
 The numerical diagnosis and strict comparison are retained
 as separate evidence files.
+
+## Phase 07
+
+| ID | Decision | Rationale |
+|---|---|---|
+| D60 | Keep TR-12 and separate observed payment lines, comparable orders and complete delivered baskets. | Compatible grains and valid amounts preserve economic identities and denominators. |
+| D61 | Record owner-approved freight multipliers 0.98, 0.95 and 0.90 in a separate versioned configuration. | Preserve the prior plan, an arithmetic identity control and illustrative sensitivity; inputs do not estimate actual costs. |
+| D62 | Use the Phase 07 statistical plan, cluster-level resampling, Holm for the seven confirmatory contrasts and BH separately. | Repeated buyers and prespecified families affect uncertainty. Secondary choices remain visible. |
+| D63 | Use explanatory OLS in the monovendor cohort, with pre-period seller volume and robust covariance alternatives. | The business estimand is in rating points; the model adjusts observables and retains observational limits. |
+| D64 | Verify at most 560 ZIP entries, 10 MiB per member and 40 MiB expanded; compare exact staged blobs. | Accommodates current Git exports with redundant directories while keeping bounded parsing and preserving owner bytes. |
+| D65 | Keep six decimals for inference, a single BLAS thread, and D59 only as historically approved. | Clarifies precision in advance and maintains strict new output comparison. |
+
+
+## Phase 07 - Owner validation of existing decisions
+
+- D61: Verified the approved freight multipliers
+  0.98, 0.95 and 0.90 against the versioned configuration.
+  The 1.00 reference and illustrative 1.05 sensitivity
+  remain distinct from the approved scenarios.
+- D64: Verified bounded ZIP processing, exact Git blobs,
+  conflict detection and safe integration on Windows.
+- D65: Reproduced all 27 Phase 07 analytical outputs
+  without introducing a new numerical exception.
+- D59 remains limited to the four authorized columns
+  of the historical Phase 06 geo_sensitivity.csv.
+
+Preserve the original statistical plan, its SHA-256,
+the original analytical evidence and historical strict FAIL.

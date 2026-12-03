@@ -1,0 +1,30 @@
+{
+  "financial_sections_verified": 132,
+  "independently_reconciled_orders": 99441,
+  "installment_cells": 53,
+  "method_cells": 11,
+  "monetary_tolerance_cent": 0,
+  "source_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+  "statistical": {
+    "alternative_poisson_ci": [
+      -2.060163515816556,
+      -1.9812961602257388
+    ],
+    "model": {
+      "buyers": 50579,
+      "estimate": -2.001058176873675,
+      "high": -1.9506347149369205,
+      "low": -2.051481638810429,
+      "n": 51678,
+      "se": 0.025726113167620256
+    },
+    "n_late": 6357,
+    "n_on_time": 88462,
+    "poisson_replicates": 2400,
+    "prespecified_different_bootstrap_comparison_points": 0.02,
+    "publication_rounding_tolerance_points": 5e-07,
+    "score_gap": -2.019710323054881
+  },
+  "status": "PASS",
+  "valid_baskets": 95461
+}

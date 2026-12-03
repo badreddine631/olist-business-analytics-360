@@ -40,3 +40,13 @@ Mismas fuentes Olist y licencia CC BY-NC-SA 4.0, runtime fijado y dependencias d
 ## Fase 06
 
 Límites administrativos grano UF: br-geojson, Henrique Malvar, basado en IBGE, CC0 1.0 según el distribuidor. Blob, SHA-256, fecha de acceso y CRS en [Cartografía](docs/phase06/CARTOGRAPHY.md). El recurso no se usa como fuente comercial ni para validar frontera histórica. El mapa no exporta puntos Olist. Licencia de datos Olist y revisión privada/pública mantienen su estado independiente.
+
+## Phase 07 analytical dependencies
+
+SciPy 1.17.0 (BSD-3-Clause) supplies numerical linear algebra and reference distributions.
+threadpoolctl 3.6.0 (BSD-3-Clause) constrains BLAS thread pools.
+The pinned historical regression dependencies also include pandas 2.2.3 (BSD-3-Clause)
+and pytz 2026.6 (MIT). Their distribution wheels retain notices and dependencies' licenses.
+Availability of Windows x64 wheels for CPython 3.12 was checked from Linux. This does
+not substitute for the owner's independent Windows runtime check. The snapshot does
+not redistribute the PostgreSQL packages, dependency wheels or source datasets.

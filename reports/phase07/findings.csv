@@ -1,0 +1,8 @@
+id,module,question,evidence,implication,limit
+F07-01,M10,M10-Q01,291 of 97564 comparable orders exceed BRL 0.01; 728 have payments only,Audit discrepancy and coverage strata separately,No cause or refunds observed
+F07-02,M10,M10-Q02,Credit card 73.98 percent of lines and 78.35 percent of recorded amount,Prioritize a real settlement and acquirer linkage,No fee or collection date
+F07-03,M10,M10-Q02,Top 10 percent of paying orders hold 38.28 percent of recorded amount,Stratify an amount-weighted review,Concentration measures the observed payment mix
+F07-04,M10,M10-Q03,Central approved arithmetic scenario changes freight by minus BRL 108820.44,Request shipping costs and validate contracts before piloting,Mix and quantities are fixed assumptions
+F07-05,M11,M11-Q01,Late mean score minus on-time mean equals minus 2.019710; buyer CI excludes the business threshold,Collect incident causes and plan prospective evaluation,Observed responses and delivery selection
+F07-06,M11,M11-Q02,Adjusted single-seller late coefficient is minus 2.001058; buyer CI minus 2.051482 to minus 1.950635,Association persists after observed adjustment,No causal effect or prediction at purchase
+F07-07,M11,M11-Q03,Timestamp-based rule reduces gap magnitude by 0.291765 points,Specify the operational clock before evaluating SLAs,Observation is sensitive to the delay definition

@@ -181,3 +181,17 @@ La [inspección del catálogo real](reports/phase03/database_columns.csv) verifi
 ## Campos Fase 06
 
 `eligible`, `converted`, `censored` separan madurez de outcome en H. `mature_linked`, `active`, `without_activity` corresponden a F por acuerdo. `agreement_order_pairs`, `distinct_seller_order_pairs` y `order_ids_distinct` miden granos diferentes. `window_state` distingue salidas temporalmente elegibles, censura, inválidos y antes de CO-01. `common_delta_p50` mide cambio de distancia sobre intersección. `confirmed_uf` distingue concordancia de UF usable. El CEP se manipula como cadena de cinco caracteres en un entorno local, sin publicación de filas. [Metodología](docs/phase06/METHODOLOGY.md)
+
+## Phase 07 analytical fields
+
+| Field | Grain | Definition |
+|---|---|---|
+| item_total_brl | Order | Historical sum of complete price plus freight lines with coverage; eligible U further requires commercial validity and delivered status. |
+| payment_delta_brl | Order | Historical TR-12 observed payments less item total when both totals are known. |
+| order_reach | Method and population | Distinct orders with the method / distinct orders with any payment; overlaps across methods. |
+| positive_method_lines | Method and population | Payment lines with strictly positive installments; zero, unknown and negative are accounted separately. |
+| simulated_freight_brl | Scenario | Eligible U freight times the declared Decimal multiplier, rounded once to BRL cents. |
+| effect estimate | Prespecified cohort | Late minus on-time average observed score; buyer-cluster bootstrap intervals in points. |
+| model late_by_day | Model and covariance | Conditional coefficient in points or probability units, using observable pre-delivery covariates in a retrospective design. |
+
+Phase 07 aggregate CSV field meanings and denominator rules are documented in [the methodology](docs/phase07/METHODOLOGY.md).

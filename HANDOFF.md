@@ -121,3 +121,30 @@ The published owner-validated v0.6 snapshot must become
 the baseline for Phase 07 after its release.
 
 Do not begin Phase 07 without explicit owner authorization.
+
+## Phase 07 handoff
+
+The candidate builds on the official v0.6_VALIDATED archive, commit 294b8e3b65a3243efd4d5efc3418e05541666358. The baseline manifest and each of the owner's four Phase 06 independent Windows artifacts are included by original bytes. Use [the Phase 07 integration guide](docs/phase07/INTEGRATION.md) for a detached audit worktree, exact preflight, explicit application, staged hash verification and Git ZIP export. Use [the operating guide](docs/phase07/LOCAL_RUN.md) to reproduce the PostgreSQL analysis and compare both runs. The owner performs the independent audit and release. The Phase 07 evidence is indexed in the [acceptance matrix](reports/phase07/acceptance.json).
+
+
+## Owner handoff - Phase 07
+
+Independent Windows validation has completed successfully
+using Git Bash, Docker Desktop and WSL 2.
+
+Read reports/phase07/windows_independent_validation.md
+and the six supporting windows_*.json files.
+
+Preserve the statistical plan, approved freight assumptions,
+original analytical outputs and all historical owner evidence.
+
+The Phase 07 audit requires no new numerical exception.
+
+Retain the historical strict FAIL and the exact scope of D59.
+
+After publication, the verified v0.7_VALIDATED snapshot
+must become the sole baseline for Phase 08.
+
+Phase 08 covers M12 Business Strategy.
+
+Do not start Phase 08 without explicit owner authorization.

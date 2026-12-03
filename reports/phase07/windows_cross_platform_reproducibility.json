@@ -1,0 +1,167 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "path": "figures/m10_cuotas.png",
+      "first_sha256": "3bd1c3735b1a02f0c3b0d0016054e1ef0c643520020de398fc8297aac23f49be",
+      "second_sha256": "340060c42da923d0fed5f41d0180e70e633042354704af4874a8c4f9dbc9ec3c",
+      "result": "pixels_identical"
+    },
+    {
+      "path": "figures/m10_medios.png",
+      "first_sha256": "036cca3a2c269d42eb6397fce452d639031085e194c080741afc3e5cd5322eb9",
+      "second_sha256": "7d6d6e1ae139469bdaf1046cf9bd223baa4666db819e7e5c86ba20846bdf351b",
+      "result": "pixels_identical"
+    },
+    {
+      "path": "figures/m10_reconciliacion.png",
+      "first_sha256": "54dc88c3c93f88d431d312440620f3c4343a57b0547920c44e22ceedc7482b9d",
+      "second_sha256": "873ce8d769dde7cf3e14a94aa5d9ab2f818c1b60cfb9eacf84ca74a032153e3d",
+      "result": "pixels_identical"
+    },
+    {
+      "path": "figures/m11_brecha.png",
+      "first_sha256": "563d9118b81c66a80d09219d962e5b3ef3c274aa205c5ad8df3dd0baa2f21d8b",
+      "second_sha256": "4c4794cd0e8ca26acfa64437e0b544b073f83a794cbbbad46f5248a232b142d8",
+      "result": "pixels_identical"
+    },
+    {
+      "path": "figures/m11_coeficiente.png",
+      "first_sha256": "19d3074ff76727bc05a748324933553fe400882e43b4917dfb83a758f5b22c75",
+      "second_sha256": "7354785c9798390983395557552cdab3bc585ddcf30f71cfa177352f4e1fe856",
+      "result": "pixels_identical"
+    },
+    {
+      "path": "figures/m11_residuos.png",
+      "first_sha256": "7b86293764547284e33f8ba7c6a2af13ad9924a9155efe2f3b4acd7ffa92f9a6",
+      "second_sha256": "02e1a6f838165fe0575fe05f814343c591683e9ec26be77ebbe9f4ef896e2270",
+      "result": "pixels_identical"
+    },
+    {
+      "path": "metrics.json",
+      "first_sha256": "6d430bc3cf24a0b414e40325ca740d4322db62dbadef49e9d89b35ecb03f2504",
+      "second_sha256": "6d430bc3cf24a0b414e40325ca740d4322db62dbadef49e9d89b35ecb03f2504",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "run_context.json",
+      "first_sha256": "65ab96702a263abf978ea2d0ecf57b5666a0c42747f393deba37c2c6191de97a",
+      "second_sha256": "65ab96702a263abf978ea2d0ecf57b5666a0c42747f393deba37c2c6191de97a",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/basket_month.csv",
+      "first_sha256": "1f8cef2d8ff49fb87b5307697f2de023f44cd2947a2d2bdf657e223b835a0f3c",
+      "second_sha256": "1f8cef2d8ff49fb87b5307697f2de023f44cd2947a2d2bdf657e223b835a0f3c",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/freight_scenarios.csv",
+      "first_sha256": "24ff7e9719a2f380bad6584959f9f0c6c4eb6b70a389e9ad2c031bbb44d52e12",
+      "second_sha256": "24ff7e9719a2f380bad6584959f9f0c6c4eb6b70a389e9ad2c031bbb44d52e12",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/model_coefficients.csv",
+      "first_sha256": "d429134839d326402cb66b5b6e70f023c9833d1c191b359908dd8e60a91df00f",
+      "second_sha256": "d429134839d326402cb66b5b6e70f023c9833d1c191b359908dd8e60a91df00f",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/model_diagnostics.csv",
+      "first_sha256": "d3d2ce5b3e3a1e2f14f767eaf18942753d20a2309a5faf5ba62bec32594b7396",
+      "second_sha256": "d3d2ce5b3e3a1e2f14f767eaf18942753d20a2309a5faf5ba62bec32594b7396",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/model_sensitivity.csv",
+      "first_sha256": "02692e392f5728b2a32db950c5839c4245dec99bfbfb65bd3876f302e308236b",
+      "second_sha256": "02692e392f5728b2a32db950c5839c4245dec99bfbfb65bd3876f302e308236b",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/model_support.csv",
+      "first_sha256": "bcb48c6d2e7b594e53c5e6bbe6e824dc358cac552542fbf71cb151c38ffcca05",
+      "second_sha256": "bcb48c6d2e7b594e53c5e6bbe6e824dc358cac552542fbf71cb151c38ffcca05",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/multiple_payments.csv",
+      "first_sha256": "05d16dfb830648b46769daf86bf42d4cf7f2e95364cc74a695a183e09797a794",
+      "second_sha256": "05d16dfb830648b46769daf86bf42d4cf7f2e95364cc74a695a183e09797a794",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/nonresponse_bounds.csv",
+      "first_sha256": "fd232f23e963e9847d9b3bb777c005e6770e2da118602f25c28a18826a1407ae",
+      "second_sha256": "fd232f23e963e9847d9b3bb777c005e6770e2da118602f25c28a18826a1407ae",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/payment_concentration.csv",
+      "first_sha256": "dad5e2f4d76066483d6b9dbaaf6473742aebad80a9a92e51a858b14daae42493",
+      "second_sha256": "dad5e2f4d76066483d6b9dbaaf6473742aebad80a9a92e51a858b14daae42493",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/payment_installments.csv",
+      "first_sha256": "b70b9b857e17e77cda3807024024dd9b711ef8160b1f70dbbe0ec3bcbd9db2c8",
+      "second_sha256": "b70b9b857e17e77cda3807024024dd9b711ef8160b1f70dbbe0ec3bcbd9db2c8",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/payment_methods.csv",
+      "first_sha256": "d4cc7357f77c62544b8def11aead8a057934359bc408c29899e6441b3153024f",
+      "second_sha256": "d4cc7357f77c62544b8def11aead8a057934359bc408c29899e6441b3153024f",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/payment_month.csv",
+      "first_sha256": "b7a1e6facf8d42e161f1fb7280e5268aadc13bb68d537a9a4c783652d35ea31a",
+      "second_sha256": "b7a1e6facf8d42e161f1fb7280e5268aadc13bb68d537a9a4c783652d35ea31a",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/reconciliation_month.csv",
+      "first_sha256": "f6660aa16047a7f8466103817f9f3277ab9a5b45d719e4f60e2d093dc041d65a",
+      "second_sha256": "f6660aa16047a7f8466103817f9f3277ab9a5b45d719e4f60e2d093dc041d65a",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/reconciliation_summary.csv",
+      "first_sha256": "f4e1815fe704a380877770af28247249b0c4cd277c40be4e7390f2c4015af926",
+      "second_sha256": "f4e1815fe704a380877770af28247249b0c4cd277c40be4e7390f2c4015af926",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/residual_deciles.csv",
+      "first_sha256": "ae54f540504c5357028d3a5249542f636d33f4e7332113f7e4172512af945b93",
+      "second_sha256": "ae54f540504c5357028d3a5249542f636d33f4e7332113f7e4172512af945b93",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/response_coverage.csv",
+      "first_sha256": "8cf871c12313d2b82c82773eee81f2aee5642115ae299a33480a5a84638a366e",
+      "second_sha256": "8cf871c12313d2b82c82773eee81f2aee5642115ae299a33480a5a84638a366e",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/signed_delta_bands.csv",
+      "first_sha256": "7bc1c159879816fb7c9502aac4a3cd35f44e70d4e8d9ff6d686fdd8cd8cf88cb",
+      "second_sha256": "7bc1c159879816fb7c9502aac4a3cd35f44e70d4e8d9ff6d686fdd8cd8cf88cb",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/stat_confirmatory.csv",
+      "first_sha256": "d0af8fadc01e204b0b71e7f7c460b96a4b22c32fa800e3fd6d3ee8b570859a0c",
+      "second_sha256": "d0af8fadc01e204b0b71e7f7c460b96a4b22c32fa800e3fd6d3ee8b570859a0c",
+      "result": "bytes_identical"
+    },
+    {
+      "path": "tables/stat_exploration.csv",
+      "first_sha256": "1bd8b7e0cf3f8506f7557531dfc37fa6363ea75d94552d1d60125dec46095e05",
+      "second_sha256": "1bd8b7e0cf3f8506f7557531dfc37fa6363ea75d94552d1d60125dec46095e05",
+      "result": "bytes_identical"
+    }
+  ]
+}

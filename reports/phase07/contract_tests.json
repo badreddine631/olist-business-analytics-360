@@ -1,0 +1,101 @@
+{
+  "status": "PASS",
+  "tests": [
+    {
+      "id": "TK-03",
+      "status": "PASS"
+    },
+    {
+      "id": "TK-13",
+      "status": "PASS"
+    },
+    {
+      "id": "TK-33",
+      "status": "PASS"
+    },
+    {
+      "id": "TK-34",
+      "status": "PASS"
+    },
+    {
+      "id": "TK-39",
+      "status": "PASS"
+    },
+    {
+      "id": "TK-41",
+      "status": "PASS"
+    },
+    {
+      "id": "TK-42",
+      "status": "PASS"
+    },
+    {
+      "id": "TK-45",
+      "status": "PASS"
+    },
+    {
+      "id": "P07-null-zero",
+      "status": "PASS"
+    },
+    {
+      "id": "P07-filter",
+      "status": "PASS"
+    },
+    {
+      "id": "P07-no-fanout",
+      "status": "PASS"
+    },
+    {
+      "id": "P07-scenario",
+      "status": "PASS"
+    },
+    {
+      "id": "TK-36",
+      "status": "PASS"
+    },
+    {
+      "id": "P07-determinism",
+      "status": "PASS"
+    },
+    {
+      "id": "P07-multiplicity",
+      "status": "PASS"
+    },
+    {
+      "id": "P07-effect-interval",
+      "status": "PASS"
+    },
+    {
+      "id": "P07-empty-model",
+      "status": "PASS"
+    },
+    {
+      "id": "P07-role-and-release",
+      "status": "PASS"
+    },
+    {
+      "id": "P07-live-reconciliation",
+      "status": "PASS"
+    },
+    {
+      "id": "P07-live-empty",
+      "status": "PASS"
+    },
+    {
+      "id": "P07-evidence-reconciliation-chart",
+      "status": "PASS"
+    },
+    {
+      "id": "P07-evidence-installments-chart",
+      "status": "PASS"
+    },
+    {
+      "id": "P07-evidence-interval-chart",
+      "status": "PASS"
+    },
+    {
+      "id": "P07-evidence-figure-files",
+      "status": "PASS"
+    }
+  ]
+}

@@ -716,3 +716,7 @@ Versión 05.1 añade KPI-05, 08, 24, 25, 26, 27, 28, 31, 32, 35, 36, 47, 49. Cin
 ## Versión semántica 06.1
 
 Implementa KPI-07, 09, 29, 30 y 46 y aplica N/D contractual a KPI-38/40/43. Reutiliza KPI-02/16/24/28/31/32 sin cambiar su fórmula. Los ejes de compra, adquisición, acuerdo y GEO son independientes. [Contratos](docs/phase06/METRIC_IMPLEMENTATION.md)
+
+## Phase 07 coverage
+
+Added KPI-03 observed payments, KPI-13 sum of complete delivered baskets, KPI-33 payment methods and installments, and KPI-34 reconciliation coverage and differences. KPI-39 ROI, KPI-41 profit and margin, KPI-42 commissions, and KPI-45 returns retain their approved non-estimability definitions. M10 and M11 reuse KPI-01, 02, 05, 08, 24, 26, 27, 36 and 47. See [coverage and questions](docs/phase07/TRACEABILITY.md).

@@ -100,3 +100,27 @@
   evidence files under reports/phase06/.
 - No source code corrections were required.
 - Final Git publication and validated export remain pending.
+
+## v0.7 candidate
+
+- Added M10 financial reconciliation, payment participation, installments and concentration, with versioned freight sensitivities.
+- Added M11 cluster-based uncertainty, prespecified tests, explanatory adjustment and sensitivity analysis for missingness and outcome rules.
+- Added independent CSV and estimator verification, reproduction evidence and exact snapshot/index integration.
+- Preserved the v0.6_VALIDATED manifest, owner evidence for D59, and historical SQL migrations and results.
+
+
+## Phase 07 - Independent Windows validation (2026-12-03)
+
+- Integrated the exact v0.6_VALIDATED baseline.
+- Passed 23 integration and security checks.
+- Executed M10 and M11 on Windows.
+- Passed 24 analytical controls and independent verification.
+- Reproduced 27 outputs byte for byte on Windows.
+- Cross-platform comparison: 21 byte-identical and
+  6 pixel-identical outputs.
+- Repeated all 74 historical analytical controls.
+- Preserved the approved historical D59 exception.
+- Verified 37 PostgreSQL fingerprints and run_id invariance.
+- Added the owner report and six supporting JSON files.
+- No analytical code corrections or new exceptions required.
+- Final Git publication and validated export remain pending.

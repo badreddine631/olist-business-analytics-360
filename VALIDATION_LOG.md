@@ -135,3 +135,37 @@ PASS WITH APPROVED EXCEPTION.
 
 The original cross-platform strict FAIL remains preserved.
 See reports/phase06/windows_independent_validation.md.
+
+## Phase 07 candidate
+
+Linux execution verified the baseline and source, then reproduced the historical PostgreSQL release key, 37 fingerprints and exact monetary totals. The regression included 21 unit tests, 74 prior analytical checks, 91 byte-identical earlier analytical outputs in Linux and 19 byte-identical historical non-graphical outputs. The original owner D59 binary FAIL was preserved. The Phase 07 report records 24 analytical checks, independent raw CSV and alternative estimator verification, 27 repeated outputs and the isolated Git integration and archive test. The Phase 07 Windows execution is NOT_RUN. [Detailed evidence](reports/phase07/test_report.md).
+
+
+## Phase 07 - Independent Windows validation (2026-12-03)
+
+| Check | Result |
+|---|---|
+| Integration and security | 23/23 PASS |
+| Financial and statistical execution | PASS |
+| Phase 07 analytical controls | 24/24 PASS |
+| Independent financial and statistical verification | PASS |
+| Windows/Windows reproduction | 27/27 byte-identical |
+| Windows/Linux reproduction | 21 byte-identical, 6 pixel-identical |
+| Historical analytical controls | 74/74 PASS |
+| Historical analytical outputs | 91/91 accepted including D59 |
+| Historical D59 strict comparison | FAIL preserved |
+| PostgreSQL logical fingerprints | 37/37 identical |
+| Before/after PostgreSQL including run_id | PASS |
+| Historical unit tests | 21/21 PASS |
+| Phase 02 design validation | PASS |
+| Phase 01 quality controls | 479 evaluated |
+| Historical evidence | 19/19 byte-identical |
+| Independent historical CSV/Decimal check | PASS |
+| Python dependency consistency | PASS |
+
+Independent Phase 07 technical validation: PASS.
+
+No new numerical exception was required.
+
+See reports/phase07/windows_independent_validation.md
+and the six supporting owner JSON files.

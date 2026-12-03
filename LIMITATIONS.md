@@ -122,3 +122,33 @@ Cohen's Kappa and dissemination approval remain pending.
 Local secret ACLs, Docker security-profile review,
 privacy, licensing and public dissemination restrictions
 remain documented and unresolved.
+
+## Phase 07
+
+Real income, costs, refunds, ROI, profits, margins, fees, commissions and returns require external accounts or event data. Freight scenarios keep all other observed quantities fixed. Amounts are nominal BRL and purchase date is a payment timing proxy. Comparative ratings are conditional on eligible delivery and response. The adjusted analysis assumes measured covariates and does not establish a causal or purchase-time predictive relationship. These historical data do not establish current commercial conditions.
+
+Independent Windows evaluation, the local secrets ACL and Docker security profile reviews remain pending. D59 retains only its approved historical scope and the original strict FAIL. The M05-Q03 privacy exception, human adjudication, Cohen kappa and publication clearance remain open, together with the historical CAC, ROAS and market share source limitations and project data licensing restrictions.
+
+
+## Phase 07 - Independent owner validation clarification
+
+The Windows Git Bash and Docker/WSL 2 route has passed
+independent validation.
+
+Native Windows PostgreSQL and the PowerShell-specific
+workflow remain untested.
+
+The approved freight reductions are hypothetical scenarios,
+not estimates of actual operating savings or profits.
+
+Financial metrics without adequate sources remain N/D.
+Statistical associations do not demonstrate causality.
+
+M05-Q03, P05-04, P05-07, human comment review,
+applied Cohen's Kappa and dissemination approval remain open.
+
+D59 retains its original scope. The historical strict
+FAIL is preserved and no tolerance is extended to Phase 07.
+
+Local secret ACLs, Docker security-profile review,
+privacy, licensing and public dissemination remain unresolved.

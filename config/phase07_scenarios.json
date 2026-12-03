@@ -1,0 +1,6 @@
+{
+  "owner_approved_on": "2026-12-02",
+  "owner_approved_multipliers": ["0.98", "0.95", "0.90"],
+  "baseline_multiplier": "1.00",
+  "extra_unapproved_sensitivity_multiplier": "1.05"
+}

@@ -1,0 +1,77 @@
+{
+  "configuration": {
+    "alpha": 0.05,
+    "bootstrap_replicates": 2200,
+    "freight_multipliers": [
+      "0.98",
+      "0.95",
+      "0.90",
+      "1.00",
+      "1.05"
+    ],
+    "interest_low_score_pp": 5,
+    "interest_score_points": 0.25,
+    "min_clusters_per_arm": 30,
+    "min_per_arm": 30,
+    "min_reporting_cell": 10,
+    "scenario_assumptions_approved": false,
+    "seed": 170307,
+    "seller_group_breaks": [
+      10,
+      100
+    ],
+    "seller_history_cut": "2018-01-01",
+    "sensitivity_winsor_quantile": 0.99,
+    "statistic_decimals": 6,
+    "version": "07.1",
+    "window": [
+      "2017-02-01",
+      "2018-09-01"
+    ]
+  },
+  "emitted_rows": {
+    "basket_month": 19,
+    "freight_scenarios": 5,
+    "model_coefficients": 114,
+    "model_diagnostics": 3,
+    "model_sensitivity": 12,
+    "model_support": 105,
+    "multiple_payments": 6,
+    "nonresponse_bounds": 1,
+    "payment_concentration": 27,
+    "payment_installments": 53,
+    "payment_methods": 11,
+    "payment_month": 191,
+    "reconciliation_month": 136,
+    "reconciliation_summary": 18,
+    "residual_deciles": 30,
+    "response_coverage": 12,
+    "signed_delta_bands": 8,
+    "stat_confirmatory": 6,
+    "stat_exploration": 7
+  },
+  "freight_assumptions": {
+    "baseline_multiplier": "1.00",
+    "extra_unapproved_sensitivity_multiplier": "1.05",
+    "owner_approved_multipliers": [
+      "0.98",
+      "0.95",
+      "0.90"
+    ],
+    "owner_approved_on": "2026-12-02"
+  },
+  "plan_sha256": "fb85bfcb111c3a62b89bf01ae9823ada53b715cb810837e290b28e87145b5300",
+  "postgresql_version_num": 170012,
+  "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+  "source_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+  "statistical_engine": {
+    "blas_threads": 1,
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "transaction": "REPEATABLE READ READ ONLY",
+  "window": {
+    "end_exclusive": "2018-09-01",
+    "start": "2017-02-01"
+  }
+}

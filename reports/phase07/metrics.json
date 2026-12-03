@@ -1,0 +1,1609 @@
+{
+  "financial": {
+    "complete_basket": {
+      "basket_brl": "15245637.64",
+      "delivered": 95461,
+      "freight_brl": "2176408.87",
+      "merchandise_brl": "13069228.77",
+      "n": 95461
+    },
+    "kpi_records": [
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "all_item_lines": 108967
+        },
+        "denominator": 1,
+        "detail": {
+          "proxy": false
+        },
+        "exclusions": "Price nulo/negativo fuera del numerador; cero válido; PK ítem",
+        "metric_id": "KPI-01",
+        "metric_version": "04.1",
+        "n": 108967,
+        "numerator": "13069228.77",
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "D",
+        "query": "sql/phase04/item_series.sql",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.item:price,status,purchase_on,seller_id,category_code,buyer_state",
+        "state": "available",
+        "unit": "BRL",
+        "value": "13069228.77",
+        "warnings": "No es ingreso de Olist"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "all_item_lines": 108967
+        },
+        "denominator": 1,
+        "detail": {
+          "proxy": false
+        },
+        "exclusions": "Sin flete conocido N/D; cero se conserva; PK ítem",
+        "metric_id": "KPI-02",
+        "metric_version": "04.1",
+        "n": 108967,
+        "numerator": "2176408.87",
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "D",
+        "query": "sql/phase04/item_series.sql",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.item:freight_value,status,purchase_on,seller_id,category_code",
+        "state": "available",
+        "unit": "BRL",
+        "value": "2176408.87",
+        "warnings": "No estima costes logísticos"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "invalid_values": 0,
+          "lines": 102670,
+          "negative_installments": 0,
+          "orders": 98292,
+          "paid_brl": "15805992.53",
+          "positive_installments": 102668,
+          "unknown_installments": 0,
+          "valid_values": 102670,
+          "zero_installments": 2,
+          "zero_values": 8
+        },
+        "denominator": 1,
+        "detail": {
+          "method": "all"
+        },
+        "exclusions": "Nulos/negativos fuera del total comercial, positivos y cero presentes; clave compuesta",
+        "metric_id": "KPI-03",
+        "metric_version": "07.1",
+        "n": 102670,
+        "numerator": "15805992.53",
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "P",
+        "query": "sql/phase07",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.payment:payment_value,payment_type,status,purchase_on",
+        "state": "available",
+        "unit": "BRL",
+        "value": "15805992.53",
+        "warnings": "Compra es fecha proxy; no ingreso ni reembolso"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "invalid_values": 0,
+          "lines": 19524,
+          "negative_installments": 0,
+          "orders": 19524,
+          "paid_brl": "2835607.78",
+          "positive_installments": 19524,
+          "unknown_installments": 0,
+          "valid_values": 19524,
+          "zero_installments": 0,
+          "zero_values": 0
+        },
+        "denominator": 1,
+        "detail": {
+          "method": "boleto"
+        },
+        "exclusions": "Nulos/negativos fuera del total comercial, positivos y cero presentes; clave compuesta",
+        "metric_id": "KPI-03",
+        "metric_version": "07.1",
+        "n": 19524,
+        "numerator": "2835607.78",
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "P",
+        "query": "sql/phase07",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.payment:payment_value,payment_type,status,purchase_on",
+        "state": "available",
+        "unit": "BRL",
+        "value": "2835607.78",
+        "warnings": "Compra es fecha proxy; no ingreso ni reembolso"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "invalid_values": 0,
+          "lines": 75954,
+          "negative_installments": 0,
+          "orders": 75666,
+          "paid_brl": "12383906.03",
+          "positive_installments": 75952,
+          "unknown_installments": 0,
+          "valid_values": 75954,
+          "zero_installments": 2,
+          "zero_values": 0
+        },
+        "denominator": 1,
+        "detail": {
+          "method": "credit_card"
+        },
+        "exclusions": "Nulos/negativos fuera del total comercial, positivos y cero presentes; clave compuesta",
+        "metric_id": "KPI-03",
+        "metric_version": "07.1",
+        "n": 75954,
+        "numerator": "12383906.03",
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "P",
+        "query": "sql/phase07",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.payment:payment_value,payment_type,status,purchase_on",
+        "state": "available",
+        "unit": "BRL",
+        "value": "12383906.03",
+        "warnings": "Compra es fecha proxy; no ingreso ni reembolso"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "invalid_values": 0,
+          "lines": 1518,
+          "negative_installments": 0,
+          "orders": 1517,
+          "paid_brl": "217004.53",
+          "positive_installments": 1518,
+          "unknown_installments": 0,
+          "valid_values": 1518,
+          "zero_installments": 0,
+          "zero_values": 0
+        },
+        "denominator": 1,
+        "detail": {
+          "method": "debit_card"
+        },
+        "exclusions": "Nulos/negativos fuera del total comercial, positivos y cero presentes; clave compuesta",
+        "metric_id": "KPI-03",
+        "metric_version": "07.1",
+        "n": 1518,
+        "numerator": "217004.53",
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "P",
+        "query": "sql/phase07",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.payment:payment_value,payment_type,status,purchase_on",
+        "state": "available",
+        "unit": "BRL",
+        "value": "217004.53",
+        "warnings": "Compra es fecha proxy; no ingreso ni reembolso"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "invalid_values": 0,
+          "lines": 2,
+          "negative_installments": 0,
+          "orders": 2,
+          "paid_brl": "0.00",
+          "positive_installments": 2,
+          "unknown_installments": 0,
+          "valid_values": 2,
+          "zero_installments": 0,
+          "zero_values": 2
+        },
+        "denominator": 1,
+        "detail": {
+          "method": "not_defined"
+        },
+        "exclusions": "Nulos/negativos fuera del total comercial, positivos y cero presentes; clave compuesta",
+        "metric_id": "KPI-03",
+        "metric_version": "07.1",
+        "n": 2,
+        "numerator": "0.00",
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "P",
+        "query": "sql/phase07",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.payment:payment_value,payment_type,status,purchase_on",
+        "state": "available",
+        "unit": "BRL",
+        "value": "0.00",
+        "warnings": "Compra es fecha proxy; no ingreso ni reembolso"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "invalid_values": 0,
+          "lines": 5672,
+          "negative_installments": 0,
+          "orders": 3803,
+          "paid_brl": "369474.19",
+          "positive_installments": 5672,
+          "unknown_installments": 0,
+          "valid_values": 5672,
+          "zero_installments": 0,
+          "zero_values": 6
+        },
+        "denominator": 1,
+        "detail": {
+          "method": "voucher"
+        },
+        "exclusions": "Nulos/negativos fuera del total comercial, positivos y cero presentes; clave compuesta",
+        "metric_id": "KPI-03",
+        "metric_version": "07.1",
+        "n": 5672,
+        "numerator": "369474.19",
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "P",
+        "query": "sql/phase07",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.payment:payment_value,payment_type,status,purchase_on",
+        "state": "available",
+        "unit": "BRL",
+        "value": "369474.19",
+        "warnings": "Compra es fecha proxy; no ingreso ni reembolso"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "fecha civil de compra",
+        "attribution_grain": "contractual",
+        "coverage": {
+          "day0_hour0": 87654,
+          "day0_hour1": 1290,
+          "day1_hour0": 0,
+          "day1_hour1": 6509,
+          "delivered": 95461,
+          "delta_hour_minus_day_pp": "1.351450452054938032330047248",
+          "early": 87654,
+          "eligible": 95453,
+          "eligible_hour": 95453,
+          "headers": 98292,
+          "hour_rate": "0.08170513236880978072978324411",
+          "inverted": 0,
+          "joint": 95453,
+          "joint_late_day": 6509,
+          "joint_late_hour": 7799,
+          "late": 6509,
+          "late_days_p50": "7.0",
+          "late_days_p90": "22.0",
+          "missing": 8,
+          "non_midnight": 0,
+          "rate": "0.06819062784826040040648277163",
+          "same_day": 1290
+        },
+        "denominator": 95453,
+        "exclusions": "Nulos fuera de N y D; misma compra y cronología de TR-09",
+        "metric_id": "KPI-05",
+        "metric_version": "05.1",
+        "n": 95453,
+        "numerator": 6509,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "L",
+        "query": "sql/phase05 + src.analytics.phase05.OperationsMetrics",
+        "reason_nd": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.order_fact:late_by_day,status,purchase_on,buyer_state",
+        "state": "available",
+        "unit": "proporción",
+        "value": "0.06819062784826040040648277163",
+        "warnings": "Promesa histórica de precisión de día, zona no confirmada"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "fecha civil de compra",
+        "attribution_grain": "contractual",
+        "coverage": {
+          "all_eligible_mean": "4.156275814553520270245816065",
+          "covered_without_valid_score": 0,
+          "eligible_score_coverage": "0.9933585443270026502969799185",
+          "first_mean": "4.156569331519503938751621374",
+          "low": 12140,
+          "mean": "4.155999873453763168717770255",
+          "missing_review": 634,
+          "orders": 95461,
+          "review_coverage": "0.9933585443270026502969799185",
+          "review_rows": 95347,
+          "score_1": 9247,
+          "score_2": 2893,
+          "score_3": 7834,
+          "score_4": 18699,
+          "score_5": 56154,
+          "score_sum": 394101,
+          "score_valid": 94827,
+          "with_review": 94827
+        },
+        "denominator": 95461,
+        "exclusions": "NULL review_rows indica ausencia de respuesta registrada; D incluye todos los pedidos D",
+        "metric_id": "KPI-08",
+        "metric_version": "05.1",
+        "n": 95461,
+        "numerator": 94827,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "D",
+        "query": "sql/phase05 + src.analytics.phase05.OperationsMetrics",
+        "reason_nd": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.order_fact:review_rows,order_id,status,purchase_on,buyer_state",
+        "state": "available",
+        "unit": "proporción",
+        "value": "0.9933585443270026502969799185",
+        "warnings": "Respuesta sesgada y posible validez de score distinta"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "basket_brl": "15245637.64",
+          "delivered": 95461,
+          "freight_brl": "2176408.87",
+          "merchandise_brl": "13069228.77",
+          "n": 95461
+        },
+        "denominator": 1,
+        "detail": {},
+        "exclusions": "Cesta completa no negativa; un pedido sin valores completos no contribuye; cobertura visible",
+        "metric_id": "KPI-13",
+        "metric_version": "07.1",
+        "n": 95461,
+        "numerator": "15245637.64",
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "U",
+        "query": "sql/phase07",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.order_fact:item_total_brl,order_id,status,purchase_on;mart.item:price,freight_value",
+        "state": "available",
+        "unit": "BRL",
+        "value": "15245637.64",
+        "warnings": "Definición de cesta, no de pago"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "fecha civil de compra",
+        "attribution_grain": "contractual",
+        "coverage": {
+          "candidate": 97118,
+          "coverage": "0.9998764389711484997631746947",
+          "headers": 98292,
+          "inverted": 0,
+          "missing": 12,
+          "other_state": 1174,
+          "p25": "0.215277777777777777777777777800",
+          "p50": "0.34222222222222222222222222220",
+          "p75": "14.4198611111111111111111111075",
+          "p90": "34.4850",
+          "p95": "48.2106944444444444444444444425",
+          "stage": "approval",
+          "valid": 97106,
+          "zero": 1272
+        },
+        "denominator": 97106,
+        "exclusions": "Usar TR-09 por tramo; cero válido con timestamps iguales; nulo jamás 0",
+        "metric_id": "KPI-24",
+        "metric_version": "05.1",
+        "n": 97106,
+        "numerator": null,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "L",
+        "query": "sql/phase05 + src.analytics.phase05.OperationsMetrics",
+        "reason_nd": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.order_fact:approval_seconds,preparation_seconds,transit_seconds,delivery_seconds,order_quality_flags",
+        "state": "available",
+        "unit": "horas",
+        "value": "0.34222222222222222222222222220",
+        "warnings": "Preparación es proxy hasta transportista"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "fecha civil de compra",
+        "attribution_grain": "contractual",
+        "coverage": {
+          "candidate": 96542,
+          "coverage": "0.9857782105197737772161339106",
+          "headers": 98292,
+          "inverted": 1359,
+          "missing": 14,
+          "other_state": 1750,
+          "p25": "21.6280555555555555555555555600",
+          "p50": "44.281944444444444444444444440",
+          "p75": "86.3255555555555555555555555600",
+          "p90": "143.95183333333333333333333336",
+          "p95": "192.836388888888888888888888900",
+          "stage": "preparation",
+          "valid": 95169,
+          "zero": 0
+        },
+        "denominator": 95169,
+        "exclusions": "Usar TR-09 por tramo; cero válido con timestamps iguales; nulo jamás 0",
+        "metric_id": "KPI-24",
+        "metric_version": "05.1",
+        "n": 95169,
+        "numerator": null,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "L",
+        "query": "sql/phase05 + src.analytics.phase05.OperationsMetrics",
+        "reason_nd": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.order_fact:approval_seconds,preparation_seconds,transit_seconds,delivery_seconds,order_quality_flags",
+        "state": "available",
+        "unit": "horas",
+        "value": "44.281944444444444444444444440",
+        "warnings": "Preparación es proxy hasta transportista"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "fecha civil de compra",
+        "attribution_grain": "contractual",
+        "coverage": {
+          "candidate": 95461,
+          "coverage": "0.9997171619823802390505022994",
+          "headers": 98292,
+          "inverted": 18,
+          "missing": 9,
+          "other_state": 2831,
+          "p25": "98.5295833333333333333333333350",
+          "p50": "170.50013888888888888888888890",
+          "p75": "289.088680555555555555555555550",
+          "p90": "454.29947222222222222222222225",
+          "p95": "582.138333333333333333333333325",
+          "stage": "transit",
+          "valid": 95434,
+          "zero": 5
+        },
+        "denominator": 95434,
+        "exclusions": "Usar TR-09 por tramo; cero válido con timestamps iguales; nulo jamás 0",
+        "metric_id": "KPI-24",
+        "metric_version": "05.1",
+        "n": 95434,
+        "numerator": null,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "L",
+        "query": "sql/phase05 + src.analytics.phase05.OperationsMetrics",
+        "reason_nd": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.order_fact:approval_seconds,preparation_seconds,transit_seconds,delivery_seconds,order_quality_flags",
+        "state": "available",
+        "unit": "horas",
+        "value": "170.50013888888888888888888890",
+        "warnings": "Preparación es proxy hasta transportista"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "fecha civil de compra",
+        "attribution_grain": "contractual",
+        "coverage": {
+          "candidate": 95461,
+          "coverage": "0.9999161961429274782371858665",
+          "headers": 98292,
+          "inverted": 0,
+          "missing": 8,
+          "other_state": 2831,
+          "p25": "161.865277777777777777777777800",
+          "p50": "244.98388888888888888888888890",
+          "p75": "376.866388888888888888888888900",
+          "p90": "554.06244444444444444444444442",
+          "p95": "701.472777777777777777777777740",
+          "stage": "delivery",
+          "valid": 95453,
+          "zero": 0
+        },
+        "denominator": 95453,
+        "exclusions": "Usar TR-09 por tramo; cero válido con timestamps iguales; nulo jamás 0",
+        "metric_id": "KPI-24",
+        "metric_version": "05.1",
+        "n": 95453,
+        "numerator": null,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "L",
+        "query": "sql/phase05 + src.analytics.phase05.OperationsMetrics",
+        "reason_nd": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.order_fact:approval_seconds,preparation_seconds,transit_seconds,delivery_seconds,order_quality_flags",
+        "state": "available",
+        "unit": "horas",
+        "value": "244.98388888888888888888888890",
+        "warnings": "Preparación es proxy hasta transportista"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "fecha civil de compra",
+        "attribution_grain": "contractual",
+        "coverage": {
+          "all_eligible_mean": "4.156275814553520270245816065",
+          "covered_without_valid_score": 0,
+          "eligible_score_coverage": "0.9933585443270026502969799185",
+          "first_mean": "4.156569331519503938751621374",
+          "low": 12140,
+          "mean": "4.155999873453763168717770255",
+          "missing_review": 634,
+          "orders": 95461,
+          "review_coverage": "0.9933585443270026502969799185",
+          "review_rows": 95347,
+          "score_1": 9247,
+          "score_2": 2893,
+          "score_3": 7834,
+          "score_4": 18699,
+          "score_5": 56154,
+          "score_sum": 394101,
+          "score_valid": 94827,
+          "with_review": 94827
+        },
+        "denominator": 94827,
+        "exclusions": "TR-11 elige una última reseña válida; media sensibilidad en misma cohorte cuando posible",
+        "metric_id": "KPI-26",
+        "metric_version": "05.1",
+        "n": 94827,
+        "numerator": 394101,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "D",
+        "query": "sql/phase05 + src.analytics.phase05.OperationsMetrics",
+        "reason_nd": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.order_fact:order_review_score,review_alt_first,review_alt_mean,order_id",
+        "state": "available",
+        "unit": "puntos y proporción",
+        "value": "4.155999873453763168717770255",
+        "warnings": "Experiencia del pedido; sesgo de respuesta"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "fecha civil de compra",
+        "attribution_grain": "contractual",
+        "coverage": {
+          "any_present": 40264,
+          "any_share": "0.4222891123999706335805006975",
+          "low": 12214,
+          "mean": "4.155725927402015794938487839",
+          "message_present": 38553,
+          "review_rows": 95347,
+          "score_1": 9301,
+          "score_2": 2913,
+          "score_3": 7879,
+          "score_4": 18798,
+          "score_5": 56456,
+          "score_sum": 396236,
+          "score_valid": 95347,
+          "timing_valid": 95347,
+          "title_present": 11206
+        },
+        "denominator": 95347,
+        "exclusions": "PK compuesta; mismo review_id en pedidos distintos se conserva; sin score válido N/D",
+        "metric_id": "KPI-27",
+        "metric_version": "05.1",
+        "n": 95347,
+        "numerator": 396236,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "D",
+        "query": "sql/phase05 + src.analytics.phase05.OperationsMetrics",
+        "reason_nd": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.review:review_score,score_valid,review_id,order_id,purchase_on,status",
+        "state": "available",
+        "unit": "puntos y proporción",
+        "value": "4.155725927402015794938487839",
+        "warnings": "La dependencia por pedido debe tratarse en inferencia"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "invalid_values": 0,
+          "lines": 102670,
+          "negative_installments": 0,
+          "orders": 98292,
+          "paid_brl": "15805992.53",
+          "positive_installments": 102668,
+          "unknown_installments": 0,
+          "valid_values": 102670,
+          "zero_installments": 2,
+          "zero_values": 8
+        },
+        "denominator": 102670,
+        "detail": {
+          "installment_distribution": [
+            {
+              "denominator": 102668,
+              "k": 1,
+              "n": 51911,
+              "share": "0.5056200568823781509331047649"
+            },
+            {
+              "denominator": 102668,
+              "k": 2,
+              "n": 12310,
+              "share": "0.1199010402462305684341761795"
+            },
+            {
+              "denominator": 102668,
+              "k": 3,
+              "n": 10352,
+              "share": "0.1008298593524759418708847937"
+            },
+            {
+              "denominator": 102668,
+              "k": 4,
+              "n": 7020,
+              "share": "0.06837573538005999922078934040"
+            },
+            {
+              "denominator": 102668,
+              "k": 5,
+              "n": 5180,
+              "share": "0.05045389020921806210308957027"
+            },
+            {
+              "denominator": 102668,
+              "k": 6,
+              "n": 3870,
+              "share": "0.03769431565823820469864027740"
+            },
+            {
+              "denominator": 102668,
+              "k": 7,
+              "n": 1597,
+              "share": "0.01555499279230139868313398527"
+            },
+            {
+              "denominator": 102668,
+              "k": 8,
+              "n": 4223,
+              "share": "0.04113258269373125024350333113"
+            },
+            {
+              "denominator": 102668,
+              "k": 9,
+              "n": 636,
+              "share": "0.006194724743834495655900572720"
+            },
+            {
+              "denominator": 102668,
+              "k": 10,
+              "n": 5230,
+              "share": "0.05094089687146920169867923793"
+            },
+            {
+              "denominator": 102668,
+              "k": 11,
+              "n": 23,
+              "share": "0.0002240230646355242139712471267"
+            },
+            {
+              "denominator": 102668,
+              "k": 12,
+              "n": 131,
+              "share": "0.001275957455097985740444929287"
+            },
+            {
+              "denominator": 102668,
+              "k": 13,
+              "n": 16,
+              "share": "0.0001558421319203646705886936533"
+            },
+            {
+              "denominator": 102668,
+              "k": 14,
+              "n": 15,
+              "share": "0.0001461019986753418786769003000"
+            },
+            {
+              "denominator": 102668,
+              "k": 15,
+              "n": 74,
+              "share": "0.0007207698601316866014727081466"
+            },
+            {
+              "denominator": 102668,
+              "k": 16,
+              "n": 5,
+              "share": "0.00004870066622511395955896676667"
+            },
+            {
+              "denominator": 102668,
+              "k": 17,
+              "n": 8,
+              "share": "0.00007792106596018233529434682666"
+            },
+            {
+              "denominator": 102668,
+              "k": 18,
+              "n": 27,
+              "share": "0.0002629835976156153816184205400"
+            },
+            {
+              "denominator": 102668,
+              "k": 20,
+              "n": 17,
+              "share": "0.0001655822651653874625004870067"
+            },
+            {
+              "denominator": 102668,
+              "k": 21,
+              "n": 3,
+              "share": "0.00002922039973506837573538006000"
+            },
+            {
+              "denominator": 102668,
+              "k": 22,
+              "n": 1,
+              "share": "0.000009740133245022791911793353333"
+            },
+            {
+              "denominator": 102668,
+              "k": 23,
+              "n": 1,
+              "share": "0.000009740133245022791911793353333"
+            },
+            {
+              "denominator": 102668,
+              "k": 24,
+              "n": 18,
+              "share": "0.0001753223984104102544122803600"
+            }
+          ],
+          "line_share": "1",
+          "method": "all"
+        },
+        "exclusions": "Cuota cero/nula fuera de D2, contar por separado. Método NULL en rótulo desconocido; selector método redefine universo y etiqueta",
+        "metric_id": "KPI-33",
+        "metric_version": "07.1",
+        "n": 102670,
+        "numerator": 102670,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "P",
+        "query": "sql/phase07",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.payment:payment_type,payment_installments,payment_value,status,purchase_on",
+        "state": "available",
+        "unit": "líneas y proporción",
+        "value": 102670,
+        "warnings": "Cuotas declaradas, sin coste financiero"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "invalid_values": 0,
+          "lines": 19524,
+          "negative_installments": 0,
+          "orders": 19524,
+          "paid_brl": "2835607.78",
+          "positive_installments": 19524,
+          "unknown_installments": 0,
+          "valid_values": 19524,
+          "zero_installments": 0,
+          "zero_values": 0
+        },
+        "denominator": 102670,
+        "detail": {
+          "installment_distribution": [
+            {
+              "denominator": 19524,
+              "k": 1,
+              "n": 19524,
+              "share": "1"
+            }
+          ],
+          "line_share": "0.1901626570565890717833836564",
+          "method": "boleto"
+        },
+        "exclusions": "Cuota cero/nula fuera de D2, contar por separado. Método NULL en rótulo desconocido; selector método redefine universo y etiqueta",
+        "metric_id": "KPI-33",
+        "metric_version": "07.1",
+        "n": 19524,
+        "numerator": 19524,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "P",
+        "query": "sql/phase07",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.payment:payment_type,payment_installments,payment_value,status,purchase_on",
+        "state": "available",
+        "unit": "líneas y proporción",
+        "value": 19524,
+        "warnings": "Cuotas declaradas, sin coste financiero"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "invalid_values": 0,
+          "lines": 75954,
+          "negative_installments": 0,
+          "orders": 75666,
+          "paid_brl": "12383906.03",
+          "positive_installments": 75952,
+          "unknown_installments": 0,
+          "valid_values": 75954,
+          "zero_installments": 2,
+          "zero_values": 0
+        },
+        "denominator": 102670,
+        "detail": {
+          "installment_distribution": [
+            {
+              "denominator": 75952,
+              "k": 1,
+              "n": 25195,
+              "share": "0.3317226669475458184116283969"
+            },
+            {
+              "denominator": 75952,
+              "k": 2,
+              "n": 12310,
+              "share": "0.1620760480303349483884558669"
+            },
+            {
+              "denominator": 75952,
+              "k": 3,
+              "n": 10352,
+              "share": "0.1362966083842426795871076469"
+            },
+            {
+              "denominator": 75952,
+              "k": 4,
+              "n": 7020,
+              "share": "0.09242679587107646934906256583"
+            },
+            {
+              "denominator": 75952,
+              "k": 5,
+              "n": 5180,
+              "share": "0.06820096903307352011796924373"
+            },
+            {
+              "denominator": 75952,
+              "k": 6,
+              "n": 3870,
+              "share": "0.05095323362123446387191910680"
+            },
+            {
+              "denominator": 75952,
+              "k": 7,
+              "n": 1597,
+              "share": "0.02102643775015799452285654097"
+            },
+            {
+              "denominator": 75952,
+              "k": 8,
+              "n": 4223,
+              "share": "0.05560090583526437750157994523"
+            },
+            {
+              "denominator": 75952,
+              "k": 9,
+              "n": 636,
+              "share": "0.008373709711396671582051822203"
+            },
+            {
+              "denominator": 75952,
+              "k": 10,
+              "n": 5230,
+              "share": "0.06885927954497577417316199705"
+            },
+            {
+              "denominator": 75952,
+              "k": 11,
+              "n": 23,
+              "share": "0.0003028228354750368653886665262"
+            },
+            {
+              "denominator": 75952,
+              "k": 12,
+              "n": 131,
+              "share": "0.001724773541183905624605013693"
+            },
+            {
+              "denominator": 75952,
+              "k": 13,
+              "n": 16,
+              "share": "0.0002106593638087212976616810617"
+            },
+            {
+              "denominator": 75952,
+              "k": 14,
+              "n": 15,
+              "share": "0.0001974931535706762165578259954"
+            },
+            {
+              "denominator": 75952,
+              "k": 15,
+              "n": 74,
+              "share": "0.0009742995576153360016852749105"
+            },
+            {
+              "denominator": 75952,
+              "k": 16,
+              "n": 5,
+              "share": "0.00006583105119022540551927533179"
+            },
+            {
+              "denominator": 75952,
+              "k": 17,
+              "n": 8,
+              "share": "0.0001053296819043606488308405309"
+            },
+            {
+              "denominator": 75952,
+              "k": 18,
+              "n": 27,
+              "share": "0.0003554876764272171898040867917"
+            },
+            {
+              "denominator": 75952,
+              "k": 20,
+              "n": 17,
+              "share": "0.0002238255740467663787655361281"
+            },
+            {
+              "denominator": 75952,
+              "k": 21,
+              "n": 3,
+              "share": "0.00003949863071413524331156519907"
+            },
+            {
+              "denominator": 75952,
+              "k": 22,
+              "n": 1,
+              "share": "0.00001316621023804508110385506636"
+            },
+            {
+              "denominator": 75952,
+              "k": 23,
+              "n": 1,
+              "share": "0.00001316621023804508110385506636"
+            },
+            {
+              "denominator": 75952,
+              "k": 24,
+              "n": 18,
+              "share": "0.0002369917842848114598693911944"
+            }
+          ],
+          "line_share": "0.7397876692315184571929482809",
+          "method": "credit_card"
+        },
+        "exclusions": "Cuota cero/nula fuera de D2, contar por separado. Método NULL en rótulo desconocido; selector método redefine universo y etiqueta",
+        "metric_id": "KPI-33",
+        "metric_version": "07.1",
+        "n": 75954,
+        "numerator": 75954,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "P",
+        "query": "sql/phase07",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.payment:payment_type,payment_installments,payment_value,status,purchase_on",
+        "state": "available",
+        "unit": "líneas y proporción",
+        "value": 75954,
+        "warnings": "Cuotas declaradas, sin coste financiero"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "invalid_values": 0,
+          "lines": 1518,
+          "negative_installments": 0,
+          "orders": 1517,
+          "paid_brl": "217004.53",
+          "positive_installments": 1518,
+          "unknown_installments": 0,
+          "valid_values": 1518,
+          "zero_installments": 0,
+          "zero_values": 0
+        },
+        "denominator": 102670,
+        "detail": {
+          "installment_distribution": [
+            {
+              "denominator": 1518,
+              "k": 1,
+              "n": 1518,
+              "share": "1"
+            }
+          ],
+          "line_share": "0.01478523424564137528002337586",
+          "method": "debit_card"
+        },
+        "exclusions": "Cuota cero/nula fuera de D2, contar por separado. Método NULL en rótulo desconocido; selector método redefine universo y etiqueta",
+        "metric_id": "KPI-33",
+        "metric_version": "07.1",
+        "n": 1518,
+        "numerator": 1518,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "P",
+        "query": "sql/phase07",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.payment:payment_type,payment_installments,payment_value,status,purchase_on",
+        "state": "available",
+        "unit": "líneas y proporción",
+        "value": 1518,
+        "warnings": "Cuotas declaradas, sin coste financiero"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "invalid_values": 0,
+          "lines": 2,
+          "negative_installments": 0,
+          "orders": 2,
+          "paid_brl": "0.00",
+          "positive_installments": 2,
+          "unknown_installments": 0,
+          "valid_values": 2,
+          "zero_installments": 0,
+          "zero_values": 2
+        },
+        "denominator": 102670,
+        "detail": {
+          "installment_distribution": [
+            {
+              "denominator": 2,
+              "k": 1,
+              "n": 2,
+              "share": "1"
+            }
+          ],
+          "line_share": "0.00001947988701665530339924028441",
+          "method": "not_defined"
+        },
+        "exclusions": "Cuota cero/nula fuera de D2, contar por separado. Método NULL en rótulo desconocido; selector método redefine universo y etiqueta",
+        "metric_id": "KPI-33",
+        "metric_version": "07.1",
+        "n": 2,
+        "numerator": 2,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "P",
+        "query": "sql/phase07",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.payment:payment_type,payment_installments,payment_value,status,purchase_on",
+        "state": "available",
+        "unit": "líneas y proporción",
+        "value": 2,
+        "warnings": "Cuotas declaradas, sin coste financiero"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "invalid_values": 0,
+          "lines": 5672,
+          "negative_installments": 0,
+          "orders": 3803,
+          "paid_brl": "369474.19",
+          "positive_installments": 5672,
+          "unknown_installments": 0,
+          "valid_values": 5672,
+          "zero_installments": 0,
+          "zero_values": 6
+        },
+        "denominator": 102670,
+        "detail": {
+          "installment_distribution": [
+            {
+              "denominator": 5672,
+              "k": 1,
+              "n": 5672,
+              "share": "1"
+            }
+          ],
+          "line_share": "0.05524495957923444044024544658",
+          "method": "voucher"
+        },
+        "exclusions": "Cuota cero/nula fuera de D2, contar por separado. Método NULL en rótulo desconocido; selector método redefine universo y etiqueta",
+        "metric_id": "KPI-33",
+        "metric_version": "07.1",
+        "n": 5672,
+        "numerator": 5672,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "P",
+        "query": "sql/phase07",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.payment:payment_type,payment_installments,payment_value,status,purchase_on",
+        "state": "available",
+        "unit": "líneas y proporción",
+        "value": 5672,
+        "warnings": "Cuotas declaradas, sin coste financiero"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {
+          "abs_delta_brl": "3001.72",
+          "basket_brl": "15649015.08",
+          "comparable": 97564,
+          "complete_items": 97564,
+          "complete_payments": 98292,
+          "exact": 97003,
+          "freight_brl": "2227615.17",
+          "invalid_amount": 0,
+          "item_presence": 97564,
+          "merchandise_brl": "13421399.91",
+          "neither": 0,
+          "one_cent": 270,
+          "only_items": 0,
+          "only_payments": 728,
+          "orders": 98292,
+          "outside_one_cent": 291,
+          "outside_rate": "0.002982657537616333893649296872",
+          "paid_brl": "15651746.12",
+          "payment_presence": 98292,
+          "signed_delta_brl": "2731.04"
+        },
+        "denominator": 97564,
+        "detail": {},
+        "exclusions": "Usar TR-12. Cero es importe válido; una fuente ausente conserva estado sin delta",
+        "metric_id": "KPI-34",
+        "metric_version": "07.1",
+        "n": 97564,
+        "numerator": 291,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "O",
+        "query": "sql/phase07",
+        "reason_nd": null,
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.order_fact:reconciliation_state,payment_delta_brl,item_total_brl,payment_total_brl,status,purchase_on",
+        "state": "available",
+        "unit": "proporción y pedidos",
+        "value": "0.002982657537616333893649296872",
+        "warnings": "Sin inferir descuentos, reembolsos o causa"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "fecha civil de compra",
+        "attribution_grain": "contractual",
+        "coverage": {
+          "gap": "-2.019710323054880691704544392",
+          "late_coverage": "0.9766477185435550775848824704",
+          "late_covered_no_score": 0,
+          "late_eligible": 6509,
+          "late_low": 3966,
+          "late_mean": "2.271669026270253264118294793",
+          "late_missing_review": 152,
+          "late_score_1": 3417,
+          "late_score_2": 549,
+          "late_score_3": 692,
+          "late_score_4": 645,
+          "late_score_5": 1054,
+          "late_score_sum": 14441,
+          "late_score_valid": 6357,
+          "not_late_coverage": "0.9945808598668825328296456197",
+          "not_late_covered_no_score": 0,
+          "not_late_eligible": 88944,
+          "not_late_low": 8173,
+          "not_late_mean": "4.291379349325133955822839185",
+          "not_late_missing_review": 482,
+          "not_late_score_1": 5829,
+          "not_late_score_2": 2344,
+          "not_late_score_3": 7142,
+          "not_late_score_4": 18054,
+          "not_late_score_5": 55093,
+          "not_late_score_sum": 379624,
+          "not_late_score_valid": 88462
+        },
+        "denominator": {
+          "late": 6357,
+          "not_late": 88462
+        },
+        "exclusions": "Exigir ambos indicadores; D por brazo>=30 provisional; agrupar dependencia según pregunta",
+        "metric_id": "KPI-36",
+        "metric_version": "05.1",
+        "n": {
+          "late": 6357,
+          "not_late": 88462
+        },
+        "numerator": {
+          "late": 14441,
+          "not_late": 379624
+        },
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "STAT",
+        "query": "sql/phase05 + src.analytics.phase05.OperationsMetrics",
+        "reason_nd": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.order_fact:late_by_day,order_review_score,buyer_id,seller_count,purchase_on",
+        "state": "available",
+        "unit": "puntos e IC",
+        "value": "-2.019710323054880691704544392",
+        "warnings": "Asociación descriptiva, sesgo de reseña"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {},
+        "denominator": null,
+        "detail": {},
+        "exclusions": "N/D por falta de base y contrafactual/atribución",
+        "metric_id": "KPI-39",
+        "metric_version": "07.1",
+        "n": null,
+        "numerator": null,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "EXT",
+        "query": "sql/phase07",
+        "reason_nd": "No hay beneficio incremental atribuible, contrafactual ni inversión.",
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "Ausente: beneficio incremental e inversión",
+        "state": "unavailable",
+        "unit": "proporción",
+        "value": null,
+        "warnings": "Faltan inversión y resultado incremental"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {},
+        "denominator": null,
+        "detail": {},
+        "exclusions": "N/D; importes de ítems/pagos no sustituyen cuentas",
+        "metric_id": "KPI-41",
+        "metric_version": "07.1",
+        "n": null,
+        "numerator": null,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "EXT",
+        "query": "sql/phase07",
+        "reason_nd": "No hay liquidaciones netas, costes atribuibles, impuestos ni devoluciones.",
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "Ausente: liquidaciones, costes, impuestos y devoluciones",
+        "state": "unavailable",
+        "unit": "BRL y proporción",
+        "value": null,
+        "warnings": "Sin contabilidad aplicable"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {},
+        "denominator": null,
+        "detail": {},
+        "exclusions": "Sin fuente de comisión no inferir desde deltas",
+        "metric_id": "KPI-42",
+        "metric_version": "07.1",
+        "n": null,
+        "numerator": null,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "EXT",
+        "query": "sql/phase07",
+        "reason_nd": "No hay libro de liquidaciones, contratos ni ajustes de comisiones.",
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "Ausente: contrato, liquidación y ajustes",
+        "state": "unavailable",
+        "unit": "BRL",
+        "value": null,
+        "warnings": "Desconocida la contabilidad contractual"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "purchase_on (fecha civil de compra)",
+        "coverage": {},
+        "denominator": null,
+        "detail": {},
+        "exclusions": "Sin eventos retorno N/D. canceled se informa por KPI-10",
+        "metric_id": "KPI-45",
+        "metric_version": "07.1",
+        "n": null,
+        "numerator": null,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "EXT",
+        "query": "sql/phase07",
+        "reason_nd": "No hay eventos de devolución verificables ni su liquidación.",
+        "reference_period": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "Ausente: eventos y liquidación de devoluciones",
+        "state": "unavailable",
+        "unit": "proporción",
+        "value": null,
+        "warnings": "Estado de pedido y devolución son eventos distintos"
+      },
+      {
+        "applied_filters": {},
+        "attribution": "fecha civil de compra",
+        "attribution_grain": "contractual",
+        "coverage": {
+          "late_n": 6496,
+          "mono": 94193,
+          "promised_n": 94185,
+          "review_n": 93573,
+          "review_sum": 390516
+        },
+        "denominator": 94185,
+        "exclusions": "Usar D>=30 para scorecard y mostrar cobertura; multi separado",
+        "metric_id": "KPI-47",
+        "metric_version": "05.1",
+        "n": 94185,
+        "numerator": 6496,
+        "period": {
+          "end_exclusive": "2018-09-01",
+          "start": "2017-02-01"
+        },
+        "population": "L",
+        "query": "sql/phase05 + src.analytics.phase05.OperationsMetrics",
+        "reason_nd": null,
+        "rejected_filters": {},
+        "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+        "source": "mart.order_fact:late_by_day,seller_count,order_id;mart.seller_day:mono_late_count,mono_late_eligible",
+        "state": "available",
+        "unit": "proporción",
+        "value": "0.06897064288368636194723151245",
+        "warnings": "No atribuye retraso exclusivamente al vendedor"
+      }
+    ],
+    "order_reconciliation": {
+      "abs_delta_brl": "3001.72",
+      "basket_brl": "15649015.08",
+      "comparable": 97564,
+      "complete_items": 97564,
+      "complete_payments": 98292,
+      "exact": 97003,
+      "freight_brl": "2227615.17",
+      "invalid_amount": 0,
+      "item_presence": 97564,
+      "merchandise_brl": "13421399.91",
+      "neither": 0,
+      "one_cent": 270,
+      "only_items": 0,
+      "only_payments": 728,
+      "orders": 98292,
+      "outside_one_cent": 291,
+      "outside_rate": "0.002982657537616333893649296872",
+      "paid_brl": "15651746.12",
+      "payment_presence": 98292,
+      "signed_delta_brl": "2731.04"
+    },
+    "payments": {
+      "all_statuses": {
+        "paying_orders_multiple_lines": 2924,
+        "payment": {
+          "invalid_values": 0,
+          "lines": 102670,
+          "negative_installments": 0,
+          "orders": 98292,
+          "paid_brl": "15805992.53",
+          "positive_installments": 102668,
+          "unknown_installments": 0,
+          "valid_values": 102670,
+          "zero_installments": 2,
+          "zero_values": 8
+        },
+        "payment_method_amount_hhi": "0.6467829738075575398174086468"
+      },
+      "delivered": {
+        "paying_orders_multiple_lines": 2840,
+        "payment": {
+          "invalid_values": 0,
+          "lines": 99674,
+          "negative_installments": 0,
+          "orders": 95461,
+          "paid_brl": "15248329.77",
+          "positive_installments": 99672,
+          "unknown_installments": 0,
+          "valid_values": 99674,
+          "zero_installments": 2,
+          "zero_values": 4
+        },
+        "payment_method_amount_hhi": "0.6484650465746636846928735671"
+      }
+    }
+  },
+  "inference": {
+    "bounds": {
+      "delta_lower": -2.053247,
+      "delta_upper": -1.938161
+    },
+    "gap": {
+      "business_threshold": 0.25,
+      "ci_high": -1.980538,
+      "ci_low": -2.060213,
+      "cluster": "buyer_id",
+      "clusters": 91817,
+      "clusters_late": 6322,
+      "clusters_on_time": 85753,
+      "estimate": -2.01971,
+      "family": "confirmatory",
+      "hedges_g": -1.710026,
+      "id": "C01",
+      "mean_late": 2.271669,
+      "mean_on_time": 4.291379,
+      "n_excluded": 642,
+      "n_late": 6357,
+      "n_on_time": 88462,
+      "p": "<1e-300",
+      "p_adjusted": "<1e-300",
+      "replicates": 2200,
+      "scope": "all",
+      "se": 0.020149,
+      "state": "estimated",
+      "trimmed_delta_10pct": -2.472237
+    },
+    "population": {
+      "delivered": 95461,
+      "eligible_known_buyer": 94819,
+      "model_estimated": 51678,
+      "mono_delivered": 94193,
+      "order_reviews": 95347,
+      "promise_eligible": 95453,
+      "reviewed_in_eligible": 94819
+    },
+    "primary_model": {
+      "ci_high": -1.950635,
+      "ci_low": -2.051482,
+      "clusters": 50579,
+      "estimate": -2.001058,
+      "model": "score",
+      "p": "<1e-300",
+      "p_adjusted": "<1e-300",
+      "se": 0.025726,
+      "term": "late_by_day"
+    }
+  }
+}

@@ -170,3 +170,33 @@ Accumulated analytical coverage:
 Stable published version remains v0.5 until v0.6 publication.
 
 Phase 07 has not been started.
+
+## Phase 07 candidate
+
+The official v0.6_VALIDATED baseline was matched by external SHA-256, Git export comment, inventory and manifest before starting. M10 and M11 extend coverage to 11/12 modules, 48/49 KPIs including documented N/D, and 30/32 business questions. PostgreSQL 17.12 retains release rules 03.1, the release key and 37 logical fingerprints. Phase 07 implementation and Linux audit are complete. The version is a candidate for the owner's Windows audit and release. Earlier status entries describe their respective points in time.
+
+
+## Current owner status - Phase 07 (2026-12-03)
+
+This section supersedes earlier pending audit states.
+
+- Phases 01-06: published in the private Git repository.
+- Phase 05: M05-Q03 exception remains open.
+- Phase 06: D59 approved and documented.
+- Phase 07: independent Windows technical validation PASS.
+- Final Phase 07 Git publication and validated export pending.
+
+Accumulated coverage:
+
+- Modules: 11/12.
+- KPIs covered, including documented N/D: 48/49.
+- Business questions: 30/32.
+- Analytical controls: 98/98.
+- Analytical outputs: 118 accepted.
+- Byte-identical: 82.
+- Pixel-identical: 35.
+- Historical numerical exception D59: 1.
+
+Stable published version remains v0.6 until v0.7 publication.
+
+Phase 08 and M12 have not been authorized or started.

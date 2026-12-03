@@ -112,3 +112,21 @@ python -m scripts.phase03.verify_snapshot ../Olist_Business_Analytics_360_v0.3.z
 ```
 
 Use the matching PostgreSQL client for dump and restore. Reuse a separate local database for verification before switching any configured connection. Data and backup files stay local. Analysis modules, Streamlit and Power BI follow the phase plan.
+
+## Phase 07 candidate
+
+M10 reconciles merchandise, freight and observed payments, describes methods and installments,
+and applies the owner-approved freight scenarios. M11 estimates the association between
+late delivery and review scores, including clustered intervals, an adjusted single-seller
+model and sensitivity checks. Both modules read the historical PostgreSQL 17.12 release
+under the analytical role.
+
+```bash
+python -m pip install -r requirements-phase07.txt
+python -m scripts.phase07 --out .audit/p07 --performance
+python -m scripts.phase07.test_contracts --evidence .audit/p07 --out .audit/p07_contract_tests.json
+```
+
+See the [local run guide](docs/phase07/LOCAL_RUN.md), [integration guide](docs/phase07/INTEGRATION.md),
+[coverage](docs/phase07/TRACEABILITY.md) and [executive report](reports/phase07/executive_report.md).
+The candidate awaits the owner's independent Windows audit.

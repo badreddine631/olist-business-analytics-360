@@ -103,3 +103,35 @@ This section supersedes earlier pending validation tasks.
 
 The Phase 05 M05-Q03 exception and previously documented
 security, privacy and publication limitations remain open.
+
+## Phase 07 candidate handoff
+
+- Audit the Phase 07 candidate in Windows with Git Bash, PowerShell and Docker/WSL 2. Record result differences, if any, before approval.
+- Retain the prior open M05 qualitative review, kappa, publication permissions, secrets ACL and Docker profile checks.
+- M12 and subsequent interfaces remain pending authorization. The current KPI remainder is KPI-37.
+
+
+## Current owner tasks - Phase 07 closure
+
+This section supersedes earlier pending validation states.
+
+- [x] Publish and export the validated Phase 06 baseline.
+- [x] Integrate the Phase 07 candidate.
+- [x] Execute M10 and M11 on Windows.
+- [x] Pass 24 analytical controls.
+- [x] Complete independent financial/statistical verification.
+- [x] Reproduce 27 outputs within and across platforms.
+- [x] Repeat 74 historical analytical controls.
+- [x] Reproduce 91 historical analytical outputs.
+- [x] Verify PostgreSQL invariance including run_id.
+- [x] Pass 21 historical unit tests.
+- [x] Reproduce 19 historical evidence files.
+- [x] Create the independent Phase 07 audit evidence.
+- [x] Update owner continuity documentation.
+- [ ] Verify and stage final snapshot.
+- [ ] Commit, merge and publish v0.7.
+- [ ] Export and verify v0.7_VALIDATED.
+- [ ] Obtain explicit authorization for Phase 08.
+
+Retain all prior unresolved qualitative, security,
+privacy, licensing and publication limitations.
