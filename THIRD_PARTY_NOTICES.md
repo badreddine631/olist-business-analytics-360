@@ -50,3 +50,10 @@ and pytz 2026.6 (MIT). Their distribution wheels retain notices and dependencies
 Availability of Windows x64 wheels for CPython 3.12 was checked from Linux. This does
 not substitute for the owner's independent Windows runtime check. The snapshot does
 not redistribute the PostgreSQL packages, dependency wheels or source datasets.
+
+## Phase 08
+
+M12 uses the already pinned Phase 07 Python environment. No new dependency,
+source dataset or external commercial information is redistributed. The source,
+privacy and licensing restrictions above apply to the derived aggregate evidence
+and any eventual public use.

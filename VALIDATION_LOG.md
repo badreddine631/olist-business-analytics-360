@@ -169,3 +169,51 @@ No new numerical exception was required.
 
 See reports/phase07/windows_independent_validation.md
 and the six supporting owner JSON files.
+
+## Phase 08 candidate
+
+Linux: 27 M12 contract checks, 16 byte-identical M12 outputs, independent recovery of
+103 source cells, arithmetic cross-check, and prior regression of 21 unit tests,
+98 analytical controls, 118 prior analytical outputs and 19 non-graphical
+historical outputs. The exact v0.7_VALIDATED snapshot and owner's original D59
+strict FAIL were verified. PostgreSQL 17.12 release, 37 logical fingerprints and
+financial reconciliation agreed before and after. The isolated Git export and
+index checks passed on Linux. Independent Windows v0.8 execution is NOT_RUN.
+[Details](reports/phase08/test_report.md).
+
+
+## Phase 08 - Independent Windows validation (2026-12-04)
+
+| Check | Result |
+|---|---|
+| Integration and security | 24/24 PASS |
+| M12 execution | PASS |
+| Phase 08 analytical controls | 27/27 PASS |
+| Historical evidence cells | 103/103 verified |
+| Priority sensitivity combinations | 48/48 verified |
+| Scenario records | 22/22 verified |
+| KPI-37 contract | PASS; business result N/D |
+| Windows/Windows reproduction | 16/16 byte-identical |
+| Windows/Linux reproduction | 13 byte-identical, 3 pixel-identical |
+| strategy_payload.json | Byte-identical |
+| Historical analytical controls | 98/98 PASS |
+| Historical analytical outputs | 118/118 accepted including D59 |
+| Independent historical crosschecks | 4/4 PASS |
+| Historical D59 strict comparison | FAIL preserved |
+| PostgreSQL logical fingerprints | 37/37 identical |
+| PostgreSQL invariance after M12 | PASS |
+| PostgreSQL invariance after regressions | PASS |
+| Historical unit tests | 21/21 PASS |
+| Phase 02 design validation | PASS |
+| Phase 01 quality controls | 479 evaluated |
+| Historical non-graphical evidence | 19/19 byte-identical |
+| Independent historical CSV/Decimal check | PASS |
+| Python dependency consistency | PASS |
+
+Independent Phase 08 technical validation: PASS.
+
+No new numerical exception or analytical code correction
+was required.
+
+See reports/phase08/windows_independent_validation.md
+and the eleven supporting owner JSON files.

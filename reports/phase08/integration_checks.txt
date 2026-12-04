@@ -1,0 +1,26 @@
+Isolated Linux Git audit. The fixture uses the exact v0.7_VALIDATED archive, core.autocrlf=true, and a disposable worktree/index. Native Windows and PowerShell not run.
+
+PASS official baseline external SHA-256
+PASS official baseline commit and Git archive layout
+PASS entry-count limit
+PASS individual expanded size limit
+PASS aggregate expanded size limit
+PASS ZIP directory traversal
+PASS ZIP case collision
+PASS ZIP Windows reserved device
+PASS ZIP symbolic link
+PASS ZIP local secret rules
+PASS ZIP raw dataset rule
+PASS baseline inventory and hash identity
+PASS official baseline staged with core.autocrlf=true
+PASS preflight exact baseline (65 changes)
+PASS preflight detects unstaged conflict
+PASS preflight detects staged-only conflict
+PASS preflight detects byte change in preserved file
+PASS ignored local credential preserved
+PASS apply is idempotent
+PASS applied working tree hashes
+PASS all Git index blobs match candidate SHA-256
+PASS Git export with directory entries (52 directories, 574 entries)
+PASS candidate has no redundant directory entries
+PASS complete delta parses with UTF-8 BOM and CRLF or bare UTF-8 and LF

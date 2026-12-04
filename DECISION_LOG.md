@@ -148,3 +148,32 @@ as separate evidence files.
 
 Preserve the original statistical plan, its SHA-256,
 the original analytical evidence and historical strict FAIL.
+
+## Phase 08
+
+| ID | Decision | Rationale |
+|---|---|---|
+| D66 | Consume verified historical aggregate rows and preserve their selectors, releases and source hashes. | Reuses the existing warehouse and prevents accidental substitution of an alternate scope. |
+| D67 | Fix a 1–3 impact/effort rubric before scoring, and compare within-range ±1 perturbations with and without evidence gates. | Keeps the judgment explicit and avoids monetary rankings without costs. |
+| D68 | Import D61 exactly and model new rates as illustrative fixed-cohort changes. | Separates authorized freight arithmetic from unapproved hypotheses and preserves counts. |
+| D69 | Implement KPI-37 over approved due actions as of cut, with verified evidence and a null result if the denominator is empty. | Keeps hypothetical milestones, project-owner methods approval and real business execution distinct. |
+| D70 | Limit v0.8 to 620 ZIP entries at the existing per-member and expanded size bounds. | Allows full Git exports with directory entries and additional owner audit evidence. |
+
+
+## Phase 08 - Owner validation of existing decisions
+
+- D66: Historical aggregate lineage independently verified.
+- D67: Ordinal impact-effort prioritization and sensitivity
+  checks passed.
+- D68: D61 freight assumptions preserved; new rate
+  scenarios remain illustrative and unapproved.
+- D69: KPI-37 correctly returns N/D without an approved
+  reviewable business portfolio.
+- D70: Bounded ZIP verification, exact Git integration
+  and export tests passed on Windows Git Bash.
+
+The Phase 08 owner audit requires no new numerical
+exception. D59 retains its original scope and strict FAIL.
+
+Project-owner methodology approval does not constitute
+operational approval by Olist.

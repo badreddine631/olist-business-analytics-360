@@ -720,3 +720,11 @@ Implementa KPI-07, 09, 29, 30 y 46 y aplica N/D contractual a KPI-38/40/43. Reut
 ## Phase 07 coverage
 
 Added KPI-03 observed payments, KPI-13 sum of complete delivered baskets, KPI-33 payment methods and installments, and KPI-34 reconciliation coverage and differences. KPI-39 ROI, KPI-41 profit and margin, KPI-42 commissions, and KPI-45 returns retain their approved non-estimability definitions. M10 and M11 reuse KPI-01, 02, 05, 08, 24, 26, 27, 36 and 47. See [coverage and questions](docs/phase07/TRACEABILITY.md).
+
+## Phase 08 coverage
+
+KPI-37 is implemented and retains REQUIERE_DATOS_EXTERNOS. The published value is
+N/D with an empty denominator because there is no approved reviewable business
+portfolio in the sources. The M12 contract reuses KPI-02, 05, 07, 08, 30 and 34.
+KPI-39 retains its N/D under missing attributable returns and investment.
+[Traceability](docs/phase08/TRACEABILITY.md).

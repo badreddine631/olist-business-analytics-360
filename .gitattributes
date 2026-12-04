@@ -47,3 +47,7 @@ docs/phase06/brazil_states.geojson -text
 # Preserve the Phase 07 owner instructions and validated predecessor manifest byte for byte.
 docs/phase07/WORK_EXECUTION_07.md -text
 docs/phase07/PHASE06_VALIDATED_SNAPSHOT_MANIFEST.sha256 -text
+
+# Preserve the Phase 08 owner instructions and validated predecessor manifest byte for byte.
+docs/phase08/WORK_EXECUTION_08.md -text
+docs/phase08/PHASE07_VALIDATED_SNAPSHOT_MANIFEST.sha256 -text

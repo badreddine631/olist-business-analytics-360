@@ -1,0 +1,22 @@
+{
+  "business_questions": 32,
+  "catalogue_kpis": 49,
+  "historical_business_approval": false,
+  "kpi_37": {
+    "applied_filters": {},
+    "availability_contract": "REQUIERE_DATOS_EXTERNOS",
+    "classification": "unavailable_metric",
+    "cutoff": "2026-12-03",
+    "denominator": 0,
+    "metric_id": "KPI-37",
+    "metric_version": "08.1",
+    "numerator": null,
+    "population": "STR",
+    "reason_nd": "No hay acciones aprobadas por Olist revisables al corte.",
+    "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+    "state": "unavailable",
+    "unit": "ratio",
+    "value": null
+  },
+  "modules": 12
+}

@@ -148,3 +148,41 @@ must become the sole baseline for Phase 08.
 Phase 08 covers M12 Business Strategy.
 
 Do not start Phase 08 without explicit owner authorization.
+
+## Phase 08 handoff
+
+v0.8 uses the exact official v0.7_VALIDATED at 5b36a42b3974b41b3bb1cb419a00e1406096c76b.
+Preserve the audited Phase 07 owner files and D59 scope. M12 uses versioned outputs,
+not new database objects. The [integration guide](docs/phase08/INTEGRATION.md)
+checks preflight, explicit apply, index hashes and Git export. The [audit guide](docs/phase08/LOCAL_RUN.md)
+runs M12 twice and the historical regressions. Use the
+[strategy payload](reports/phase08/strategy_payload.json) for future presentation after authorization.
+The owner performs the independent audit, commit, tag and validated export.
+
+
+## Owner handoff - Phase 08
+
+Independent Windows validation has completed successfully
+using Git Bash, Docker Desktop and WSL 2.
+
+Read reports/phase08/windows_independent_validation.md
+and the eleven supporting windows_*.json files.
+
+All twelve analytical modules have been executed and
+validated under the documented acceptance rules.
+
+Preserve the historical outputs, metric contracts,
+strategy assumptions, lineage and original evidence.
+
+The versioned strategy_payload.json is available as
+a reusable input for the future Business Strategy page.
+
+Keep the distinction between observed metrics, statistical
+associations, hypothetical scenarios, recommendations
+and actual business implementation.
+
+After publication, v0.8_VALIDATED must become the sole
+authorized baseline for Phase 09.
+
+Phase 09 covers Streamlit. Do not start it without
+explicit owner authorization.

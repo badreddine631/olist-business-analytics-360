@@ -133,3 +133,26 @@ Implementación y riesgos residuales de I01–I15 en [ISSUE_IMPLEMENTATION.md](d
 
 No new analytical implementation incident was identified
 during the independent Phase 07 audit.
+
+## Fase 08
+
+| ID | Incidencia | Estado y resolución |
+|---|---|---|
+| I45 | La invocación inicial del auditor histórico Fase 01 como módulo no resolvía sus importaciones hermanas. El clúster aislado se reinició al retomar la sesión. | Cerrada. Ejecutar por ruta del archivo como en la auditoría histórica, verificar recuperación de PostgreSQL y repetir la regresión completa. Se conservaron las 37 huellas, la release, la conciliación y el run_id local. No se modificaron scripts históricos. |
+
+
+## Phase 08 - Independent owner audit
+
+- I45: The corrected Phase 01 audit invocation was
+  independently verified on Windows.
+- I40: Historical D59 reproduced with identical hashes,
+  19 differing cells and maximum difference of 3e-13 km.
+- A duplicate Phase 04 invocation was interrupted by
+  KeyboardInterrupt. The first execution, its controls
+  and independent crosscheck had already passed.
+- The subsequent historical verifier accepted all
+  43 Phase 04 outputs and 26 analytical controls.
+
+The interrupted duplicate run is not counted as a
+completed execution. No new analytical implementation
+defect was identified in the Phase 08 owner audit.

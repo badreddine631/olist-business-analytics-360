@@ -200,3 +200,44 @@ Accumulated coverage:
 Stable published version remains v0.6 until v0.7 publication.
 
 Phase 08 and M12 have not been authorized or started.
+
+## Phase 08 candidate
+
+M12 is implemented against the official v0.7_VALIDATED archive, commit
+5b36a42b3974b41b3bb1cb419a00e1406096c76b. Accumulated coverage is 12/12 modules,
+49/49 KPIs (including documented N/D), and 32/32 questions (including partial M05-Q03).
+KPI-37 remains unavailable in the actual portfolio, and proposals await operational
+approval. Linux testing and historical regression are complete. Native Windows
+audit of v0.8 is pending. [Acceptance](reports/phase08/acceptance.json).
+
+
+## Current owner status - Phase 08 (2026-12-04)
+
+This section supersedes earlier pending audit states.
+
+- Phases 01-07: published in the private Git repository.
+- Phase 05: M05-Q03 exception remains open.
+- Phase 06: D59 approved and documented.
+- Phase 07: independently validated and published.
+- Phase 08: independent Windows technical validation PASS.
+- Final Phase 08 publication and validated export pending.
+
+Accumulated analytical coverage:
+
+- Modules: 12/12.
+- KPI contracts covered, including N/D: 49/49.
+- Business questions covered: 32/32.
+- Analytical controls: 125/125.
+- Analytical outputs accepted: 134/134.
+- Byte-identical outputs: 95.
+- Pixel-identical figures: 38.
+- Historical numerical exception D59: 1.
+- Logical PostgreSQL fingerprints: 37/37.
+
+Full contract coverage includes partial questions
+and metrics requiring unavailable external data.
+
+Stable published version remains v0.7 until publication
+of v0.8.
+
+Phase 09 Streamlit has not been authorized or started.

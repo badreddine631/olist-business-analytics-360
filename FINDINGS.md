@@ -43,3 +43,12 @@ Tránsito p90 454,30 h; retraso civil 6,82% y hora 8,17% en el mismo D. Brecha d
 ## Phase 07
 
 Across 97,564 comparable orders in CO-01, 291 are more than one cent apart and the signed difference is BRL +2,731.04. Credit card lines account for 78.35% of the recorded amount on the broader P grain. The observed late score gap is −2.019710 points and the adjusted single-seller association is −2.001058. See the [Phase 07 findings](reports/phase07/findings.csv) for populations, evidence and interpretation limits.
+
+## Phase 08
+
+Eight proposals link to 20 versioned observations across M01–M11. Early priorities
+are reconciliation investigation, the civil SLA and attribution review. Rebuy and
+freight-by-corridor initiatives depend on verified additional data. The conditional
+class is stable while those gates apply; the six other classes move in the rubric
+grid. Strategy scenarios hold historical populations fixed. Actual KPI-37 and ROI
+remain N/D. [Diagnosis](reports/phase08/diagnostic.md).

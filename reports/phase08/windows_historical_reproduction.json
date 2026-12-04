@@ -1,0 +1,68 @@
+{
+  "controls_passed": 98,
+  "owner_historical_strict_D59": "FAIL",
+  "reproduced": {
+    "D59": 1,
+    "bytes_identical": 82,
+    "pixels_identical": 35
+  },
+  "runs": [
+    {
+      "controls_passed": 26,
+      "controls_total": 26,
+      "different": [],
+      "outputs": {
+        "bytes_identical": 29,
+        "pixels_identical": 14
+      },
+      "phase": "04",
+      "strict_current": "PASS"
+    },
+    {
+      "controls_passed": 26,
+      "controls_total": 26,
+      "different": [],
+      "outputs": {
+        "bytes_identical": 19,
+        "pixels_identical": 7
+      },
+      "phase": "05",
+      "strict_current": "PASS"
+    },
+    {
+      "controls_passed": 22,
+      "controls_total": 22,
+      "different": [
+        {
+          "first_sha256": "e403fba8012aa29d26fc44121ce65d8b7da4dce486da3cd7093676362b4618df",
+          "numeric": {
+            "cells": 19,
+            "max_abs_km": "3.0E-13"
+          },
+          "path": "tables/geo_sensitivity.csv",
+          "result": "D59",
+          "second_sha256": "92b3c9d6a4f64bfa93ad6ed1a3ec1f7408416311fbce7e626c2c8653e6986342"
+        }
+      ],
+      "outputs": {
+        "D59": 1,
+        "bytes_identical": 13,
+        "pixels_identical": 8
+      },
+      "phase": "06",
+      "strict_current": "FAIL"
+    },
+    {
+      "controls_passed": 24,
+      "controls_total": 24,
+      "different": [],
+      "outputs": {
+        "bytes_identical": 21,
+        "pixels_identical": 6
+      },
+      "phase": "07",
+      "strict_current": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

@@ -124,3 +124,32 @@
 - Added the owner report and six supporting JSON files.
 - No analytical code corrections or new exceptions required.
 - Final Git publication and validated export remain pending.
+
+## v0.8 candidate
+
+- Added M12, spanning evidence-backed portfolio, ordinal impact–effort sensitivity,
+  milestone dependencies and fixed-cohort scenario tables and charts.
+- Implemented KPI-37 and TK-37 with lifecycle and as-of behavior and honest N/D.
+- Added lineage, a separate Fraction cross-check, owner-audit reproduction,
+  bounded archive verification and exact Git index integration.
+- Preserved the official v0.7_VALIDATED manifest and all seven independent audit files.
+
+
+## Phase 08 - Independent Windows validation (2026-12-04)
+
+- Integrated the exact v0.7_VALIDATED baseline.
+- Passed 24 integration and security checks.
+- Executed M12 Business Strategy successfully on Windows.
+- Passed 27 analytical controls.
+- Independently verified 103 historical cells, 48 priority
+  combinations and 22 scenario records.
+- Reproduced 16 outputs byte for byte within Windows.
+- Cross-platform comparison: 13 byte-identical and
+  3 pixel-identical outputs.
+- Repeated 98 historical analytical controls and
+  reproduced 118 prior outputs under the approved rules.
+- Repeated four independent historical crosschecks.
+- Verified PostgreSQL invariance after M12 and regressions.
+- Added the owner report and eleven supporting JSON files.
+- No analytical code corrections or new exceptions required.
+- Final Git publication and validated export remain pending.

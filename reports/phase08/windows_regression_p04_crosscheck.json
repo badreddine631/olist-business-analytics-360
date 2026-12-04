@@ -1,0 +1,45 @@
+{
+  "abc_products": 31835,
+  "abc_scenarios": 3,
+  "absolute_currency_tolerance_cent": 0,
+  "category_month_cells": 1198,
+  "cohort_cells": 988,
+  "concentration_groups": 3026,
+  "count_tolerance": 0,
+  "pair_baskets": 95461,
+  "periods": {
+    "CO-01": {
+      "complete_orders": 95461,
+      "monthly_status_rows": 117,
+      "months": 19,
+      "orders": 98292,
+      "validated_buyers": 92416
+    },
+    "RFM3": {
+      "complete_orders": 18609,
+      "monthly_status_rows": 16,
+      "months": 3,
+      "orders": 18971,
+      "validated_buyers": 18390
+    },
+    "RFM6": {
+      "complete_orders": 39159,
+      "monthly_status_rows": 34,
+      "months": 6,
+      "orders": 39994,
+      "validated_buyers": 38487
+    },
+    "extracto": {
+      "complete_orders": 96478,
+      "monthly_status_rows": 136,
+      "months": 25,
+      "orders": 99441,
+      "validated_buyers": 93358
+    }
+  },
+  "price_quantile_tolerance_brl": "0.00000001",
+  "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+  "source_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+  "status": "PASS",
+  "unordered_pairs": 3952
+}

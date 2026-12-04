@@ -130,3 +130,20 @@ python -m scripts.phase07.test_contracts --evidence .audit/p07 --out .audit/p07_
 See the [local run guide](docs/phase07/LOCAL_RUN.md), [integration guide](docs/phase07/INTEGRATION.md),
 [coverage](docs/phase07/TRACEABILITY.md) and [executive report](reports/phase07/executive_report.md).
 The candidate awaits the owner's independent Windows audit.
+
+## Phase 08 candidate
+
+M12 turns the audited M01–M11 outputs into a traceable proposal portfolio, an impact–effort
+matrix, a 30/90/180-day roadmap, and fixed-cohort strategy sensitivities.
+It uses versioned evidence rather than a new database pipeline. KPI-37 is implemented
+and returns unavailable until an approved reviewable portfolio exists.
+
+```bash
+python -m pip install -r requirements-phase07.txt
+python -m scripts.phase08 --out .audit/p08
+python -m scripts.phase08.test_contracts --evidence .audit/p08 --out .audit/p08_contracts.json
+python -m scripts.phase08.crosscheck --evidence .audit/p08 --out .audit/p08_crosscheck.json
+```
+
+See the [executive report](reports/phase08/executive_report.md), [local run guide](docs/phase08/LOCAL_RUN.md),
+and [integration guide](docs/phase08/INTEGRATION.md). Independent Windows audit is pending.

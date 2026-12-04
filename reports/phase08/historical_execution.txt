@@ -1,0 +1,26 @@
+.....................
+----------------------------------------------------------------------
+Ran 21 tests in 0.021s
+
+OK
+PASS schema: 11 source tables, 70 original columns, 41 objects, 171 mapped derived fields
+PASS references: 49 KPIs, 32 questions, 15 issues, 16 pages, 73 plan rows
+PASS diagrams: 6 source/SVG pairs
+PASS evidence and fixtures: 19 calendar candidates; 11 controlled checks; historical sums and buckets exact
+{"archive_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057", "crc": "VALIDATED", "tables": 11, "rows": 1559764, "columns": 70, "expected_rows": 1559764, "expected_columns": 70, "manifest_records": 16, "checks": 479, "relationships": 13, "required_tables_missing": [], "detected_checks": 118}
+Independent CSV/Decimal: PASSED (reconciliation, fan-out totals and 99441 purchase and promise records)
+Evidence invariants PASSED (11 tables, 70 columns, 479 checks)
+Byte-for-byte reproduction PASSED (19 evidence files)
+Phase 04 generated 27 aggregate tables in 14.228s
+PASS 20 contractual + 6 additional assertions
+Independent PostgreSQL/CSV comparison PASS in 16.769s
+Phase 05: 17 aggregate tables in 19.840s
+PASS 18 contractual checks including shared + 8 additional
+PASS independent Phase 05 CSV/PostgreSQL in 10.628s
+Phase 06 generated 12 aggregate tables in 46.684s
+PASS Phase 06 14 contractual checks including shared + 8 additional
+PASS independent Phase 06 CSV/PostgreSQL in 12.989s
+Phase 07 generated 19 aggregate tables in 80.321s
+PASS 24
+PASS independent financial CSV and alternative statistical verification
+HISTORICAL EXECUTION COMPLETE

@@ -152,3 +152,46 @@ FAIL is preserved and no tolerance is extended to Phase 07.
 
 Local secret ACLs, Docker security-profile review,
 privacy, licensing and public dissemination remain unresolved.
+
+## Phase 08
+
+M12 recommendations and roadmap milestones are hypothetical. Ordinal impact and
+effort are transparent estimates of prioritization, without budgets or ROI.
+Prospective operational approval, pilot results, evidence dates and attributable
+economic outcomes remain unavailable. Unsupported rates, ROI, profits, margins,
+commissions, refunds, CAC, ROAS and market share remain subject to source coverage.
+KPI-37 remains N/D without an approved reviewable portfolio.
+
+M05-Q03 and P05-04/P05-07 stay partial, with human review, applied Cohen kappa and
+publication approval still pending. D59 and its strict historical FAIL retain
+their exact original scope. Observational results remain historical and subject
+to causal and selection limits. Publication requires privacy, licensing and
+disclosure review. Secrets ACLs, Docker security profile review, native
+PostgreSQL installation on Windows and independent PowerShell workflow remain open.
+
+
+## Phase 08 - Independent owner validation clarification
+
+The Windows Git Bash and Docker/WSL 2 route has passed
+independent validation.
+
+Native Windows PostgreSQL and the PowerShell-specific
+workflow remain untested.
+
+The strategic initiatives and milestones are hypothetical.
+KPI-37 remains N/D without an approved reviewable
+business portfolio. ROI and other unsupported financial
+metrics remain N/D.
+
+The approved freight reductions and illustrative rate
+scenarios do not demonstrate causal effects, real savings,
+profits or achieved business improvements.
+
+M05-Q03, P05-04, P05-07, human comment review,
+applied Cohen's Kappa and dissemination approval remain open.
+
+D59 retains its original scope. The historical strict
+FAIL is preserved and no tolerance is extended to M12.
+
+Local secret ACLs, Docker security-profile review,
+privacy, licensing and public dissemination remain unresolved.

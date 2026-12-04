@@ -195,3 +195,15 @@ La [inspección del catálogo real](reports/phase03/database_columns.csv) verifi
 | model late_by_day | Model and covariance | Conditional coefficient in points or probability units, using observable pre-delivery covariates in a retrospective design. |
 
 Phase 07 aggregate CSV field meanings and denominator rules are documented in [the methodology](docs/phase07/METHODOLOGY.md).
+
+## Phase 08 strategy records
+
+| Field | Grain | Meaning |
+|---|---|---|
+| original_finding / selector / values | Evidence record | Prior finding ID, exact aggregate row predicates and original cells. |
+| priority / priority_if_gate_clears | Initiative | Rule-based class with the current dependency and after its hypothetical resolution. |
+| robust_on_grid | Initiative | Whether all in-bounds ±1 impact and effort combinations retain the same class. |
+| day / dependencies | Initiative milestone | Day since hypothetical program start and strictly earlier milestone IDs. |
+| baseline_n / denominator / simulated_n | Scenario | Historical count, fixed eligible denominator and hypothetical count. For freight the baseline is aggregate BRL with denominator 1 and separate coverage. |
+| approval / classification | Scenario or evidence | Distinguishes owner-approved D61, reference, illustrative assumptions, unavailable metrics and other evidentiary classes. |
+| KPI-37 action and review dates | Action as of cutoff | Business approval and due date define eligibility; dated verified evidence defines numerator. |

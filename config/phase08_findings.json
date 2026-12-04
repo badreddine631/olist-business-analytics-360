@@ -1,0 +1,463 @@
+[
+  {
+    "id": "OBS-01",
+    "original_finding": "F04-02",
+    "question": "M01-Q02",
+    "module": "M01",
+    "source": "reports/phase04/tables/decomposition.csv",
+    "selector": {
+      "comparison": "MoM"
+    },
+    "fields": [
+      "base_month",
+      "current_month",
+      "volume",
+      "mix",
+      "price",
+      "delta",
+      "residual"
+    ],
+    "population": "Líneas D con precio válido, categorías comunes y movimientos de entrada/salida",
+    "period": "Julio a agosto de 2018",
+    "reading": "El volumen contribuyó positivamente mientras el GMV cayó; revisar la composición en lugar de atribuir el cambio únicamente a menos pedidos.",
+    "limitation": "La descomposición depende del orden de cálculo; el precio medio mezcla referencias y promociones.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-02",
+    "original_finding": "F04-04",
+    "question": "M02-Q01",
+    "module": "M02",
+    "source": "reports/phase04/tables/customer_windows.csv",
+    "selector": {
+      "scope": "principal"
+    },
+    "fields": [
+      "buyers",
+      "repeat_buyers",
+      "repeat_rate",
+      "orders",
+      "spend_median"
+    ],
+    "population": "Comprador persistente B observado",
+    "period": "[2017-02-01, 2018-09-01), fecha civil de compra",
+    "reading": "La recompra observada es reducida; una prueba de segunda compra necesita elegibilidad y seguimiento homogéneos.",
+    "limitation": "Ventana histórica con truncamiento; ausencia de recompra observada no equivale a abandono.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-03",
+    "original_finding": "F04-07",
+    "question": "M03-Q01",
+    "module": "M03",
+    "source": "reports/phase04/tables/product_abc.csv",
+    "selector": {
+      "cuts": "0.80/0.95",
+      "abc": "A"
+    },
+    "fields": [
+      "products",
+      "gmv",
+      "gmv_share"
+    ],
+    "population": "Productos en líneas D con GMV positivo; ABC a 80/95 %",
+    "period": "[2017-02-01, 2018-09-01), fecha civil de compra",
+    "reading": "ABC permite muestrear fichas y comprobar inventario o disponibilidad.",
+    "limitation": "El nivel depende del umbral, GMV y empates; la evidencia no identifica margen ni necesidad de inventario.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-04",
+    "original_finding": "F04-08",
+    "question": "M03-Q02",
+    "module": "M03",
+    "source": "reports/phase04/tables/basket_summary.csv",
+    "selector": {
+      "pair_minimum": "20"
+    },
+    "fields": [
+      "baskets",
+      "unit_baskets",
+      "eligible_pairs",
+      "max_cooccurrence"
+    ],
+    "population": "BASK, pedidos con productos distintos observados; mínimos de producto 30 y par 20",
+    "period": "[2017-02-01, 2018-09-01), fecha civil de compra",
+    "reading": "El bajo soporte absoluto limita la justificación de un despliegue de bundles.",
+    "limitation": "Lift relativo puede ser alto con pocas coocurrencias; falta réplica temporal y prueba de incrementabilidad.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-05",
+    "original_finding": "F05-02",
+    "question": "M04-Q02",
+    "module": "M04",
+    "source": "reports/phase05/tables/promise.csv",
+    "selector": {
+      "scope": "all",
+      "label": "all"
+    },
+    "fields": [
+      "late",
+      "eligible",
+      "joint_late_hour",
+      "joint",
+      "hour_rate",
+      "same_day"
+    ],
+    "population": "L, pedidos entregados con cronología y promesa válidas; intersección día/hora",
+    "period": "[2017-02-01, 2018-09-01), fecha civil de compra",
+    "reading": "El reloj de promesa reclasifica pedidos del mismo día; registrar el SLA y su resolución antes de evaluar cumplimiento.",
+    "limitation": "Hora real de promesa y zona exacta desconocidas.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-06",
+    "original_finding": "F05-04",
+    "question": "M05-Q01",
+    "module": "M05",
+    "source": "reports/phase05/tables/review_orders.csv",
+    "selector": {
+      "scope": "all",
+      "label": "all"
+    },
+    "fields": [
+      "with_review",
+      "orders",
+      "review_coverage",
+      "score_valid",
+      "mean"
+    ],
+    "population": "D, pedido entregado; cobertura de reseña a grano pedido",
+    "period": "[2017-02-01, 2018-09-01), fecha civil de compra",
+    "reading": "La cobertura agregada es alta; debe revisarse por brazo y preservar la definición de pedido reseñado.",
+    "limitation": "Selección de respuesta, sin interpretación temática de comentarios.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-07",
+    "original_finding": "F05-08",
+    "question": "M06-Q02",
+    "module": "M06",
+    "source": "reports/phase05/tables/scorecard.csv",
+    "selector": {
+      "minimum": "30",
+      "late_weight": "50",
+      "review_weight": "50"
+    },
+    "fields": [
+      "minimum",
+      "eligible",
+      "sellers",
+      "p50"
+    ],
+    "population": "Vendedores con pedidos monovendedor y mínimos duales; scorecard 50/50",
+    "period": "[2017-02-01, 2018-09-01), fecha civil de compra",
+    "reading": "La elegibilidad limitada exige usar el scorecard como instrumento de revisión con tamaño muestral visible.",
+    "limitation": "Los pesos y el mínimo afectan mediana y cobertura; evitar sanciones automáticas.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-08",
+    "original_finding": "F05-09",
+    "question": "M06-Q03",
+    "module": "M06",
+    "source": "reports/phase05/tables/seller_type.csv",
+    "selector": {
+      "label": "mono"
+    },
+    "fields": [
+      "label",
+      "orders",
+      "late_n",
+      "late_d",
+      "late_rate",
+      "review_n",
+      "review_mean"
+    ],
+    "population": "Pedidos D mono; retraso sobre L y valoración sobre respondentes",
+    "period": "[2017-02-01, 2018-09-01), fecha civil de compra",
+    "reading": "La comparación de clases revela que menor retraso observado puede coexistir con peor valoración.",
+    "limitation": "Mezcla y atribución por participante desconocidas; poblaciones de valoración y promesa distintas.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-09",
+    "original_finding": "F05-09",
+    "question": "M06-Q03",
+    "module": "M06",
+    "source": "reports/phase05/tables/seller_type.csv",
+    "selector": {
+      "label": "multi"
+    },
+    "fields": [
+      "label",
+      "orders",
+      "late_n",
+      "late_d",
+      "late_rate",
+      "review_n",
+      "review_mean"
+    ],
+    "population": "Pedidos D multi; retraso sobre L y valoración sobre respondentes",
+    "period": "[2017-02-01, 2018-09-01), fecha civil de compra",
+    "reading": "La comparación de clases revela que menor retraso observado puede coexistir con peor valoración.",
+    "limitation": "Mezcla y atribución por participante desconocidas; poblaciones de valoración y promesa distintas.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-10",
+    "original_finding": "F06-01",
+    "question": "M07-Q01",
+    "module": "M07",
+    "source": "reports/phase06/tables/conversion_horizons.csv",
+    "selector": {
+      "scenario": "principal",
+      "base": "dynamic",
+      "horizon": "90"
+    },
+    "fields": [
+      "eligible",
+      "converted",
+      "horizon",
+      "invalid",
+      "cutoff",
+      "start",
+      "end_exclusive"
+    ],
+    "population": "H90 principal, leads elegibles con exposición completa y acuerdos válidos",
+    "period": "Contactos [2018-01-01, 2018-06-01); corte exclusivo 2018-11-01",
+    "reading": "La conversión observada ofrece base para instrumentar contacto y acuerdos con el mismo horizonte.",
+    "limitation": "Acuerdo ausente en la muestra no equivale a lead perdido; sin gasto, atribución, CAC o ROAS.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-11",
+    "original_finding": "F06-03",
+    "question": "M08-Q01",
+    "module": "M08",
+    "source": "reports/phase06/tables/sales_cycle.csv",
+    "selector": {
+      "scope": "all",
+      "label": "all"
+    },
+    "fields": [
+      "valid",
+      "agreements",
+      "p50",
+      "p90"
+    ],
+    "population": "ACQ, acuerdos publicados con secuencia válida",
+    "period": "Contacto [2017-07-01, 2018-06-01)",
+    "reading": "La cola del ciclo difiere de la mediana; medir hitos y edad de oportunidades sin comparar productividad individual.",
+    "limitation": "Duración condicionada a acuerdos que aparecen publicados.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-12",
+    "original_finding": "F06-04",
+    "question": "M08-Q02",
+    "module": "M08",
+    "source": "reports/phase06/tables/followup_scenarios.csv",
+    "selector": {
+      "variant": "principal",
+      "base": "fixed_90",
+      "horizon": "90"
+    },
+    "fields": [
+      "agreements",
+      "unlinked",
+      "mature_linked",
+      "active",
+      "without_activity",
+      "horizon",
+      "cutoff"
+    ],
+    "population": "F90, acuerdos enlazados y maduros, compras D observadas",
+    "period": "Acuerdos publicados en M08; observación de compra hasta 2018-09-01 exclusivo",
+    "reading": "La actividad de enlazados maduros y la cobertura de enlace requieren controles separados.",
+    "limitation": "Un acuerdo no enlazado queda fuera del denominador; la falta de registro no es inactividad.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-13",
+    "original_finding": "F06-05",
+    "question": "M09-Q01",
+    "module": "M09",
+    "source": "reports/phase06/tables/territory.csv",
+    "selector": {
+      "side": "buyer",
+      "label": "SP"
+    },
+    "fields": [
+      "gmv",
+      "units",
+      "buyers",
+      "orders"
+    ],
+    "population": "D, mercancía por UF de comprador, SP",
+    "period": "[2017-02-01, 2018-09-01), fecha civil de compra",
+    "reading": "La demanda observada en SP permite estratificar un diagnóstico territorial.",
+    "limitation": "No mide cuota de mercado ni representa todos los hogares de la UF.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-14",
+    "original_finding": "F06-06",
+    "question": "M09-Q02",
+    "module": "M09",
+    "source": "reports/phase06/tables/geo_sensitivity.csv",
+    "selector": {
+      "variant": "observed_25",
+      "scope": "total",
+      "label": "global"
+    },
+    "fields": [
+      "variant",
+      "usable",
+      "lines",
+      "common",
+      "freight_without_distance"
+    ],
+    "population": "Ítem D, referencia de prefijos CEP y filtro de cobertura",
+    "period": "[2017-02-01, 2018-09-01), fecha civil de compra",
+    "reading": "Requerir ciudad modifica la cobertura materialmente; auditar enlaces antes de decidir por corredor.",
+    "limitation": "Se omiten columnas de distancia al sintetizar cobertura; no se aproxima una ruta ni coste operativo.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-15",
+    "original_finding": "F06-06",
+    "question": "M09-Q02",
+    "module": "M09",
+    "source": "reports/phase06/tables/geo_sensitivity.csv",
+    "selector": {
+      "variant": "observed_25_city",
+      "scope": "total",
+      "label": "global"
+    },
+    "fields": [
+      "variant",
+      "usable",
+      "lines",
+      "common",
+      "freight_without_distance"
+    ],
+    "population": "Ítem D, referencia de prefijos CEP y filtro de cobertura",
+    "period": "[2017-02-01, 2018-09-01), fecha civil de compra",
+    "reading": "Requerir ciudad modifica la cobertura materialmente; auditar enlaces antes de decidir por corredor.",
+    "limitation": "Se omiten columnas de distancia al sintetizar cobertura; no se aproxima una ruta ni coste operativo.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-16",
+    "original_finding": "F07-01",
+    "question": "M10-Q01",
+    "module": "M10",
+    "source": "reports/phase07/tables/reconciliation_summary.csv",
+    "selector": {
+      "scope": "CO-01",
+      "status": "all"
+    },
+    "fields": [
+      "orders",
+      "comparable",
+      "outside_one_cent",
+      "only_payments",
+      "signed_delta_brl",
+      "abs_delta_brl"
+    ],
+    "population": "Pedidos O en intersección de importes completos y cobertura por fuente",
+    "period": "[2017-02-01, 2018-09-01), fecha civil de compra",
+    "reading": "Auditar diferencias y pedidos con solo pago como estratos separados.",
+    "limitation": "El signo neto no identifica reembolso, coste ni pérdida.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-17",
+    "original_finding": "F07-02",
+    "question": "M10-Q02",
+    "module": "M10",
+    "source": "reports/phase07/tables/payment_methods.csv",
+    "selector": {
+      "scope": "all_statuses",
+      "method": "credit_card"
+    },
+    "fields": [
+      "lines",
+      "orders",
+      "paid_brl",
+      "line_share",
+      "amount_share"
+    ],
+    "population": "P, líneas de pago comercial válidas; todos los estados",
+    "period": "[2017-02-01, 2018-09-01), fecha civil de compra",
+    "reading": "La tarjeta de crédito concentra el importe observado y justifica validar los datos de liquidación.",
+    "limitation": "Cohorte más amplia que los pedidos comparables; sin coste de financiación.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-18",
+    "original_finding": "F07-04",
+    "question": "M10-Q03",
+    "module": "M10",
+    "source": "reports/phase07/tables/freight_scenarios.csv",
+    "selector": {
+      "scenario": "base"
+    },
+    "fields": [
+      "n",
+      "observed_freight_brl",
+      "simulated_freight_brl"
+    ],
+    "population": "U, cestas entregadas completas usadas en sensibilidad de flete",
+    "period": "[2017-02-01, 2018-09-01), fecha civil de compra",
+    "reading": "El flete observado de la cohorte U es la línea base de referencia aritmética para flete.",
+    "limitation": "El importe de flete observado no mide coste interno ni rentabilidad.",
+    "classification": "observed_validated"
+  },
+  {
+    "id": "OBS-19",
+    "original_finding": "F07-05",
+    "question": "M11-Q01",
+    "module": "M11",
+    "source": "reports/phase07/tables/stat_confirmatory.csv",
+    "selector": {
+      "id": "C01"
+    },
+    "fields": [
+      "n_late",
+      "n_on_time",
+      "estimate",
+      "ci_low",
+      "ci_high"
+    ],
+    "population": "STAT, pedidos L con score y comprador conocido",
+    "period": "[2017-02-01, 2018-09-01), fecha civil de compra",
+    "reading": "La brecha entre tardíos y puntuales tiene magnitud relevante en la evidencia histórica.",
+    "limitation": "Asociación entre respondentes con incertidumbre agrupada; confusión, sin causalidad.",
+    "classification": "statistical_association"
+  },
+  {
+    "id": "OBS-20",
+    "original_finding": "F07-06",
+    "question": "M11-Q02",
+    "module": "M11",
+    "source": "reports/phase07/tables/model_sensitivity.csv",
+    "selector": {
+      "model": "score",
+      "covariance": "buyer_CR1"
+    },
+    "fields": [
+      "clusters",
+      "estimate",
+      "ci_low",
+      "ci_high"
+    ],
+    "population": "STAT monovendedor con covariables válidas",
+    "period": "Enero–agosto de 2018",
+    "reading": "El ajuste por covariables mantiene una asociación condicional comparable en signo.",
+    "limitation": "Muestra más restringida y estimando distinto; no es un modelo de efecto de una intervención.",
+    "classification": "statistical_association"
+  }
+]

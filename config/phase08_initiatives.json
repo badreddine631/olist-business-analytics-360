@@ -1,0 +1,458 @@
+[
+  {
+    "id": "STR-01",
+    "title": "Conciliar liquidaciones y pedidos sin ítems",
+    "area": "Finanzas y pagos",
+    "kind": "information_request",
+    "findings": [
+      "OBS-16",
+      "OBS-17"
+    ],
+    "kpis": [
+      "KPI-03",
+      "KPI-33",
+      "KPI-34",
+      "KPI-42"
+    ],
+    "primary_finding": "OBS-16",
+    "owner_hypothetical": "Control financiero",
+    "activation_day": 30,
+    "impact": 3,
+    "effort": 1,
+    "impact_reason": "Afecta conciliación, trazabilidad de pedidos y revisión del principal medio de pago.",
+    "effort_reason": "El primer diagnóstico usa estratos y fuentes existentes; el enlace contable es una decisión posterior.",
+    "uncertainty": "media",
+    "problem": "Diferencias superiores a un céntimo y pagos sin cesta requieren explicaciones distintas.",
+    "action": "Reconstruir el mapa pedido–pago–liquidación y estratificar la revisión por cobertura, signo, estado y medio.",
+    "mechanism": "Separar defectos de captura de apuntes contables válidos podría reducir investigaciones mal dirigidas.",
+    "data_required": "Extracto de adquirente, fecha, liquidación, ajustes, reversos, contrato, control de acceso y claves autorizadas.",
+    "risks": "Sesgo por revisar solo altas cantidades; confundir diferencias con pérdidas o inferir tarifas.",
+    "tracking": "KPI-34 y cobertura de enlace de liquidaciones por estrato.",
+    "success": "Conciliar una muestra predeclarada en céntimos y conservar una categoría de causa desconocida.",
+    "validation_rule": "Muestreo estratificado por diferencia y cobertura; doble revisión contable y contraste de sumas por fuente.",
+    "discard_rule": "Descartar automatización si la población identificable carece de claves estables o discrepancias auditables.",
+    "dependencies": [],
+    "evidence_gate": null,
+    "roadmap": [
+      {
+        "day": 30,
+        "deliverable": "Inventario de fuentes y muestra estratificada de conciliación.",
+        "review": "Confirmar claves y permisos de adquisición.",
+        "prerequisites": []
+      },
+      {
+        "day": 90,
+        "deliverable": "Revisión piloto por estrato y catálogo de causas documentadas.",
+        "review": "Verificar sumas en céntimos y tasa de cobertura; continuar solo con acceso.",
+        "prerequisites": []
+      },
+      {
+        "day": 180,
+        "deliverable": "Decisión sobre rutina de revisión y escalado.",
+        "review": "Escalar si se logran explicaciones verificables con carga aceptable.",
+        "prerequisites": []
+      }
+    ]
+  },
+  {
+    "id": "STR-02",
+    "title": "Auditar el SLA y preparar una prueba logística",
+    "area": "Logística y experiencia",
+    "kind": "conditional_action",
+    "findings": [
+      "OBS-05",
+      "OBS-06",
+      "OBS-19",
+      "OBS-20"
+    ],
+    "kpis": [
+      "KPI-05",
+      "KPI-08",
+      "KPI-26",
+      "KPI-36"
+    ],
+    "primary_finding": "OBS-05",
+    "owner_hypothetical": "Operaciones y experiencia",
+    "activation_day": 30,
+    "impact": 3,
+    "effort": 2,
+    "impact_reason": "La señal atraviesa promesa, transporte y valoraciones con evidencia descriptiva y ajustada.",
+    "effort_reason": "Protocolo coordinado entre operaciones y CX; el piloto futuro requiere instrumentación de hitos.",
+    "uncertainty": "media",
+    "problem": "El reloj de promesa reclasifica pedidos y la asociación con score es fuerte en la muestra observada.",
+    "action": "Fijar la regla civil, registrar excepciones y definir un piloto de seguimiento de incidencias por corredor.",
+    "mechanism": "Una clasificación comparable y mejor observabilidad deberían facilitar detectar cuellos de botella comprobables.",
+    "data_required": "Promesa versionada con zona, hito real por envío, incidencia, transportista y trazas de contacto.",
+    "risks": "Contaminación entre corredores; cambios de tasa de respuesta; atribución causal indebida.",
+    "tracking": "KPI-05 civil, KPI-08 por brazo, cobertura de hitos y guardarraíl multivendedor.",
+    "success": "Piloto con cobertura comparable de hitos y umbral práctico predeclarado por operaciones. Mostrar IC y no respuesta.",
+    "validation_rule": "Aleatorizar por unidad operativa cuando exista interferencia; análisis ITT y estratos por corredor definidos antes.",
+    "discard_rule": "Posponer ampliación si divergen las coberturas, el IC incluye deterioro material o no se aísla el mecanismo.",
+    "dependencies": [
+      "STR-03"
+    ],
+    "evidence_gate": null,
+    "roadmap": [
+      {
+        "day": 30,
+        "deliverable": "Diccionario de promesa y protocolo de elegibilidad piloto.",
+        "review": "Verificar zona, fecha y reglas de sesión cruzada.",
+        "prerequisites": []
+      },
+      {
+        "day": 90,
+        "deliverable": "Instrumentación y piloto acotado si la trazabilidad y el tamaño son suficientes.",
+        "review": "Comparar KPI-05 y KPI-08 con el mismo protocolo y registrar pérdidas.",
+        "prerequisites": [
+          "STR-03@30"
+        ]
+      },
+      {
+        "day": 180,
+        "deliverable": "Decisión sobre expansión, ajuste o retirada de la intervención probada.",
+        "review": "Escalar solo con guardarraíles y efecto práctico defendible.",
+        "prerequisites": []
+      }
+    ]
+  },
+  {
+    "id": "STR-03",
+    "title": "Revisar el scorecard y las rutas multivendedor",
+    "area": "Marketplace y operaciones",
+    "kind": "recommendation",
+    "findings": [
+      "OBS-07",
+      "OBS-08",
+      "OBS-09"
+    ],
+    "kpis": [
+      "KPI-05",
+      "KPI-26",
+      "KPI-28",
+      "KPI-35",
+      "KPI-47"
+    ],
+    "primary_finding": "OBS-07",
+    "owner_hypothetical": "Operaciones marketplace",
+    "activation_day": 30,
+    "impact": 2,
+    "effort": 1,
+    "impact_reason": "Afecta el seguimiento de vendedores y la atribución de incidencias del pedido.",
+    "effort_reason": "Usa agregados revisados y una sesión de diseño antes de pedir datos por envío.",
+    "uncertainty": "alta",
+    "problem": "Pocos vendedores superan los mínimos y los pedidos multi muestran menor retraso observado junto con peor valoración.",
+    "action": "Separar indicadores mono y multi, mostrar cobertura y revisar pesos antes de usar el scorecard para triage.",
+    "mechanism": "Hacer visibles tamaños y divergencias reduciría errores de atribución por clase de pedido.",
+    "data_required": "Hitos por paquete y participante, observación de responsabilidades y validación de claves.",
+    "risks": "Selección de vendedores de alto volumen y penalización basada solo en resultados de pedido.",
+    "tracking": "KPI-47, elegibilidad KPI-35 y estabilidad bajo mínimos alternativos.",
+    "success": "Mostrar cobertura y signo por clase, con umbrales estables y un protocolo explícito de escalamiento manual.",
+    "validation_rule": "Comparar variantes de ponderación y repetición temporal; revisar acuerdos de atribución con operaciones.",
+    "discard_rule": "Descartar una asignación individual si no se vinculan eventos con el participante o cambia la clasificación con pequeños ajustes.",
+    "dependencies": [],
+    "evidence_gate": null,
+    "roadmap": [
+      {
+        "day": 30,
+        "deliverable": "Ficha de cobertura y regla mono/multi.",
+        "review": "Verificar ambos denominadores antes de comparar.",
+        "prerequisites": []
+      },
+      {
+        "day": 90,
+        "deliverable": "Muestra de casos multi con hitos de envío cuando existan.",
+        "review": "Medir cobertura y discordancia de atribución.",
+        "prerequisites": []
+      },
+      {
+        "day": 180,
+        "deliverable": "Procedimiento de revisión humana o mantenimiento de advertencia.",
+        "review": "Retirar el uso individual si el vínculo sigue sin resolver.",
+        "prerequisites": []
+      }
+    ]
+  },
+  {
+    "id": "STR-04",
+    "title": "Instrumentar el embudo y el enlace posacuerdo",
+    "area": "CRM B2B e inteligencia comercial",
+    "kind": "information_request",
+    "findings": [
+      "OBS-10",
+      "OBS-11",
+      "OBS-12"
+    ],
+    "kpis": [
+      "KPI-07",
+      "KPI-29",
+      "KPI-30",
+      "KPI-46"
+    ],
+    "primary_finding": "OBS-10",
+    "owner_hypothetical": "Operaciones CRM B2B",
+    "activation_day": 30,
+    "impact": 3,
+    "effort": 3,
+    "impact_reason": "Afecta captación, seguimiento y actividad comercial posterior con vacíos de enlace cuantificados.",
+    "effort_reason": "Necesita CRM, registro de acuerdos y relación con catálogo de vendedor; las cohortes requieren madurez.",
+    "uncertainty": "media",
+    "problem": "La conversión h90 y la actividad de enlazados h90 usan bases distintas; el ciclo tiene una cola larga.",
+    "action": "Conservar hitos y llaves desde lead hasta acuerdo y vendedor. Auditar ramificaciones de enlace y exposición.",
+    "mechanism": "Trazas completas permitirían separar censura, ausencia de actividad y pérdida de vínculo.",
+    "data_required": "Historia CRM, hitos y campañas, fechas efectivas, identificador estable de vendedor y permisos para unir.",
+    "risks": "Comparar equipos sin cartera, confundir mayor observación con más éxito o reducir artificialmente el denominador.",
+    "tracking": "KPI-07 y KPI-30 en cohortes independientes maduras, cobertura de enlace y p90 KPI-29.",
+    "success": "Conciliar las altas por fuente y mantener documentados estados de enlace, ceros, no elegibles y fuera de cobertura.",
+    "validation_rule": "Auditoría de claves y reconciliación por cohortes fijas; medir madurez antes de comparar canal.",
+    "discard_rule": "Descartar seguimiento automatizado de actividad si el vínculo no es estable o aumenta el faltante diferencial.",
+    "dependencies": [],
+    "evidence_gate": null,
+    "roadmap": [
+      {
+        "day": 30,
+        "deliverable": "Mapa de eventos y responsables de fuentes, con esquema de cohortes.",
+        "review": "Solicitar llaves y verificar relojes.",
+        "prerequisites": []
+      },
+      {
+        "day": 90,
+        "deliverable": "Piloto de captura de hitos y seguimiento del mismo conjunto elegible.",
+        "review": "En el día 90 programático revisar madurez real, sin forzar tasa h90 prematura.",
+        "prerequisites": []
+      },
+      {
+        "day": 180,
+        "deliverable": "Corte de cohortes y decisión sobre escalado del seguimiento.",
+        "review": "Separar mejora de cobertura de cambio del KPI de negocio.",
+        "prerequisites": []
+      }
+    ]
+  },
+  {
+    "id": "STR-05",
+    "title": "Probar segunda compra con control",
+    "area": "CRM de compradores",
+    "kind": "pilot_proposal",
+    "findings": [
+      "OBS-02"
+    ],
+    "kpis": [
+      "KPI-06",
+      "KPI-17",
+      "KPI-18",
+      "KPI-19"
+    ],
+    "primary_finding": "OBS-02",
+    "owner_hypothetical": "CRM y analítica de clientes",
+    "activation_day": 90,
+    "impact": 2,
+    "effort": 3,
+    "impact_reason": "Afecta recurrencia y seguimiento de clientes; la evidencia indica oportunidad de medir, con ventana limitada.",
+    "effort_reason": "Requiere consentimiento, asignación, seguimiento homogéneo y dimensionar una señal de baja frecuencia.",
+    "uncertainty": "alta",
+    "problem": "La recompra observada es escasa y la antigüedad de cada comprador cambia su oportunidad de repetir.",
+    "action": "Diseñar un piloto comparativo por comprador con ventana de 60 días a partir de elegibilidad.",
+    "mechanism": "Comunicación poscompra podría aumentar segunda compra observable frente al control; requiere contraste.",
+    "data_required": "Identificador persistente consentido, historial de exposición, baja, costes y seguimiento equivalente de entregas.",
+    "risks": "Baja potencia, interferencia por cuentas relacionadas, descuentos y sesgo de observación.",
+    "tracking": "KPI-17 o KPI-18 con contrato conservado, incidencia de segunda compra a 60 días, bajas y coste incremental.",
+    "success": "Definir efecto mínimo, potencia, IC y guardarraíl de incompatibilidades antes de asignar.",
+    "validation_rule": "Asignación aleatoria por comprador, ITT con horizonte común, atribución de coste aparte.",
+    "discard_rule": "Cancelar si no hay exposición fiable, tamaño suficiente, permisos o niveles aceptables de bajas.",
+    "dependencies": [],
+    "evidence_gate": "Consentimiento operativo, seguimiento persistente, potencia y validación de una línea base vigente.",
+    "roadmap": [
+      {
+        "day": 30,
+        "deliverable": "Preanálisis de elegibilidad, tamaño y permisos.",
+        "review": "Confirmar ventana y tasa base contemporánea separada.",
+        "prerequisites": []
+      },
+      {
+        "day": 90,
+        "deliverable": "Piloto limitado tras aprobación y consentimiento.",
+        "review": "Revisar calidad de asignación, exposición y pérdidas.",
+        "prerequisites": []
+      },
+      {
+        "day": 180,
+        "deliverable": "Lectura ITT con seguimiento completo.",
+        "review": "Escalar solo si los intervalos y guardarraíles justifican el coste.",
+        "prerequisites": []
+      }
+    ]
+  },
+  {
+    "id": "STR-06",
+    "title": "Construir un panel de surtido comparable",
+    "area": "Catálogo y ventas",
+    "kind": "recommendation",
+    "findings": [
+      "OBS-01",
+      "OBS-03"
+    ],
+    "kpis": [
+      "KPI-01",
+      "KPI-12",
+      "KPI-20",
+      "KPI-48"
+    ],
+    "primary_finding": "OBS-01",
+    "owner_hypothetical": "Categoría y analítica comercial",
+    "activation_day": 30,
+    "impact": 2,
+    "effort": 2,
+    "impact_reason": "Une señales de composición de ventas con el papel de ABC en catálogo.",
+    "effort_reason": "Requiere propiedad de catálogo y sincronizar la comparación por ficha y ventana.",
+    "uncertainty": "media",
+    "problem": "La mercancía cae pese a la contribución positiva del volumen. ABC cambia de cobertura al cambiar cortes.",
+    "action": "Construir un panel emparejado de producto y ventana, con promociones y disponibilidad cuando existan.",
+    "mechanism": "Un puente auditable de precio, mezcla y volumen facilitaría priorizar fichas verificables.",
+    "data_required": "Histórico de precio, promoción, disponibilidad, surtido y claves comparables por producto.",
+    "risks": "Interpretar variación de mezcla como efecto de precio, confundir GMV con facturación.",
+    "tracking": "KPI-01 y KPI-12 conservados, residuo monetario del puente y cobertura del panel.",
+    "success": "Reconcilia el total exacto por ventana y reporta entradas, salidas y celdas que no son comparables.",
+    "validation_rule": "Revisión emparejada por SKU y pesos; contraste por mes y por ventana comparable.",
+    "discard_rule": "Descartar ajuste general de precios si la cobertura del panel o de inventario invalida inferencias.",
+    "dependencies": [],
+    "evidence_gate": null,
+    "roadmap": [
+      {
+        "day": 30,
+        "deliverable": "Puente de ventas y criterio de panel.",
+        "review": "Verificar residual y comparabilidad.",
+        "prerequisites": []
+      },
+      {
+        "day": 90,
+        "deliverable": "Panel piloto con muestras ABC y control de disponibilidad.",
+        "review": "Revisar promociones y productos que entran o salen.",
+        "prerequisites": []
+      },
+      {
+        "day": 180,
+        "deliverable": "Decisión de institucionalizar el puente o acotar categorías.",
+        "review": "Publicar cobertura y límites antes de revisar el surtido.",
+        "prerequisites": []
+      }
+    ]
+  },
+  {
+    "id": "STR-07",
+    "title": "Auditar cobertura territorial antes de probar flete",
+    "area": "Geografía y flete",
+    "kind": "conditional_action",
+    "findings": [
+      "OBS-13",
+      "OBS-14",
+      "OBS-15",
+      "OBS-18"
+    ],
+    "kpis": [
+      "KPI-02",
+      "KPI-31",
+      "KPI-32",
+      "KPI-43"
+    ],
+    "primary_finding": "OBS-14",
+    "owner_hypothetical": "Planificación logística",
+    "activation_day": 90,
+    "impact": 2,
+    "effort": 2,
+    "impact_reason": "Cruza demanda territorial, cobertura geográfica agregada y flete observado.",
+    "effort_reason": "Requiere referencias de CEP y una unión prudente con rutas, dimensiones y tarifas.",
+    "uncertainty": "alta",
+    "problem": "La cobertura cambia al exigir ciudad y el flete observado no identifica el coste logístico.",
+    "action": "Auditar representación por corredor y comparar tarifas tras conseguir datos reales. Conservar D61 como aritmética.",
+    "mechanism": "La auditoría podría detectar si un cambio de cobertura explica señal aparente de flete o puntualidad.",
+    "data_required": "Rutas y eventos de envío, tarifa o coste real, dimensiones, zona confirmada y referencia CEP temporal.",
+    "risks": "Confundir geodesia y ruta; identificar coordenadas; elegir corredores usando cobertura sesgada.",
+    "tracking": "KPI-31 por método, KPI-02 en cohortes fijas y KPI-05 como guardarraíl.",
+    "success": "Publicar muestra común, exclusiones y un criterio de estabilidad previo al piloto.",
+    "validation_rule": "Comparar el mismo corredor y mezcla de dimensiones y validar diferencias en tarifas con factura.",
+    "discard_rule": "Posponer prueba económica si quedan fuera rutas relevantes o faltan reglas de reparto y costes.",
+    "dependencies": [
+      "STR-02"
+    ],
+    "evidence_gate": "Ruta, coste o tarifa y dimensiones verificadas por un responsable autorizado.",
+    "roadmap": [
+      {
+        "day": 30,
+        "deliverable": "Definir política de privacidad y revisar cobertura por referencia.",
+        "review": "Evaluar faltantes y prohibir geocodificación individual en informes.",
+        "prerequisites": []
+      },
+      {
+        "day": 90,
+        "deliverable": "Auditar rutas y tarifas en una muestra común autorizada.",
+        "review": "Verificar el enlace y documentar excepciones de referencia.",
+        "prerequisites": [
+          "STR-02@30"
+        ]
+      },
+      {
+        "day": 180,
+        "deliverable": "Decisión sobre piloto de tarifa o revisión de la referencia.",
+        "review": "Separar señal de cobertura de efecto de tarifa.",
+        "prerequisites": []
+      }
+    ]
+  },
+  {
+    "id": "STR-08",
+    "title": "Aplazar bundles generalizados hasta réplica",
+    "area": "Producto y catálogo",
+    "kind": "recommendation",
+    "findings": [
+      "OBS-04"
+    ],
+    "kpis": [
+      "KPI-21",
+      "KPI-22",
+      "KPI-23"
+    ],
+    "primary_finding": "OBS-04",
+    "owner_hypothetical": "Analítica de producto",
+    "activation_day": 180,
+    "impact": 1,
+    "effort": 1,
+    "impact_reason": "La señal se limita a pocos pares y protege frente a una propuesta poco sustentada.",
+    "effort_reason": "La réplica inicial usa los mismos agregados y umbrales sobre otra ventana con datos cuando exista.",
+    "uncertainty": "alta",
+    "problem": "Los pares elegibles tienen pocas coocurrencias en una base dominada por cestas unitarias.",
+    "action": "Mantener la intervención en espera y preregistrar requisitos de réplica en la muestra disponible.",
+    "mechanism": "Una réplica con soporte suficiente reduciría la sobreinterpretación de lift alto en pares poco frecuentes.",
+    "data_required": "Segundo periodo comparable, exposiciones de catálogo y datos de disponibilidad; control si se prueba después.",
+    "risks": "Múltiples comparaciones, cambios de surtido y sesgo por exposición de productores.",
+    "tracking": "KPI-21, KPI-22 y KPI-23 con tamaños absolutos y denominador BASK.",
+    "success": "Exigir estabilidad temporal y suficientes coincidencias absolutas antes de proponer un piloto.",
+    "validation_rule": "Repetir con umbrales prespecificados y cohortes comparables, registrar toda la familia de pares.",
+    "discard_rule": "Archivar la idea si la réplica no supera mínimos, el signo cambia o hay insuficiente exposición.",
+    "dependencies": [
+      "STR-06"
+    ],
+    "evidence_gate": null,
+    "roadmap": [
+      {
+        "day": 30,
+        "deliverable": "Regla de espera y cuadro de soporte.",
+        "review": "Confirmar recuentos en la muestra original.",
+        "prerequisites": []
+      },
+      {
+        "day": 90,
+        "deliverable": "Criterio de réplica con cobertura del panel de catálogo.",
+        "review": "Revisar elegibilidad y registrar pares prospectivos.",
+        "prerequisites": [
+          "STR-06@30"
+        ]
+      },
+      {
+        "day": 180,
+        "deliverable": "Réplica si existe nueva ventana comparable; decisión de descarte o piloto.",
+        "review": "Exigir estabilidad y potencia antes de intervenir.",
+        "prerequisites": []
+      }
+    ]
+  }
+]

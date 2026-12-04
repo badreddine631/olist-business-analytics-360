@@ -1,0 +1,34 @@
+{
+  "publication_precision": "0.000001",
+  "freight_evidence": "reports/phase07/tables/freight_scenarios.csv",
+  "freight_ledger": "config/phase07_scenarios.json",
+  "profiles": [
+    {
+      "kpi": "KPI-05", "finding": "OBS-05", "prefix": "SLA", "numerator": "late", "denominator": "eligible",
+      "mode": "relative", "targets": ["0", "-0.05", "-0.10", "0.05", "0.10"],
+      "directions": ["reference", "improvement_mild", "improvement_strong", "deterioration_mild", "deterioration_strong"],
+      "owner_hypothetical": "Operaciones logísticas", "review_day": 90, "measurement_horizon_days": null,
+      "rationale": "−5/−10 % y +5/+10 % relativos distinguen cambios modestos y mayores sin simular más de una variable.",
+      "validity": "Mismos pedidos L y misma regla civil, promesa, ventana y cobertura.",
+      "limitation": "No proyecta puntuaciones, ingresos o efecto de una intervención."
+    },
+    {
+      "kpi": "KPI-07", "finding": "OBS-10", "prefix": "CONV", "numerator": "converted", "denominator": "eligible",
+      "mode": "percentage_points", "targets": ["0", "1", "2", "-1", "-2"],
+      "directions": ["reference", "improvement_mild", "improvement_strong", "deterioration_mild", "deterioration_strong"],
+      "owner_hypothetical": "CRM B2B", "review_day": 180, "measurement_horizon_days": 90,
+      "rationale": "±1 y ±2 puntos separan cambios absolutos y cohortes, evitando atribución por canal.",
+      "validity": "Cohorte H90 principal histórica e idéntico corte; la proporción solo cambia por el numerador.",
+      "limitation": "La muestra carece de cartera exhaustiva, inversiones y atribución."
+    },
+    {
+      "kpi": "KPI-30", "finding": "OBS-12", "prefix": "POST", "numerator": "active", "denominator": "mature_linked",
+      "mode": "percentage_points", "targets": ["0", "3", "5", "-3", "-5"],
+      "directions": ["reference", "improvement_mild", "improvement_strong", "deterioration_mild", "deterioration_strong"],
+      "owner_hypothetical": "Inteligencia comercial", "review_day": 180, "measurement_horizon_days": 90,
+      "rationale": "±3 y ±5 puntos muestran el salto en un grupo enlazado menor y de tasa base alta.",
+      "validity": "Mismos acuerdos maduros enlazados F90, corte y pedidos entregados observados.",
+      "limitation": "No describe acuerdos sin enlace ni permite atribuir actividad a un acuerdo o intervención."
+    }
+  ]
+}

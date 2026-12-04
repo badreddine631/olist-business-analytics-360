@@ -1,0 +1,16 @@
+{
+  "baseline_observations": 20,
+  "comparison_tolerance": "none; exact at declared publication precision",
+  "method": "Independent CSV selectors, Fraction rounding, and explicit decision matrix",
+  "original_cells_recovered": 103,
+  "priority_grid_cells": 48,
+  "scenarios_verified_by_kpi": {
+    "KPI-02": 5,
+    "KPI-05": 5,
+    "KPI-07": 5,
+    "KPI-30": 5,
+    "KPI-37": 1,
+    "KPI-39": 1
+  },
+  "status": "PASS"
+}

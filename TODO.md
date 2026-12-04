@@ -135,3 +135,39 @@ This section supersedes earlier pending validation states.
 
 Retain all prior unresolved qualitative, security,
 privacy, licensing and publication limitations.
+
+## Phase 08 candidate handoff
+
+- Audit the v0.8 candidate independently in Windows and compare both repeated and cross-platform outputs.
+- Keep the M05-Q03 qualitative review, Cohen kappa, publication permissions, secrets ACL and Docker profile checks open.
+- Seek program approval and auditable data before interpreting KPI-37 or assessing a proposed pilot.
+- The next phases require express authorization.
+
+
+## Current owner tasks - Phase 08 closure
+
+This section supersedes earlier pending validation states.
+
+- [x] Publish and export the validated Phase 07 baseline.
+- [x] Integrate the Phase 08 candidate.
+- [x] Execute M12 on Windows.
+- [x] Pass 27 analytical controls.
+- [x] Complete the independent strategy crosscheck.
+- [x] Verify KPI-37 and the treatment of N/D.
+- [x] Reproduce 16 outputs within and across platforms.
+- [x] Repeat 98 historical analytical controls.
+- [x] Reproduce 118 historical analytical outputs.
+- [x] Repeat four historical independent crosschecks.
+- [x] Verify PostgreSQL invariance after M12.
+- [x] Verify PostgreSQL invariance after all regressions.
+- [x] Pass 21 historical unit tests.
+- [x] Reproduce 19 historical evidence files.
+- [x] Create the independent Phase 08 audit evidence.
+- [x] Update owner continuity documentation.
+- [ ] Verify and stage final snapshot.
+- [ ] Commit, merge and publish v0.8.
+- [ ] Export and verify v0.8_VALIDATED.
+- [ ] Obtain explicit authorization for Phase 09.
+
+Retain all prior unresolved qualitative, security,
+privacy, licensing and publication limitations.

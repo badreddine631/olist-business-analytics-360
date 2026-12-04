@@ -1,0 +1,101 @@
+{
+  "files": [
+    {
+      "first_sha256": "ebe671e79b40017913e4fddcc7909c964f8d06fee0fd11f57ff063fbfa64e940",
+      "path": "figures/m12_escenarios.png",
+      "result": "bytes_identical",
+      "second_sha256": "ebe671e79b40017913e4fddcc7909c964f8d06fee0fd11f57ff063fbfa64e940"
+    },
+    {
+      "first_sha256": "f65db7cd87635f82f1e3246119dbf84ddb68a65df37a3279168c0810d2167c88",
+      "path": "figures/m12_prioridades.png",
+      "result": "bytes_identical",
+      "second_sha256": "f65db7cd87635f82f1e3246119dbf84ddb68a65df37a3279168c0810d2167c88"
+    },
+    {
+      "first_sha256": "029421b073d144ad04af15352b1ad5cf09d8d1a3a349a1cd99445402a7ff2f3f",
+      "path": "figures/m12_roadmap.png",
+      "result": "bytes_identical",
+      "second_sha256": "029421b073d144ad04af15352b1ad5cf09d8d1a3a349a1cd99445402a7ff2f3f"
+    },
+    {
+      "first_sha256": "b4eb4e29cdce770021eaa93f0387abdaa6187f60fd0956a6f25566ec141406eb",
+      "path": "metrics.json",
+      "result": "bytes_identical",
+      "second_sha256": "b4eb4e29cdce770021eaa93f0387abdaa6187f60fd0956a6f25566ec141406eb"
+    },
+    {
+      "first_sha256": "f93711728c7335db38ce4fb88e4e7eb6ea7be9c6494c34b0bb864b381d89f8cc",
+      "path": "run_context.json",
+      "result": "bytes_identical",
+      "second_sha256": "f93711728c7335db38ce4fb88e4e7eb6ea7be9c6494c34b0bb864b381d89f8cc"
+    },
+    {
+      "first_sha256": "447540752d78c50536d7c892ff8b038d2b87396265546056e973f0bc55ba4a0b",
+      "path": "tables/assumptions.csv",
+      "result": "bytes_identical",
+      "second_sha256": "447540752d78c50536d7c892ff8b038d2b87396265546056e973f0bc55ba4a0b"
+    },
+    {
+      "first_sha256": "190ba9fed2d85e57163d02d332f95d80f0d05e00499108ead28ff4f863caebc3",
+      "path": "tables/data_needs.csv",
+      "result": "bytes_identical",
+      "second_sha256": "190ba9fed2d85e57163d02d332f95d80f0d05e00499108ead28ff4f863caebc3"
+    },
+    {
+      "first_sha256": "b60d63a8dd79f72d288be061102d36babe3669e2a4c927ea8e4d83c23e4a0964",
+      "path": "tables/findings.csv",
+      "result": "bytes_identical",
+      "second_sha256": "b60d63a8dd79f72d288be061102d36babe3669e2a4c927ea8e4d83c23e4a0964"
+    },
+    {
+      "first_sha256": "2033100d63dbf8d6722880c8feb391d8189fa84c1d505eee92049a3f2f7af373",
+      "path": "tables/initiatives.csv",
+      "result": "bytes_identical",
+      "second_sha256": "2033100d63dbf8d6722880c8feb391d8189fa84c1d505eee92049a3f2f7af373"
+    },
+    {
+      "first_sha256": "b04580bc4fcf0c4059c842969ce946c358f8a4c5a244fe9245e9d202f767b6b8",
+      "path": "tables/priority_matrix.csv",
+      "result": "bytes_identical",
+      "second_sha256": "b04580bc4fcf0c4059c842969ce946c358f8a4c5a244fe9245e9d202f767b6b8"
+    },
+    {
+      "first_sha256": "6df6c8bae4e04c8081b8af03afbd5764a552ceb849b844ee95213892646bd29b",
+      "path": "tables/priority_sensitivity.csv",
+      "result": "bytes_identical",
+      "second_sha256": "6df6c8bae4e04c8081b8af03afbd5764a552ceb849b844ee95213892646bd29b"
+    },
+    {
+      "first_sha256": "a917260499019ff2cbd452c49d7e0652a25e88e6c1ad98f1bdac13ba8dd53b2c",
+      "path": "tables/roadmap.csv",
+      "result": "bytes_identical",
+      "second_sha256": "a917260499019ff2cbd452c49d7e0652a25e88e6c1ad98f1bdac13ba8dd53b2c"
+    },
+    {
+      "first_sha256": "9053cd95f4809f3b2db00dfd754f3504d96d5c0ef7e7843c7a5cf6043c948386",
+      "path": "tables/scenarios.csv",
+      "result": "bytes_identical",
+      "second_sha256": "9053cd95f4809f3b2db00dfd754f3504d96d5c0ef7e7843c7a5cf6043c948386"
+    },
+    {
+      "first_sha256": "b9ba7ef63ba0914a1b085f4a7b89370cd21b799da44d1dd06bf9ab660e2930cf",
+      "path": "tables/traceability.csv",
+      "result": "bytes_identical",
+      "second_sha256": "b9ba7ef63ba0914a1b085f4a7b89370cd21b799da44d1dd06bf9ab660e2930cf"
+    },
+    {
+      "first_sha256": "27a3843d62913da69d9c70462f9e91f7d187ce01472288369a0a038b92de2889",
+      "path": "tables/tracking_cards.csv",
+      "result": "bytes_identical",
+      "second_sha256": "27a3843d62913da69d9c70462f9e91f7d187ce01472288369a0a038b92de2889"
+    },
+    {
+      "first_sha256": "d98ba6426ea8ebb69ea7c1c182f71f6a79c97f03cf8e253bce29068589e5d888",
+      "path": "strategy_payload.json",
+      "result": "bytes_identical",
+      "second_sha256": "d98ba6426ea8ebb69ea7c1c182f71f6a79c97f03cf8e253bce29068589e5d888"
+    }
+  ],
+  "status": "PASS"
+}

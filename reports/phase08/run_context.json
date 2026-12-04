@@ -1,0 +1,33 @@
+{
+  "analysis_version": "08.1",
+  "classifications": [
+    "observed_validated",
+    "statistical_association",
+    "business_hypothesis",
+    "hypothetical_scenario",
+    "recommendation",
+    "pending_approval",
+    "actual_implementation_result",
+    "unavailable_metric"
+  ],
+  "cutoff_kpi37": "2026-12-03",
+  "emitted_rows": {
+    "assumptions": 22,
+    "data_needs": 8,
+    "findings": 20,
+    "initiatives": 8,
+    "priority_matrix": 8,
+    "priority_sensitivity": 48,
+    "roadmap": 24,
+    "scenarios": 22,
+    "traceability": 20,
+    "tracking_cards": 8
+  },
+  "historical_windows_per_finding": true,
+  "prioritization_rubric_sha256": "52636ec328c675a67830c9ccff8944612468bcab8f30e42284113d148c1a27a7",
+  "release_key": "48e813c021ad5813914b82a8f482bb772f2998e699ebbbb9f00bc0db6df845b5",
+  "source_mode": "versioned baseline aggregate evidence",
+  "source_sha256": "3d87919847dcd7f454f53d86fc243598fdc42a8d814bd5c9afd9434b7bd52057",
+  "validated_manifest_sha256": "1de5ae51c8a7428dba7606057c0b1ab24a41ec01167a2a6ba8a89cf167e7af19",
+  "warehouse_access": "none for M12"
+}
